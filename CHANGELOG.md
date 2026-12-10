@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.5.0 — 2026-12-10
+- Redesign report with coverage overview and linked 48-axis detail panels.
+- Add per-question review, explicit missingness and zero markers, local PNG long-image export, and expanded JSON summary.
+- Add coverage and response-detail regression tests; maintain static six-file package and local session compatibility.
+- No political identity scoring or synthetic figure similarity. Browser rendering and PNG acceptance pending.
+
 ## v0.4.0 — 2026-12-10
 - Add 19 historical thinkers with 38 contextual issue summaries, representative works and research links.
 - Add person search, historical group filtering and expandable evidence notes, with optional user-response display by related topic.

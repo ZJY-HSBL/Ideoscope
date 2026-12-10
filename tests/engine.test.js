@@ -10,3 +10,12 @@ test("ideology library references, unique IDs and no synthetic rankings",()=>{as
 
 import {people} from "../data.js";
 test("historical profiles contain sources, contextual caveats and valid topic IDs",()=>{assert.equal(people.length,19);assert.equal(new Set(people.map(p=>p.id)).size,19);assert.equal(people.reduce((n,p)=>n+p.claims.length,0),38);for(const p of people){assert.ok(p.name&&p.en&&p.period&&p.region&&p.work&&p.caveat);assert.ok(p.source.url.startsWith("https://plato.stanford.edu/entries/"));assert.equal(new Set(p.claims.map(c=>c.axis)).size,p.claims.length);assert.ok(p.claims.every(c=>c.summary&&dimensions.some(d=>d.id===c.axis)));assert.equal(Object.hasOwn(p,"score"),false);assert.equal(Object.hasOwn(p,"answers"),false)}});
+
+import {summarizeResults,answerDetails} from "../engine.js";
+test("coverage is descriptive and missing answers are not neutral",()=>{
+ const qs=buildQuiz(dimensions,2,()=>0.5),a={[qs[0].id]:0,[qs[1].id]:null},r=score(dimensions,qs,a),groups=summarizeResults(r);
+ assert.equal(groups.length,8);assert.equal(groups.reduce((n,g)=>n+g.asked,0),96);assert.equal(groups.reduce((n,g)=>n+g.answered,0),1);
+ assert.equal(groups.reduce((n,g)=>n+g.available,0),1);assert.ok(groups.every(g=>g.total===6&&!Object.hasOwn(g,"score")));
+ const details=answerDetails(qs,a);assert.equal(details[0].value,0);assert.equal(details[1].value,null);assert.equal(details[2].value,undefined);
+});
+test("coverage complete and empty",()=>{const qs=buildQuiz(dimensions,6,()=>0.5);assert.ok(summarizeResults(score(dimensions,qs,{})).every(g=>g.coverage===0));assert.ok(summarizeResults(score(dimensions,qs,Object.fromEntries(qs.map(q=>[q.id,0])))).every(g=>g.coverage===100&&g.available===6));});

@@ -31,3 +31,14 @@ export function validSession(s,dimensions){
  if(!s.questions.slice(0,s.index).every(q=>Object.hasOwn(s.answers,q.id)))return false;
  return Object.entries(s.answers).every(([id,v])=>s.questions.some(q=>q.id===id)&&(v===null||SCALE.includes(v)));
 }
+
+export function summarizeResults(results){
+ return [...new Set(results.map(d=>d.group))].map(group=>{
+  const axes=results.filter(d=>d.group===group);
+  const asked=axes.reduce((s,d)=>s+d.asked,0),answered=axes.reduce((s,d)=>s+d.answered,0);
+  return {group,asked,answered,available:axes.filter(d=>d.score!==null).length,total:axes.length,coverage:asked?Math.round(answered/asked*100):null};
+ });
+}
+export function answerDetails(questions,answers){
+ return questions.map(q=>({id:q.id,dimension:q.dimension,text:q.text,direction:q.direction,value:Object.hasOwn(answers,q.id)?answers[q.id]:undefined}));
+}
