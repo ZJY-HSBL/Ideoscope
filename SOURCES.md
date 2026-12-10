@@ -21,3 +21,7 @@ The 26 Chinese-language summaries are editorial paraphrases of the Stanford Ency
 ## Historical thinkers (v0.4.0)
 
 19 introductory profiles; 38 editorial issue summaries. Each profile links to a relevant Stanford Encyclopedia of Philosophy entry located during source research. Works are bibliographic reading suggestions; summaries are not direct quotations or comprehensive primary-text audits. Issue cross-references are editorial and do not imply that historical people answered modern questions. No portraits or third-party text copies are distributed. Independent historical review remains pending.
+
+## v0.7.0 expansion
+
+192 new original pilot statements (four per axis, two per direction), for 480 total. Existing item IDs, wording and keys are retained. New items emphasize concrete policy contexts; exact duplicates and direction balance are checked automatically. Semantic overlap, editorial neutrality, reliability and validity still require independent review. No third-party bank was imported in this release.

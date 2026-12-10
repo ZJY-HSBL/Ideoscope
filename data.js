@@ -42,6 +42,30 @@ export const dimensions = [
         "text": "政府持有的普通商业企业可以按市场条件转为私人所有。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d11-7",
+        "text": "城市轨道交通的核心线路资产应由公共机构持有，即使运营可以外包。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d11-8",
+        "text": "在监管充分的情况下，民营企业可以拥有城市能源供应设施。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d11-9",
+        "text": "国家出资建立的战略性通信基础设施应长期保留公共产权。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d11-10",
+        "text": "竞争性领域的国有企业没有必要仅因历史原因保留国有身份。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -87,6 +111,30 @@ export const dimensions = [
         "text": "除少数必要的公共储备外，日常商品分配应主要依靠价格机制。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d12-7",
+        "text": "遭遇长期能源供给缺口时，政府应直接规定重点行业的用能额度。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d12-8",
+        "text": "正常时期工业原材料应主要通过企业自主签约进行分配。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d12-9",
+        "text": "保障基本粮食供应时，可以由公共机构统一安排部分生产和流通任务。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d12-10",
+        "text": "新兴行业的投资规模通常应由投资者判断，而不是由行政计划规定。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -132,6 +180,30 @@ export const dimensions = [
         "text": "政策应主要提高整体收入水平，而不必将缩小相对财富差距作为独立目标。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d13-7",
+        "text": "对地区间长期积累的财富差距，应设置专门的再分配政策。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d13-8",
+        "text": "高技能劳动获得远高于平均水平的收入本身不需要政策纠正。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d13-9",
+        "text": "公共财政应帮助低资产家庭积累能够跨代传递的基本资产。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d13-10",
+        "text": "只要基本生活有保障，政策不应将压低高财富群体的资产占比作为目标。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -177,6 +249,30 @@ export const dimensions = [
         "text": "即使需要减少部分公共项目，政府也应优先降低居民税负。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d14-7",
+        "text": "大额资本收益适用的税率应避免明显低于劳动所得税率。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d14-8",
+        "text": "应优先通过减少政府开支来降低企业的税收负担。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d14-9",
+        "text": "财政收入不足时，应优先增加高净值资产持有者的税负。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d14-10",
+        "text": "为保持投资积极性，可以接受较低的最高个人所得税率，即使财政收入减少。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -222,6 +318,30 @@ export const dimensions = [
         "text": "在保障基本劳动标准后，企业应自行确定内部管理制度，无需职工共同决策。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d15-7",
+        "text": "企业改变影响全体员工的绩效评价制度前，应让职工代表参与决定。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d15-8",
+        "text": "企业内部岗位调整原则上应由管理层在劳动合同范围内自主决定。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d15-9",
+        "text": "平台企业制定影响从业者收入的算法规则时，应设置劳动者代表协商程序。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d15-10",
+        "text": "企业薪酬结构在符合法律的情况下应主要由经营者确定。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -267,6 +387,30 @@ export const dimensions = [
         "text": "政府应优先维持稳定的宏观规则，而不是频繁调整经济刺激措施。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d16-7",
+        "text": "私人部门信贷急剧收缩时，公共机构应主动扩大政策性融资。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d16-8",
+        "text": "经济扩张和收缩过程中，政策制定者应尽量避免临时性的产业需求刺激。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d16-9",
+        "text": "重大经济冲击造成地区性失业时，政府应实施有期限的公共就业项目。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d16-10",
+        "text": "对短期经济波动，维持稳定的货币财政规则比主动调整需求更重要。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -312,6 +456,30 @@ export const dimensions = [
         "text": "日常公共预算的具体分配应主要交由民选或受托代表完成。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d21-7",
+        "text": "城市重大公共设施选址应为居民提供实质性的参与决策渠道。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d21-8",
+        "text": "涉及公共工程的最终方案应由经授权的专业决策机构确定。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d21-9",
+        "text": "公民应能通过制度化渠道要求公共机构重新讨论重大决策。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d21-10",
+        "text": "在一般公共事务中，代表作出的决定不必逐项提交居民表决。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -357,6 +525,30 @@ export const dimensions = [
         "text": "在非紧急情况下，也可以适当减少政策实施前的多机构审批环节。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d22-7",
+        "text": "行政预算使用应受到不隶属于预算执行部门的机构监督。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d22-8",
+        "text": "跨部门治理目标冲突时，应由统一行政机构决定而不是由各部门相互否决。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d22-9",
+        "text": "公共机关制定对自身有利的管理规则时，应接受外部机构的有效审查。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d22-10",
+        "text": "在法定授权范围内，重大公共工程审批宜集中于统一决策机构。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -402,6 +594,30 @@ export const dimensions = [
         "text": "跨区域发展政策的主要决定权应集中于中央机构。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d23-7",
+        "text": "不同城市应有权根据当地交通条件制定差异化的公共交通管理制度。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d23-8",
+        "text": "地方财政支出的主要优先次序应服从全国统一的政策安排。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d23-9",
+        "text": "全国基本标准之外的地方文化政策应主要由当地决定。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d23-10",
+        "text": "涉及公共教育资源分配的主要规则应由中央统一确定。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -447,6 +663,30 @@ export const dimensions = [
         "text": "只要市场可以提供相应服务，政府通常不应直接经营该类服务。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d24-7",
+        "text": "公共部门应直接承担偏远地区难以由商业机构维持的公共服务。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d24-8",
+        "text": "有能力通过民间组织解决的社会事务不宜新增政府管理机构。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d24-9",
+        "text": "政府应长期承担公共科学研究设施的建设与维护。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d24-10",
+        "text": "对于供给充分的非基本服务，政府应减少直接运营。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -492,6 +732,30 @@ export const dimensions = [
         "text": "良好的长期治理成效可以比形式上的授权过程更有说服力。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d25-7",
+        "text": "政府更换领导者的过程即使影响短期行政效率，也应遵守公开授权规则。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d25-8",
+        "text": "评价一项政治制度是否具有正当性时，应首先看其长期治理成果。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d25-9",
+        "text": "行政机构的权力来源需要独立于其工作成效得到正当化。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d25-10",
+        "text": "在政治制度评价中，持续稳定的公共服务改善应优先于程序形式。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -537,6 +801,30 @@ export const dimensions = [
         "text": "对行政首长的授权可以通过组织任命而非选民选择完成。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d26-7",
+        "text": "公共领导岗位应定期提供不同候选人争取授权的机会。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d26-8",
+        "text": "公共领导岗位可以由具有考核职责的组织按既定标准遴选产生。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d26-9",
+        "text": "公共领导者的续任应有真实的竞争性授权程序。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d26-10",
+        "text": "行政领导者是否续任可以主要取决于任职考核，而非竞争性投票。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -582,6 +870,30 @@ export const dimensions = [
         "text": "对被认为会损害社会稳定的非暴力政治言论，可以设置更严格的传播限制。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d31-7",
+        "text": "批评公共预算使用方式的合法出版物不应受到额外内容限制。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d31-8",
+        "text": "公共传播平台可以依法限制部分被认为扰乱公共秩序的非暴力政治表达。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d31-9",
+        "text": "对公共机构的合法讽刺表达应享有一般言论保护。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d31-10",
+        "text": "在某些社会冲突时期，可以对非暴力政治集会的表达内容设定更严格的限制。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -627,6 +939,30 @@ export const dimensions = [
         "text": "对高风险公共场所可以部署常态化的身份识别系统。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d32-7",
+        "text": "公共交通身份验证记录不应在服务完成后被无限期保存。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d32-8",
+        "text": "为提高公共安全事件的调查能力，可以适当扩大公共场所录像的覆盖范围。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d32-9",
+        "text": "公共服务机构将个人数据用于原用途之外的活动，应具备明确授权。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d32-10",
+        "text": "具有较高治安风险的区域可以采用更密集的身份核验措施。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -672,6 +1008,30 @@ export const dimensions = [
         "text": "公共治理机关可以对涉及重大行政目标的裁判进行实质性协调。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d33-7",
+        "text": "行政机关参与诉讼时，应与其他当事人一样接受独立裁判。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d33-8",
+        "text": "在重大公共政策纠纷中，可以允许行政机关参与协调具有实质影响的裁判方案。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d33-9",
+        "text": "司法人员的任职评价不应以具体裁判是否符合行政目标为依据。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d33-10",
+        "text": "涉及跨部门治理任务的司法处理可以接受统一行政协调。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -717,6 +1077,30 @@ export const dimensions = [
         "text": "刑事量刑应更加重视通过严厉处罚形成普遍威慑。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d34-7",
+        "text": "初次实施轻微非暴力违法行为的人应更多接受社区服务等替代处罚。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d34-8",
+        "text": "对多次实施同类违法行为的人，加重刑罚应成为主要的治理手段。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d34-9",
+        "text": "刑罚制度应提供帮助服刑人员恢复职业能力的长期项目。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d34-10",
+        "text": "量刑制度应重点提高潜在违法者对惩罚成本的预期。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -762,6 +1146,30 @@ export const dimensions = [
         "text": "若延长听证会导致显著公共损失，可以适度放宽部分程序要求。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d35-7",
+        "text": "行政部门作出影响个人重大权益的决定前，应给予当事人合理举证时间。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d35-8",
+        "text": "在事实无争议且拖延会造成重大损失时，可以缩短部分法定听证环节。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d35-9",
+        "text": "即使处理成本较高，也应为受行政处罚的人保留独立复核渠道。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d35-10",
+        "text": "明确证据支持的行政决定可以采用更简化的复核程序，以加快执行。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -807,6 +1215,30 @@ export const dimensions = [
         "text": "难以事先预测的重大灾害应允许行政机关拥有更灵活的临时授权范围。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d36-7",
+        "text": "重大灾害期间的临时行动授权应限定适用区域并定期重新审查。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d36-8",
+        "text": "当灾害发展超出预期时，行政机关应能灵活扩展部分临时措施的适用范围。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d36-9",
+        "text": "非常时期采取的限制措施应在法定期限结束后自动失效，除非重新授权。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d36-10",
+        "text": "紧急救援机构应拥有根据现场变化延长部分临时措施的权限。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -852,6 +1284,30 @@ export const dimensions = [
         "text": "社会习俗不应仅因长期存在而获得政策上的优先地位。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d41-7",
+        "text": "地方公共文化建设应优先保存当地传统技艺的传承空间。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d41-8",
+        "text": "公共文化设施不必以延续传统艺术形式作为优先目标。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d41-9",
+        "text": "改造历史街区时应优先维持其具有文化意义的生活格局。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d41-10",
+        "text": "在公共文化资源有限时，新兴文化形式应有机会取代部分旧有展示项目。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -897,6 +1353,30 @@ export const dimensions = [
         "text": "在具有明确宗教传统的社会中，国家仪式可以给予该宗教特殊地位。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d42-7",
+        "text": "公立学校的管理制度不应要求学生参加特定宗教仪式。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d42-8",
+        "text": "公共纪念仪式可以制度化保留具有广泛历史影响的宗教元素。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d42-9",
+        "text": "公共职位任职资格不应以是否信奉某一宗教为条件。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d42-10",
+        "text": "公共机构可以在特定伦理议题上赋予传统宗教组织正式咨询席位。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -942,6 +1422,30 @@ export const dimensions = [
         "text": "国家家庭宣传可以优先推广传统的婚姻和育儿模式。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d43-7",
+        "text": "照护假资格应依据实际承担照护责任的人确定，而非限定家庭形式。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d43-8",
+        "text": "国家家庭支持项目可以优先面向具有传统婚育安排的家庭。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d43-9",
+        "text": "公共部门提供家庭服务时，不应仅因合法家庭结构不同而区别待遇。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d43-10",
+        "text": "公共教育可以将传统婚育分工模式作为家庭生活的主要规范。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -987,6 +1491,30 @@ export const dimensions = [
         "text": "即使部分行业性别比例差异较大，也不宜仅依据比例设置专项纠偏政策。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d44-7",
+        "text": "公共部门应对有可靠证据的性别晋升障碍采取专门纠正措施。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d44-8",
+        "text": "职业培训项目应主要依据统一的资格要求，不按性别设定专项名额。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d44-9",
+        "text": "公共机构应制定针对可证实性别招聘障碍的整改计划。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d44-10",
+        "text": "职业性别比例不同不应单独构成实施专项招聘政策的理由。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1032,6 +1560,30 @@ export const dimensions = [
         "text": "学校应优先依靠统一的考试与评价体系保障教学标准。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d45-7",
+        "text": "学校应允许学生在共同基础课程之外设计自己的学习项目。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d45-8",
+        "text": "义务教育阶段的学校应采用统一的核心课程进度以保障教学一致性。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d45-9",
+        "text": "学生达到基础标准后应有较大空间自主选择考核形式。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d45-10",
+        "text": "学校对学习成果的评价应以统一考试标准为主要依据。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1077,6 +1629,30 @@ export const dimensions = [
         "text": "公共机构举办活动时应优先遵循统一的共同文化规范。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d46-7",
+        "text": "公共文化设施应容纳不同文化群体在合法范围内的节庆活动。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d46-8",
+        "text": "公共机构的服务流程应优先维护统一的共同文化惯例。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d46-9",
+        "text": "图书馆可以根据本地居民的语言差异提供相应的阅读资源。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d46-10",
+        "text": "公共部门面向不同文化群体提供服务时应尽量采用同一种文化表达规范。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1122,6 +1698,30 @@ export const dimensions = [
         "text": "处理全球环境风险时，即使本国直接收益有限，也应承担合理的跨国责任。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d51-7",
+        "text": "国际粮食短缺时，政府应优先确保本国居民的供给。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d51-8",
+        "text": "即使本国不是直接受益者，也应支持具有明确全球公共利益的合作项目。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d51-9",
+        "text": "本国公民的基本公共服务需求应优先于政府承担的非紧急跨国项目。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d51-10",
+        "text": "面对跨国公共卫生风险，各国居民的健康需求应获得相近的道德重视。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1167,6 +1767,30 @@ export const dimensions = [
         "text": "民族文化传承应在定义国家共同体时比法律身份占更重要的位置。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d52-7",
+        "text": "国家成员认同应主要建立在共同的公民权利义务上。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d52-8",
+        "text": "共同历史文化及祖先传承应在国家成员认同中占核心位置。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d52-9",
+        "text": "不同文化出身的合法公民可以通过共同政治生活建立同等归属。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d52-10",
+        "text": "国家共同体的文化连续性应比法律身份更能界定其成员认同。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1212,6 +1836,30 @@ export const dimensions = [
         "text": "取得永久居留资格应设置较严格的年限及数量门槛。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d53-7",
+        "text": "满足公开劳动和居住要求的外国居民应有稳定可预期的定居途径。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d53-8",
+        "text": "长期居留名额应受到明确的年度总量限制，即使存在额外劳动力需求。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d53-9",
+        "text": "对已在当地合法长期工作的人，应提供较便利的永久居留申请渠道。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d53-10",
+        "text": "即使申请人符合一般资格，国家也应保留较严格的长期移民规模控制。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1257,6 +1905,30 @@ export const dimensions = [
         "text": "移民融入政策应优先鼓励形成与当地多数居民相近的文化习惯。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d54-7",
+        "text": "移民家庭可以在遵守共同法律的前提下保留自己的日常语言习惯。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d54-8",
+        "text": "长期定居者应主动采用当地社会的主要公共文化习惯。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d54-9",
+        "text": "移民融入项目应为保留合法原有文化实践提供空间。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d54-10",
+        "text": "国家融入政策应优先促成移民群体形成与当地多数居民相近的生活规范。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1302,6 +1974,30 @@ export const dimensions = [
         "text": "在明确条约授权下，国际机构的部分裁决可以直接约束成员国。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d55-7",
+        "text": "跨国协定应为成员国保留对重大国内政策的最终决定权。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d55-8",
+        "text": "在条约明确授权下，国家可以接受共同机构对部分跨境政策的约束性决定。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d55-9",
+        "text": "国家应保有独立调整非跨境公共政策的制度权限。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d55-10",
+        "text": "区域合作成员国可以通过共同授权建立具有约束力的跨国监管机构。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1347,6 +2043,30 @@ export const dimensions = [
         "text": "历史教材可以在同一主题下保留多个有证据支持的解释。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d56-7",
+        "text": "基础历史教育应优先帮助学生理解本国共同历史发展的连续性。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d56-8",
+        "text": "历史博物馆应并列展出不同社会群体对同一事件的有据解释。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d56-9",
+        "text": "国家级历史纪念活动应主要围绕共同的历史记忆组织。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d56-10",
+        "text": "历史教材可以保留多个学术上有依据的解释而不确定唯一叙事。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1392,6 +2112,30 @@ export const dimensions = [
         "text": "国家的重大外交行动不应以取得多边组织认可为必要条件。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d61-7",
+        "text": "跨国水资源争议应优先由相关国家建立共同协商机制解决。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d61-8",
+        "text": "在多边谈判长期停滞时，国家应保留单独采取外交措施的充分空间。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d61-9",
+        "text": "海上商业通道规则应尽可能通过相关国家的多边谈判形成。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d61-10",
+        "text": "对重大国家利益问题，政府不必将多边机构认可作为采取外交行动的前提。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1437,6 +2181,30 @@ export const dimensions = [
         "text": "为了维持国际战略影响力，可以持续扩大海外军事部署。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d62-7",
+        "text": "新增军事预算应主要服务于防御现有安全威胁。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d62-8",
+        "text": "即使面临的本土安全威胁有限，国家仍应发展海外力量投送能力。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d62-9",
+        "text": "国家军事建设应优先降低地区安全困境和冲突升级风险。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d62-10",
+        "text": "保持较强的远距离军事存在可以成为国家长期战略目标。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1482,6 +2250,30 @@ export const dimensions = [
         "text": "面对严重跨国公共风险，国家可以主动参与他国内部政策的协调。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d63-7",
+        "text": "对他国的国内政治争议，外交政策应优先保持不介入立场。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d63-8",
+        "text": "在符合国际法的条件下，国家可以使用外交压力推动他国调整国内治理政策。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d63-9",
+        "text": "国际合作不应以改变参与国的内部政治安排为常规条件。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d63-10",
+        "text": "当他国国内政策产生重大跨境影响时，国家可以主动施加政治影响。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1527,6 +2319,30 @@ export const dimensions = [
         "text": "产业政策应优先为本国企业保留一定的国内市场份额。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d64-7",
+        "text": "一般消费品进口应尽可能减少非必要的贸易壁垒。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d64-8",
+        "text": "为维持关键产业的国内供给，可以长期限制部分外国商品的市场份额。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d64-9",
+        "text": "即使外国商品与本国产品竞争，也应优先保持透明开放的进口规则。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d64-10",
+        "text": "政府可以利用进口限制为本国制造业提供发展空间，即使消费成本有所增加。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1572,6 +2388,30 @@ export const dimensions = [
         "text": "当本国财政紧张时，应优先削减非直接互惠的对外援助项目。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d65-7",
+        "text": "国际灾后重建援助应主要依据实际受灾情况分配。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d65-8",
+        "text": "对外援助项目应优先满足援助国的战略合作需求。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d65-9",
+        "text": "富裕国家应为缺乏基本公共卫生资源的地区提供稳定的发展援助。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d65-10",
+        "text": "没有明确本国收益的长期国际发展援助应受到严格预算限制。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1617,6 +2457,30 @@ export const dimensions = [
         "text": "跨国合作应主要依靠各国自愿协调，而非强化常设国际机构。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d66-7",
+        "text": "跨国环境协定可以赋予常设国际机构监督履约的实际权限。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d66-8",
+        "text": "国际组织应主要提供技术协助和协调建议，而不拥有强制执行权。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d66-9",
+        "text": "成员国可以赋予共同机构处理跨境公共事务的约束性裁决权限。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d66-10",
+        "text": "跨国争议应主要通过国家间临时协商解决，而非扩大常设机构权力。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1662,6 +2526,30 @@ export const dimensions = [
         "text": "公共生活补贴应优先采用精准资格审查，而非普遍发放。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d71-7",
+        "text": "基础儿童医疗补助应向符合一般年龄条件的儿童普遍提供。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d71-8",
+        "text": "非缴费型生活补助应重点覆盖通过收入资格审核的人群。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d71-9",
+        "text": "基本老年生活支持不应仅限于通过严格资产审查的人。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d71-10",
+        "text": "公共照护补贴应优先按家庭经济困难程度确定资格，而非普遍覆盖。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1707,6 +2595,30 @@ export const dimensions = [
         "text": "在基本急救得到保障后，常规医疗服务可以主要依靠市场竞争定价。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d72-7",
+        "text": "常见慢性病的必要诊疗应纳入基本公共保障。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d72-8",
+        "text": "非急诊专科服务的价格应更多通过市场竞争形成。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d72-9",
+        "text": "农村居民获得必要的基础诊疗不应取决于商业服务是否有利可图。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d72-10",
+        "text": "在基本急救保障之外，医疗供给应主要依靠不同收费水平的服务机构竞争。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1752,6 +2664,30 @@ export const dimensions = [
         "text": "除面向极端困难群体的救助外，住房配置应尽量交给市场。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d73-7",
+        "text": "租赁市场长期供给不足时，政府应扩大公共租赁住房建设。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d73-8",
+        "text": "一般住宅供应不足应主要通过放宽市场供给限制来解决。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d73-9",
+        "text": "城市更新项目应保留一定规模的可负担公共住房。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d73-10",
+        "text": "普通家庭的住宅配置应主要依靠私人租售市场而非公共分配。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1797,6 +2733,30 @@ export const dimensions = [
         "text": "经济困难地区可以优先推进增长项目，再逐步提高其环保要求。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d74-7",
+        "text": "经济收益较高的工程也应遵守防止不可逆生态损害的限制。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d74-8",
+        "text": "在地区就业严重不足时，可以适度推迟部分非关键环境要求。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d74-9",
+        "text": "公共投资项目应把长期生态修复费用纳入决策成本。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d74-10",
+        "text": "欠发达地区可以阶段性优先发展产业，再逐步提高环境保护要求。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1842,6 +2802,30 @@ export const dimensions = [
         "text": "监管制度应尽量减少新技术从试验进入市场的前置审批。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d75-7",
+        "text": "涉及重要公共服务的人工智能系统应先接受可靠性与风险评估。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d75-8",
+        "text": "低成熟度的新技术在具备基本保障后应尽早获得实际应用机会。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d75-9",
+        "text": "可能造成大范围公共损失的技术应建立部署前的独立安全审查。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d75-10",
+        "text": "新技术监管应优先缩短合规试点进入实际应用的周期。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1887,6 +2871,30 @@ export const dimensions = [
         "text": "为应对人口老龄化，政府应主动通过差异化经济激励影响生育规模。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d76-7",
+        "text": "人口老龄化不应成为限制个人自主生育选择的理由。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d76-8",
+        "text": "政府可以采用差异化公共补助引导家庭生育数量。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d76-9",
+        "text": "人口政策应为不同生育选择提供平等的基本服务条件。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d76-10",
+        "text": "应通过较强的经济激励推动整体生育率接近公共政策目标。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1932,6 +2940,30 @@ export const dimensions = [
         "text": "公共教育应优先培养个人对共同体目标的长期责任意识。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d81-7",
+        "text": "居民可以在履行法定义务后自主决定是否参与额外的共同体活动。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d81-8",
+        "text": "共同体成员应主动承担超出自身直接利益的公共事务责任。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d81-9",
+        "text": "个人不应仅因选择与所在群体不同的生活方式而失去合法权益。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d81-10",
+        "text": "公共教育应把为共同体长期利益承担额外责任作为重要目标。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -1977,6 +3009,30 @@ export const dimensions = [
         "text": "当市场选择导致公共机会明显不均等时，应优先采取平等化措施。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d82-7",
+        "text": "在保障他人基本权利的前提下，应优先尊重个人对合法资源的自主支配。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d82-8",
+        "text": "当资源分配造成严重机会差距时，应优先实施具有约束力的平等化政策。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d82-9",
+        "text": "公共政策在达到既定目标时应尽量减少对个人自主选择的限制。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d82-10",
+        "text": "为实现实质性的社会平等，可以对个人的部分经济选择施加额外约束。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -2022,6 +3078,30 @@ export const dimensions = [
         "text": "即使所有人面对相同规则，持续存在的群体结果差距仍需要政策干预。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d83-7",
+        "text": "公共人才选拔应首先保证所有申请人面对一致且透明的竞争规则。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d83-8",
+        "text": "公共政策公平性应重点考察不同群体最终获得资源的实际差距。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d83-9",
+        "text": "评估教育机会公平时，应优先检查是否存在不平等的准入条件。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d83-10",
+        "text": "即使准入规则相同，群体间持续的结果差异仍应成为政策干预重点。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -2067,6 +3147,30 @@ export const dimensions = [
         "text": "如果反复小规模改革未能解决结构性问题，应优先考虑整体制度替换。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d84-7",
+        "text": "存在明显治理问题的公共制度应优先通过可撤回的局部试点加以改革。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d84-8",
+        "text": "当制度的核心结构长期阻碍改革时，应考虑整体制度替换。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d84-9",
+        "text": "制度调整应尽量保留仍能有效运转的组织和规则。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d84-10",
+        "text": "若长期渐进改革无法改变结构性问题，应优先制定根本重构方案。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -2112,6 +3216,30 @@ export const dimensions = [
         "text": "公共政策的伦理评价应给予可验证的实际后果更高权重。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d85-7",
+        "text": "公共机构不应仅因预计收益较大而突破预先确立的基本伦理边界。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d85-8",
+        "text": "评价例外政策是否正当时，应重点考察其能够避免的实际公共损失。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d85-9",
+        "text": "对公共权力的基本伦理约束应在政策成本上升时继续适用。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d85-10",
+        "text": "当两种政策原则发生冲突时，应给予可验证的实际社会后果更高权重。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   },
@@ -2157,6 +3285,30 @@ export const dimensions = [
         "text": "公共制度设计应更多考虑人类行为中难以被社会环境改变的稳定特质。",
         "direction": 1,
         "source": "original-v0.2"
+      },
+      {
+        "id": "d86-7",
+        "text": "长期改善教育和社区环境能够显著改变居民的社会行为方式。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d86-8",
+        "text": "公共制度设计应充分考虑个体在环境变化后仍持续存在的行为特征。",
+        "direction": 1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d86-9",
+        "text": "有针对性的社会支持可以长期改变部分原有行为倾向。",
+        "direction": -1,
+        "source": "original-v0.7"
+      },
+      {
+        "id": "d86-10",
+        "text": "即使教育和社会环境相近，个体的稳定行为差异仍应被纳入制度设计。",
+        "direction": 1,
+        "source": "original-v0.7"
       }
     ]
   }
@@ -2182,9 +3334,15 @@ export const modes = [
   },
   {
     "id": "full",
-    "title": "完整测试",
+    "title": "长程测试",
     "perAxis": 6,
-    "description": "全部题库 · 约30–48分钟"
+    "description": "每轴六题 · 约30–48分钟"
+  },
+  {
+    "id": "exhaustive",
+    "title": "完整题库",
+    "perAxis": 10,
+    "description": "全部480题 · 约50–80分钟"
   }
 ];
 

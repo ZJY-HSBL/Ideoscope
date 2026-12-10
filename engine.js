@@ -1,7 +1,7 @@
 export const SCALE=[-3,-2,-1,0,1,2,3];
 export function shuffled(list,random=Math.random){const copy=[...list];for(let i=copy.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]];}return copy;}
 export function buildQuiz(dimensions,perAxis,random=Math.random){
- if(![1,2,4,6].includes(perAxis))throw Error("Invalid mode");
+ if(![1,2,4,6,10].includes(perAxis))throw Error("Invalid mode");
  const result=dimensions.flatMap(d=>{
    const left=shuffled(d.items.filter(q=>q.direction===-1),random),right=shuffled(d.items.filter(q=>q.direction===1),random);
    const selected=perAxis===1?[random()<0.5?left[0]:right[0]]:[...left.slice(0,perAxis/2),...right.slice(0,perAxis/2)];
@@ -39,10 +39,10 @@ export function followupQuestions(dimensions,s,random=Math.random,maxAxes=6){
  }),random);
 }
 export function validSession(s,dimensions){
- if(!s||!["quick","standard","deep","full","special"].includes(s.mode)||!Array.isArray(s.questions)||!s.answers||typeof s.answers!=="object"||Array.isArray(s.answers))return false;
+ if(!s||!["quick","standard","deep","full","exhaustive","special"].includes(s.mode)||!Array.isArray(s.questions)||!s.answers||typeof s.answers!=="object"||Array.isArray(s.answers))return false;
  if(s.mode==="special"&&!dimensions.some(d=>d.group===s.group))return false;
- const scope=sessionScope(dimensions,s),counts={quick:[1],standard:[2],deep:[3,4],full:[6],special:[4]},base=s.baseLength??s.questions.length;
- if(!Number.isInteger(base)||!counts[s.mode].includes(base/scope.length)||base>s.questions.length||s.questions.length>scope.length*6)return false;
+ const scope=sessionScope(dimensions,s),counts={quick:[1],standard:[2],deep:[3,4],full:[6],exhaustive:[10],special:[4]},base=s.baseLength??s.questions.length;
+ if(!Number.isInteger(base)||!counts[s.mode].includes(base/scope.length)||base>s.questions.length||s.questions.length>scope.reduce((n,d)=>n+d.items.length,0))return false;
  const byId=new Map(scope.flatMap(d=>d.items.map(q=>[q.id,{...q,dimension:d.id,group:d.group}])));
  if(new Set(s.questions.map(q=>q?.id)).size!==s.questions.length||!s.questions.every(q=>q&&byId.has(q.id)&&["text","direction","dimension","group"].every(k=>q[k]===byId.get(q.id)[k])))return false;
  if(!scope.every(d=>s.questions.slice(0,base).filter(q=>q.dimension===d.id).length===base/scope.length))return false;

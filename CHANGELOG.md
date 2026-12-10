@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.7.0 — 2026-12-10
+- Add 192 original policy scenario statements, bringing the bank to 480 (10 per axis, 5 per direction).
+- Add exhaustive 480-question mode; preserve 288-question long mode and legacy sessions.
+- Extend optional followups to the enlarged bank and test specialist exhaustion.
+- Retain source metadata and static deployment. Independent semantic and psychometric review pending.
+
 ## v0.6.0 — 2026-12-10
 - Eight 24-question specialist tests with scoped reports and PNG export.
 - Optional rule-based followups prioritizing incomplete or divergent answers, with balanced unused items and a maximum of six axes per round.
