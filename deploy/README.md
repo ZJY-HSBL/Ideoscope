@@ -1,16 +1,30 @@
-# Ubuntu / Nginx deployment
+# Deployment
 
-Prerequisites: DNSPod A record `ideoscope` pointing to the existing web server; ports 80/443 available; sudo access; git and nginx installed. Do not alter existing vhosts.
+GitHub Actions tests and publishes a static ZIP, SHA-256 checksum and standalone installer on main pushes. Releases use immutable build tags.
+
+## First install (Ubuntu)
+
+DNS: ideoscope A record pointing to the server, ports 80/443 accessible. Requires Nginx, curl, Python 3, flock and sha256sum. Download the installer from [Releases](https://github.com/ZJY-HSBL/Ideoscope/releases/latest), inspect it, then run:
 
 ```bash
-git clone https://github.com/ZJY-HSBL/Ideoscope.git /tmp/ideoscope-setup
-sudo install -m 0755 /tmp/ideoscope-setup/deploy/ideoscope-deploy.sh /usr/local/sbin/ideoscope-deploy
-sudo ideoscope-deploy main
-sudo install -m 0644 /tmp/ideoscope-setup/deploy/ideoscope.conf /etc/nginx/sites-available/ideoscope.conf
-sudo ln -s /etc/nginx/sites-available/ideoscope.conf /etc/nginx/sites-enabled/ideoscope.conf
-sudo nginx -t && sudo systemctl reload nginx
+curl -fL --http1.1 --retry 3 --connect-timeout 15 https://github.com/ZJY-HSBL/Ideoscope/releases/latest/download/ideoscope-deploy.sh -o /tmp/ideoscope-deploy.sh
+bash -n /tmp/ideoscope-deploy.sh && sudo bash /tmp/ideoscope-deploy.sh --setup
+curl -I http://ideoscope.haishengbulang.cn/
 sudo certbot --nginx -d ideoscope.haishengbulang.cn
-curl -fsS https://ideoscope.haishengbulang.cn/ | head
 ```
 
-Before the vhost install, confirm there is no existing vhost for this hostname. If a symlink already exists, inspect it rather than replacing it. Certbot requires DNS to resolve and HTTP challenge accessibility. Subsequent updates: `sudo ideoscope-deploy main` or specify a commit/tag. Releases are retained and the current symlink is switched atomically. This script does not configure DNS, issue certificates, modify other services, or store credentials.
+The installer creates only the Ideoscope vhost if no existing configuration is found. It does not overwrite existing vhosts or issue certificates automatically. Inspect existing configuration if reported. Verify HTTPS after Certbot.
+
+## Future updates
+
+`sudo ideoscope-deploy` downloads the latest release (no git clone). A specific build tag can be supplied to roll back. Site files are validated and atomically activated; no Nginx reload needed for ordinary updates.
+
+## Network fallback
+
+If the server cannot reach GitHub, download the three release assets in a browser and upload them to the server with FinalShell/SFTP, then run:
+
+```bash
+sudo bash /home/ubuntu/ideoscope-deploy.sh --setup --local /home/ubuntu/ideoscope-site.zip /home/ubuntu/ideoscope-site.zip.sha256
+```
+
+For later offline updates, upload the ZIP and matching checksum from the same release and use `sudo ideoscope-deploy --local /home/ubuntu/ideoscope-site.zip /home/ubuntu/ideoscope-site.zip.sha256`. No SSH credentials are stored in the repository. Actual live activation requires operator access.

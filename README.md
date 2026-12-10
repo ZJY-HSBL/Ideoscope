@@ -40,7 +40,7 @@ python3 -m http.server 8080
 
 ## 部署
 
-参阅 [部署说明](deploy/README.md) 。默认使用静态文件和独立 Nginx 虚拟主机。
+每次推送 main 后，Actions 自动测试并发布静态站点 Release。首次安装见 [部署说明](deploy/README.md)，后续执行 `sudo ideoscope-deploy` 即可更新。
 
 ## License
 
