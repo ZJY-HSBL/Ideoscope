@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.21.0 — 2026-12-11
+- Complete original pixel artwork for all 30 existing historical dossiers; no photo inputs or new network dependencies.
+- Add a responsive portrait gallery with shared filters and direct dossier navigation.
+- Refine pixel face-plane clipping and remove redundant background ornament.
+- Extend automated portrait and gallery checks. Existing 15 comparison models and quiz records remain unchanged.
+
 ## v0.20.1 — 2026-12-10
 - Replace the photo-resampling workflow with fifteen original 64×64 pixel illustrations, one for each current thinker comparison model.
 - Independently design silhouettes, hairstyles, facial hair, glasses, clothes and colors; render discrete pixels locally from editable art specifications.
