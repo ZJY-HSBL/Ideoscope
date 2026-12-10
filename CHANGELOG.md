@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.10.0 — 2026-12-10
+- Redesign home, test cards, quiz, reports and reference libraries with responsive editorial layout.
+- Add persisted system/light/dark theme, keyboard focus and reduced-motion styles.
+- Add question navigation for review and resume; confirm replacement and clearing of local records.
+- Redesign PNG export with separate endpoint labels and score rows; preserve static six-file package.
+- Add UI hook and localization regression checks. Full browser/device and screenshot review pending; English content remains preview.
+
 ## v0.9.0 — 2026-12-10
 - Add locally persisted Simplified Chinese, Traditional Chinese and English interface preview.
 - Translate presentation without modifying question IDs, source text, keys or stored answers; retain original English-preview source body text with visible disclosure.

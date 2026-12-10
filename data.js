@@ -5178,6 +5178,7 @@ const english={
 };
 export function translate(value,locale="zh-CN"){
  if(typeof value!=="string"||locale==="zh-CN")return value;
+ if(locale==="zh-TW"&&Object.hasOwn(uiHant,value))return uiHant[value];
  if(locale==="zh-TW")return [...value].map(c=>hantMap.get(c)??c).join("").replaceAll("發型","髮型").replaceAll("歷史","歷史").replaceAll("週期","週期").replaceAll("軟件","軟體").replaceAll("信息","資訊");
  if(locale!=="en")return value;
  if(Object.hasOwn(english,value))return english[value];
@@ -5202,3 +5203,6 @@ export function translate(value,locale="zh-CN"){
  if(m=value.match(/^(.*) — (.*)$/))return translate(m[1],locale)+" — "+translate(m[2],locale);
  return value;
 }
+
+const uiHant={"开始标准测试":"開始標準測試","了解测量方法":"了解測量方法","测量维度":"測量維度","原创题目":"原創題目","思想条目":"思想條目","历史人物":"歷史人物","综合测试":"綜合測試","思想与历史":"思想與歷史","确定清除本地答题记录？":"確定清除本地答題記錄？","开始新测试将替换上次本地记录。继续？":"開始新測試將替換上次本地記錄。繼續？","答题进度":"答題進度","题号导航":"題號導航","已答题可随时修改，未答题按顺序进行。":"已答題可隨時修改，未答題按順序進行。","继续未答题":"繼續未答題","外观":"外觀","跟随系统":"跟隨系統","浅色":"淺色","深色":"深色"};
+Object.assign(english,{"开始标准测试":"Start standard test","了解测量方法":"Measurement method","测量维度":"Dimensions","原创题目":"Original items","思想条目":"Traditions","历史人物":"Historical thinkers","综合测试":"General tests","思想与历史":"Thought and history","确定清除本地答题记录？":"Clear the local response record?","开始新测试将替换上次本地记录。继续？":"A new test replaces your previous local record. Continue?","答题进度":"Progress","题号导航":"Question navigator","已答题可随时修改，未答题按顺序进行。":"Review answered questions; new questions follow the original order.","继续未答题":"Resume unanswered questions","外观":"Appearance","跟随系统":"System","浅色":"Light","深色":"Dark"});

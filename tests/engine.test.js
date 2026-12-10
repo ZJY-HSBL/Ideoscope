@@ -56,3 +56,12 @@ test("locale changes are presentation only",()=>{
  assert.equal(JSON.stringify(dimensions),before);
  const q=buildQuiz(dimensions,2,()=>0.5);assert.ok(validSession({mode:"standard",questions:q,answers:{},index:0},dimensions));
 });
+
+import {readFileSync} from "node:fs";
+test("v0.10 UI hooks and translations",()=>{
+ const html=readFileSync(new URL("../index.html",import.meta.url),"utf8"),css=readFileSync(new URL("../style.css",import.meta.url),"utf8"),app=readFileSync(new URL("../app.js",import.meta.url),"utf8");
+ for(const id of ["theme","locale","app","library","figures","about","footer-label"])assert.ok(html.includes('id="'+id+'"'));
+ assert.ok(css.includes("prefers-color-scheme:dark"));assert.ok(css.includes("prefers-reduced-motion"));assert.ok(css.includes("@media print"));
+ assert.equal(translate("题号导航","en"),"Question navigator");assert.equal(translate("题号导航","zh-TW"),"題號導航");assert.equal(translate("浅色","zh-TW"),"淺色");
+ assert.ok(app.includes('ideoscope.theme'));assert.ok(app.includes('question-grid'));assert.ok(app.includes('navigator')||app.includes('question-map'));
+});
