@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.9.0 — 2026-12-10
+- Add locally persisted Simplified Chinese, Traditional Chinese and English interface preview.
+- Translate presentation without modifying question IDs, source text, keys or stored answers; retain original English-preview source body text with visible disclosure.
+- Add localized controls, axis labels, catalog search and image-report headings.
+- Retain six-file static archive compatibility. Traditional wording and complete English content require further editorial review; browser acceptance pending.
+
 ## v0.8.0 — 2026-12-10
 - Expand catalog to 48 political thought entries and 30 historical profiles (60 issue summaries).
 - Add Chinese modern, South Asian, African, Latin American and ecological traditions.

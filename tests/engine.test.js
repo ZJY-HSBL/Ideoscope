@@ -44,3 +44,15 @@ test("specialist followups stay in scope and stop at exhaustion",()=>{
 test("v0.7 legacy item IDs and full test expansion",()=>{const legacy=dimensions.map(d=>({...d,items:d.items.slice(0,6)}));const questions=buildQuiz(legacy,6,()=>0.5);assert.equal(questions.length,288);assert.ok(validSession({mode:"full",questions,answers:{},index:0},dimensions));const all=buildQuiz(dimensions,10,()=>0.5);assert.equal(all.length,480);assert.ok(validSession({mode:"exhaustive",questions:all,answers:{},index:0},dimensions));assert.ok(dimensions.every(d=>d.items.slice(6).every(q=>q.source==="original-v0.7")));});
 
 test("expanded regional coverage and explicit environmental category",()=>{for(const region of ["中国近现代","南亚思想","非洲思想","拉丁美洲思想"])assert.ok(people.some(p=>p.region===region));for(const family of ["生态与发展","中国近现代思想","亚洲与反殖民思想","非洲与反殖民思想","拉丁美洲思想"])assert.ok(ideologies.some(e=>e.family===family));});
+
+import {translate,locales} from "../data.js";
+test("locale changes are presentation only",()=>{
+ assert.deepEqual(locales,["zh-CN","zh-TW","en"]);
+ assert.equal(translate("政治价值观测试","zh-TW"),"政治價值觀測試");
+ assert.equal(translate("非常同意","en"),"Strongly agree");
+ assert.equal(translate("48 道题 · 48 个维度","en"),"48 questions · 48 dimensions");
+ const before=JSON.stringify(dimensions);
+ for(const d of dimensions){assert.notEqual(translate(d.name,"en"),d.name);assert.ok(translate(d.left,"en"));assert.ok(translate(d.right,"en"));for(const q of d.items)assert.ok(translate(q.text,"zh-TW"));}
+ assert.equal(JSON.stringify(dimensions),before);
+ const q=buildQuiz(dimensions,2,()=>0.5);assert.ok(validSession({mode:"standard",questions:q,answers:{},index:0},dimensions));
+});
