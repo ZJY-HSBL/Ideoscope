@@ -5209,3 +5209,6 @@ Object.assign(english,{"开始标准测试":"Start standard test","了解测量�
 
 Object.assign(english,{"48 个维度，480 道题。选择测试长度，完成后查看各维度结果。":"48 dimensions, 480 questions. Choose a test length to see your results.","题":"items","每项24题，覆盖6个维度。":"24 questions across six dimensions per topic.","资料库":"Reference","关于测试":"About the test","答题记录仅保存在当前浏览器。":"Answers are stored in this browser only.","本测试未经心理测量验证，结果仅供参考。":"This survey is not psychometrically validated. Results are for reference.","测试结果":"Test results"});
 Object.assign(uiHant,{"48 个维度，480 道题。选择测试长度，完成后查看各维度结果。":"48 個維度，480 道題。選擇測試長度，完成後查看各維度結果。","题":"題","每项24题，覆盖6个维度。":"每項24題，覆蓋6個維度。","资料库":"資料庫","关于测试":"關於測試","答题记录仅保存在当前浏览器。":"答題記錄僅保存在當前瀏覽器。","本测试未经心理测量验证，结果仅供参考。":"本測試未經心理測量驗證，結果僅供參考。","测试结果":"測試結果"});
+
+Object.assign(english,{"48 个维度 · 480 道题":"48 dimensions · 480 questions","选择测试长度":"Choose test length","开始测试":"Start test"});
+Object.assign(uiHant,{"48 个维度 · 480 道题":"48 個維度 · 480 道題","选择测试长度":"選擇測試長度","开始测试":"開始測試"});

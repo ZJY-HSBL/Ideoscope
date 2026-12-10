@@ -19,6 +19,17 @@ jobs:
           node-version: '22'
       - run: npm test
       - run: node --check app.js
+      - name: Browser acceptance
+        run: |
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+          node scripts/browser-smoke.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ui-checks
+          path: ui-checks/
+          if-no-files-found: ignore
       - run: bash -n deploy/ideoscope-deploy.sh
       - run: bash -n deploy/ideoscope-auto-update.sh
       - name: Package site

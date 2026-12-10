@@ -67,3 +67,5 @@ test("v0.10 UI hooks and translations",()=>{
 });
 
 test("home contains direct test navigation without promotional copy",()=>{const app=readFileSync(new URL("../app.js",import.meta.url),"utf8");assert.ok(app.includes("mode-list"));assert.ok(app.includes("topic-list"));assert.ok(!app.includes("思想，不止一条轴"));assert.ok(!app.includes("ATLAS OF VALUES"));assert.ok(!app.includes("hero-art"));});
+
+test("atlas and dossier UI hooks preserve core navigation",()=>{const app=readFileSync(new URL("../app.js",import.meta.url),"utf8");for(const hook of ["atlas-topic","catalog-index","catalog-reader","start-test","groupTone"])assert.ok(app.includes(hook));assert.ok(!app.includes("ATLAS OF VALUES"));});

@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.11.0 — 2026-12-10
+- Replace generic homepage with an eight-topic atlas showing all 48 actual axis labels and direct specialist test links, plus a compact radio-based general test selector.
+- Add searchable catalog index and dedicated dossier reader, topic color coding and restrained typography. No fabricated portraits or promotional slogans.
+- Add real Chromium release smoke checks with desktop, dark, mobile, quiz, report and dossier screenshot artifacts; require browser check before release.
+- Keep the six-file deployment package and all data and scoring behavior.
+
 ## v0.10.1 — 2026-12-10
 - Remove promotional slogan, decorative hero graphic, numbered English section labels, and homepage metric cards.
 - Replace landing page with direct test list, compact topic selector and reference sidebar; neutral colors, smaller type, flat library rows.
