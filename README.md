@@ -1,1 +1,47 @@
 # Ideoscope
+
+多维政治价值观测试。基于具体政策陈述观察观点分布，不将个人简化为单一左右翼标签。
+
+拟部署地址：https://ideoscope.haishengbulang.cn/ （待 DNS、Nginx 和 HTTPS 配置）
+
+## 当前版本 · v0.1.0
+
+- 8 个主题，48 个轴，144 道原创试测题；48 / 96 / 144 题模式。
+- 七级同意量表，独立的无法判断选项，随机题序、返回上一题、本地续答。
+- 逐轴方向和有效回答数、JSON 导出、打印报告。
+- 无后端、账号、第三方依赖或分析追踪。
+
+此版本只包含探索性自我报告，不是经过验证的心理测量工具。思想流派、历史人物、外部题库、多语言尚未实现。
+
+## 本地运行
+
+需要 Python 3；测试需要 Node.js 22。
+
+```sh
+npm test
+python3 -m http.server 8080
+```
+
+浏览 http://localhost:8080 。无需 npm install。
+
+## 数据和方法
+
+`data.js` 中的题目为原创首版试测陈述，每轴三题，方向由人工预设。计分取有效答题方向的均值，映射为 -100 至 100。无回答和中立分开。不声称精确识别个人政治身份。不同轴可能相关，未来需要验证题目区分度、反向题和跨文化等价性。
+
+## 后续数据来源（尚未导入）
+
+- [8values](https://github.com/8values/8values.github.io)
+- [9Axes](https://9axes.github.io/)
+- [PolitiScales](https://github.com/usatsuki/PolitiscalesR)
+- [World Values Survey](https://www.worldvaluessurvey.org/)
+- [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/)
+
+逐项核查再分发许可、来源、翻译和权重，避免把未经证实的人物观点当作事实。
+
+## 部署
+
+参阅 [部署说明](deploy/README.md) 。默认使用静态文件和独立 Nginx 虚拟主机。
+
+## License
+
+MIT (software and original pilot content). External materials are not included.
