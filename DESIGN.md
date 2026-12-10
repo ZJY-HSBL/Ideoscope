@@ -1,0 +1,29 @@
+# Ideoscope interface design
+
+## Product scope
+A browser-local political values questionnaire and reference reader. The main jobs are choosing a test, answering, reading a result, understanding evidence and saving a report. No marketing slogans or decorative landing-page hero.
+
+## Sources for the review
+- Anthropic Frontend Design: https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md
+- Impeccable: https://github.com/pbakaus/impeccable (design direction, critique, audit)
+- Vercel Web Interface Guidelines: https://vercel.com/design/guidelines
+
+These public guidelines are read and applied as design references; no external executable skill was installed in the runtime. Their content is not vendored.
+
+## Design decisions
+- Use a cool white reading surface, ink #1d2635, muted text #5e6978, border #d8dee7, action #234f88. Spectrum endpoints #3567a8 and #ad513f indicate opposing ends only, not political camps. Use the dark palette from CSS tokens.
+- Native CJK typefaces for reliable local rendering; no external font calls. Clear hierarchy, tabular numbers, no all-caps eyebrows, generic slogan, ornamental arrows, hero graphic, fabricated portraits or newspaper imitation.
+- Home: one integrated test-length selector followed by the actual eight-topic index. Topic colors locate categories, not political preferences.
+- Quiz: a seven-position agreement scale on wide screens; vertically ordered accessible controls on narrow screens. Unsure is a separate option. Keyboard and question navigation remain.
+- Results: ideological reference and historical comparison sit together at the top. The spectrum is the primary graphic. Keep evidence collapsed until requested, retain all evidence, use explicit endpoint values and missing-state labels. Do not add an identity claim or infer missing answers.
+- Reference library: searchable index and reading pane. Do not replace data with visual filler.
+- Responsive layout, native buttons and radios, focus indicator, no horizontal page overflow, no gratuitous animation. All data and computation stay local.
+
+## Review gates
+1. Compare screenshots at desktop, tablet, and phone sizes; check real text, no overflow, no inaccessible clipped controls, consistent color and type.
+2. Complete a real test, review the result, verify missing data, historical evidence, download PNG and JSON, reload existing records, test dark mode and language.
+3. Preserve every existing quiz mode, question ID, source, computation and deployment contract. Verify changes with the Chromium smoke test before release.
+4. Do not claim a human visual review from a successful automated test alone. Aesthetic evaluation requires inspecting rendered screenshots.
+
+## Prior issues addressed
+Remove the cream/serif newspaper styling, decorative section numbering and fragmented top-level cards. Make the actual test-length choice prominent, shorten the result's first screen by collapsing historical evidence, keep comparison scope explicit. Further visual review and accessibility testing may identify additional changes.

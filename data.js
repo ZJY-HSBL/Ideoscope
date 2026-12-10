@@ -6169,3 +6169,5 @@ export const thinkerProfiles=[
 ];
 
 Object.assign(english,{"历史思想人物对照":"Historical thinker comparison","选定议题最接近":"Closest on selected issues","其他接近人物":"Other close thinkers","查看人物档案":"View historical profile","人物对照依据":"Comparison evidence","历史人物并未填写本问卷。仅对照所列三个议题，不代表完整思想相似度。":"Historical figures did not take this survey. Only the three listed issues are compared, not their entire philosophies.","当前没有足够明确的历史人物对照结果。":"No sufficiently clear historical comparison.","专项测试不进行跨主题人物对照。":"Topic tests do not produce cross-theme historical comparisons.","对照议题":"Compared issues","相近":"Aligned","分歧":"Disagreement","中间倾向":"Mixed or neutral","所涉著作与语境":"Works and context"});Object.assign(uiHant,{"历史思想人物对照":"歷史思想人物對照","选定议题最接近":"選定議題最接近","其他接近人物":"其他接近人物","查看人物档案":"查看人物檔案","人物对照依据":"人物對照依據","历史人物并未填写本问卷。仅对照所列三个议题，不代表完整思想相似度。":"歷史人物並未填寫本問卷。僅對照所列三個議題，不代表完整思想相似度。","当前没有足够明确的历史人物对照结果。":"當前沒有足夠明確的歷史人物對照結果。","专项测试不进行跨主题人物对照。":"專項測試不進行跨主題人物對照。","对照议题":"對照議題","相近":"相近","分歧":"分歧","中间倾向":"中間傾向","所涉著作与语境":"所涉著作與語境"});
+
+Object.assign(english,{"48 个维度，480 道题":"48 dimensions, 480 questions"});Object.assign(uiHant,{"48 个维度，480 道题":"48 個維度，480 道題"});

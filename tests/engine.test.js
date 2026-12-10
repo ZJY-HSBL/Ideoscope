@@ -104,3 +104,5 @@ test("historical profiles use three documented anchors and abstain for missing d
  assert.equal(compareThinkers(r.map(d=>({...d,score:d.id===p.anchors[0].axis?null:d.score})),[p]).status,"insufficient");
  const tied=compareThinkers(r,[p,{...p,id:"tie"}]);assert.equal(tied.close,true);assert.equal(tied.coLeaders.length,2);
 });
+
+test("v0.15 design guardrails",()=>{const app=readFileSync(new URL("../app.js",import.meta.url),"utf8"),css=readFileSync(new URL("../style.css",import.meta.url),"utf8");assert.ok(app.includes("general-test"));assert.ok(app.includes("result-conclusions"));assert.ok(!app.includes('node("span","atlas-no"'));assert.ok(!css.includes("Georgia,serif"));assert.ok(css.includes("repeat(7,minmax(0,1fr))"));});

@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.15.0 — 2026-12-10
+- Replace cream/serif and newspaper styling with a cool, practical questionnaire interface; remove ornamental section numbers.
+- Prioritize a single general test selector; use a seven-point desktop answer scale and mobile vertical choices.
+- Put ideological reference and historical comparison together; collapse source evidence by default and show aligned topics at a glance.
+- Rewrite CSS as one coherent token system and document design constraints in DESIGN.md using public frontend design guidance.
+- Extend Chromium acceptance with tablet layout and result first-screen screenshots. No new data or match rules; preserve six-file deployment.
+
 ## v0.14.0 — 2026-12-10
 - Add documented historical thinker comparisons below ideological references; 11 figures, 33 issue anchors, explicit work/source context and caveats.
 - Show aligned counts, individual disagreements and close ties instead of full-person similarity percentages. Abstain for specialist, missing or weak data.
