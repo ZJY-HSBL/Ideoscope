@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.16.0 — 2026-12-10
+- Expand to 54 catalog entries and 24 editorial ideology models with six new references.
+- Require core-issue alignment, avoid rewarding missing non-core answers, retain close ties and expandable rankings.
+- Preserve all question IDs, historical comparisons and existing report export. Add regression tests for missing and conflicting core issues.
+
 ## v0.15.0 — 2026-12-10
 - Replace cream/serif and newspaper styling with a cool, practical questionnaire interface; remove ornamental section numbers.
 - Prioritize a single general test selector; use a seven-point desktop answer scale and mobile vertical choices.

@@ -4208,6 +4208,112 @@ export const ideologies = [
       "d55"
     ],
     "caveat": "内部存在多种哲学方法，不应将其等同于任何单一政府或政党。"
+  },
+  {
+    "id": "civic-nationalism",
+    "name": "公民民族主义",
+    "en": "Civic nationalism",
+    "family": "国家与世界",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy — Nationalism",
+      "url": "https://plato.stanford.edu/entries/nationalism/"
+    },
+    "summary": "以共同公民身份和公共政治制度为国家认同基础，强调政治共同体的自主性。",
+    "topics": [
+      "d52",
+      "d51"
+    ],
+    "caveat": "公民民族主义不必否定文化认同；此处选取重视平等公民身份与制度的版本。"
+  },
+  {
+    "id": "national-conservatism",
+    "name": "国家保守主义",
+    "en": "National conservatism",
+    "family": "传统与共同体",
+    "period": "近现代",
+    "source": {
+      "title": "National Conservatism — 2022 statement of principles (primary source)",
+      "url": "https://nationalconservatism.org/national-conservatism-a-statement-of-principles/"
+    },
+    "summary": "以民族国家自主、历史文化传承与传统家庭为重要政治目标。",
+    "topics": [
+      "d51",
+      "d41",
+      "d55"
+    ],
+    "caveat": "依据2022年纲领的部分立场构造示例；不是所有保守主义者的共同立场，也不等于族裔民族主义。"
+  },
+  {
+    "id": "one-nation-conservatism",
+    "name": "一国保守主义",
+    "en": "One-nation conservatism",
+    "family": "传统与共同体",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy — Conservatism",
+      "url": "https://plato.stanford.edu/entries/conservatism/"
+    },
+    "summary": "英国保守主义中的社会改革路线，将制度连续性与缓和社会阶层分裂相结合。",
+    "topics": [
+      "d41",
+      "d13",
+      "d71"
+    ],
+    "caveat": "这是对迪斯雷利式社会改革传统的当代示例，不能视为其个人对现代政策的答案。"
+  },
+  {
+    "id": "democratic-planning",
+    "name": "民主计划社会主义",
+    "en": "Democratic planning socialism",
+    "family": "经济与分配",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy — Socialism",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    "summary": "主张在社会所有的基础上，以民主参与和公开协商组织经济计划。",
+    "topics": [
+      "d11",
+      "d12",
+      "d21"
+    ],
+    "caveat": "计划经济的民主版本，不等于历史上的所有计划经济制度。"
+  },
+  {
+    "id": "green-politics",
+    "name": "绿色政治",
+    "en": "Green politics",
+    "family": "生态与发展",
+    "period": "近现代",
+    "source": {
+      "title": "Global Greens Charter — reproduced in EU Official Journal (primary source)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AC%3A2017%3A364%3AFULL"
+    },
+    "summary": "将生态可持续性、基层参与、社会公平与文化多样性结合。",
+    "topics": [
+      "d74",
+      "d21"
+    ],
+    "caveat": "以宪章列举的议题为参考；绿色运动内部政策并不完全相同。"
+  },
+  {
+    "id": "egalitarian-liberal-feminism",
+    "name": "平等自由女性主义",
+    "en": "Egalitarian liberal feminism",
+    "family": "自由与权利",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy — Liberal Feminism",
+      "url": "https://plato.stanford.edu/entries/feminism-liberal/"
+    },
+    "summary": "重视女性的个人与政治自主，并讨论公共制度保障实质平等的条件。",
+    "topics": [
+      "d44",
+      "d81",
+      "d21"
+    ],
+    "caveat": "是自由女性主义中的平等主义路线，不代表所有女性主义思想，也不表示测试者的性别。"
   }
 ];
 
@@ -5253,6 +5359,11 @@ export const ideologyProfiles = [
         "axis": "d82",
         "direction": -1
       }
+    ],
+    "core": [
+      "d11",
+      "d12",
+      "d24"
     ]
   },
   {
@@ -5290,6 +5401,11 @@ export const ideologyProfiles = [
         "axis": "d81",
         "direction": -1
       }
+    ],
+    "core": [
+      "d31",
+      "d71",
+      "d12"
     ]
   },
   {
@@ -5327,6 +5443,11 @@ export const ideologyProfiles = [
         "axis": "d82",
         "direction": -1
       }
+    ],
+    "core": [
+      "d24",
+      "d81",
+      "d11"
     ]
   },
   {
@@ -5364,6 +5485,11 @@ export const ideologyProfiles = [
         "axis": "d81",
         "direction": 1
       }
+    ],
+    "core": [
+      "d21",
+      "d22",
+      "d35"
     ]
   },
   {
@@ -5401,6 +5527,11 @@ export const ideologyProfiles = [
         "axis": "d72",
         "direction": -1
       }
+    ],
+    "core": [
+      "d11",
+      "d12",
+      "d15"
     ]
   },
   {
@@ -5438,6 +5569,11 @@ export const ideologyProfiles = [
         "axis": "d82",
         "direction": 1
       }
+    ],
+    "core": [
+      "d11",
+      "d21",
+      "d26"
     ]
   },
   {
@@ -5475,6 +5611,11 @@ export const ideologyProfiles = [
         "axis": "d72",
         "direction": -1
       }
+    ],
+    "core": [
+      "d12",
+      "d71",
+      "d13"
     ]
   },
   {
@@ -5512,6 +5653,11 @@ export const ideologyProfiles = [
         "axis": "d83",
         "direction": 1
       }
+    ],
+    "core": [
+      "d11",
+      "d15",
+      "d82"
     ]
   },
   {
@@ -5549,6 +5695,10 @@ export const ideologyProfiles = [
         "axis": "d86",
         "direction": 1
       }
+    ],
+    "core": [
+      "d41",
+      "d84"
     ]
   },
   {
@@ -5586,6 +5736,10 @@ export const ideologyProfiles = [
         "axis": "d51",
         "direction": -1
       }
+    ],
+    "core": [
+      "d81",
+      "d41"
     ]
   },
   {
@@ -5623,6 +5777,10 @@ export const ideologyProfiles = [
         "axis": "d81",
         "direction": 1
       }
+    ],
+    "core": [
+      "d51",
+      "d55"
     ]
   },
   {
@@ -5660,6 +5818,11 @@ export const ideologyProfiles = [
         "axis": "d84",
         "direction": -1
       }
+    ],
+    "core": [
+      "d51",
+      "d52",
+      "d31"
     ]
   },
   {
@@ -5697,6 +5860,10 @@ export const ideologyProfiles = [
         "axis": "d54",
         "direction": -1
       }
+    ],
+    "core": [
+      "d55",
+      "d66"
     ]
   },
   {
@@ -5734,6 +5901,11 @@ export const ideologyProfiles = [
         "axis": "d84",
         "direction": 1
       }
+    ],
+    "core": [
+      "d24",
+      "d15",
+      "d23"
     ]
   },
   {
@@ -5771,6 +5943,11 @@ export const ideologyProfiles = [
         "axis": "d35",
         "direction": -1
       }
+    ],
+    "core": [
+      "d24",
+      "d81",
+      "d83"
     ]
   },
   {
@@ -5808,6 +5985,11 @@ export const ideologyProfiles = [
         "axis": "d83",
         "direction": 1
       }
+    ],
+    "core": [
+      "d11",
+      "d15",
+      "d21"
     ]
   },
   {
@@ -5845,6 +6027,10 @@ export const ideologyProfiles = [
         "axis": "d84",
         "direction": -1
       }
+    ],
+    "core": [
+      "d41",
+      "d43"
     ]
   },
   {
@@ -5882,6 +6068,260 @@ export const ideologyProfiles = [
         "axis": "d56",
         "direction": 1
       }
+    ],
+    "core": [
+      "d46",
+      "d54"
+    ]
+  },
+  {
+    "id": "civic-nationalism",
+    "anchors": [
+      {
+        "axis": "d52",
+        "direction": -1
+      },
+      {
+        "axis": "d51",
+        "direction": -1
+      },
+      {
+        "axis": "d55",
+        "direction": -1
+      },
+      {
+        "axis": "d25",
+        "direction": -1
+      },
+      {
+        "axis": "d26",
+        "direction": -1
+      },
+      {
+        "axis": "d22",
+        "direction": -1
+      },
+      {
+        "axis": "d35",
+        "direction": -1
+      },
+      {
+        "axis": "d31",
+        "direction": -1
+      }
+    ],
+    "core": [
+      "d52",
+      "d51"
+    ]
+  },
+  {
+    "id": "national-conservatism",
+    "anchors": [
+      {
+        "axis": "d51",
+        "direction": -1
+      },
+      {
+        "axis": "d55",
+        "direction": -1
+      },
+      {
+        "axis": "d41",
+        "direction": -1
+      },
+      {
+        "axis": "d43",
+        "direction": 1
+      },
+      {
+        "axis": "d53",
+        "direction": 1
+      },
+      {
+        "axis": "d54",
+        "direction": 1
+      },
+      {
+        "axis": "d11",
+        "direction": 1
+      },
+      {
+        "axis": "d42",
+        "direction": 1
+      }
+    ],
+    "core": [
+      "d51",
+      "d41",
+      "d55"
+    ]
+  },
+  {
+    "id": "one-nation-conservatism",
+    "anchors": [
+      {
+        "axis": "d41",
+        "direction": -1
+      },
+      {
+        "axis": "d84",
+        "direction": -1
+      },
+      {
+        "axis": "d81",
+        "direction": 1
+      },
+      {
+        "axis": "d11",
+        "direction": 1
+      },
+      {
+        "axis": "d13",
+        "direction": -1
+      },
+      {
+        "axis": "d16",
+        "direction": -1
+      },
+      {
+        "axis": "d71",
+        "direction": -1
+      },
+      {
+        "axis": "d24",
+        "direction": -1
+      }
+    ],
+    "core": [
+      "d41",
+      "d13",
+      "d71"
+    ]
+  },
+  {
+    "id": "democratic-planning",
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": -1
+      },
+      {
+        "axis": "d12",
+        "direction": -1
+      },
+      {
+        "axis": "d15",
+        "direction": -1
+      },
+      {
+        "axis": "d21",
+        "direction": -1
+      },
+      {
+        "axis": "d22",
+        "direction": -1
+      },
+      {
+        "axis": "d13",
+        "direction": -1
+      },
+      {
+        "axis": "d24",
+        "direction": -1
+      },
+      {
+        "axis": "d82",
+        "direction": 1
+      }
+    ],
+    "core": [
+      "d11",
+      "d12",
+      "d21"
+    ]
+  },
+  {
+    "id": "green-politics",
+    "anchors": [
+      {
+        "axis": "d74",
+        "direction": -1
+      },
+      {
+        "axis": "d21",
+        "direction": -1
+      },
+      {
+        "axis": "d23",
+        "direction": -1
+      },
+      {
+        "axis": "d13",
+        "direction": -1
+      },
+      {
+        "axis": "d44",
+        "direction": -1
+      },
+      {
+        "axis": "d46",
+        "direction": -1
+      },
+      {
+        "axis": "d62",
+        "direction": -1
+      },
+      {
+        "axis": "d65",
+        "direction": -1
+      }
+    ],
+    "core": [
+      "d74",
+      "d21"
+    ]
+  },
+  {
+    "id": "egalitarian-liberal-feminism",
+    "anchors": [
+      {
+        "axis": "d44",
+        "direction": -1
+      },
+      {
+        "axis": "d43",
+        "direction": -1
+      },
+      {
+        "axis": "d81",
+        "direction": -1
+      },
+      {
+        "axis": "d21",
+        "direction": -1
+      },
+      {
+        "axis": "d31",
+        "direction": -1
+      },
+      {
+        "axis": "d71",
+        "direction": -1
+      },
+      {
+        "axis": "d13",
+        "direction": -1
+      },
+      {
+        "axis": "d45",
+        "direction": -1
+      }
+    ],
+    "core": [
+      "d44",
+      "d81",
+      "d21"
     ]
   }
 ];
@@ -6171,3 +6611,5 @@ export const thinkerProfiles=[
 Object.assign(english,{"历史思想人物对照":"Historical thinker comparison","选定议题最接近":"Closest on selected issues","其他接近人物":"Other close thinkers","查看人物档案":"View historical profile","人物对照依据":"Comparison evidence","历史人物并未填写本问卷。仅对照所列三个议题，不代表完整思想相似度。":"Historical figures did not take this survey. Only the three listed issues are compared, not their entire philosophies.","当前没有足够明确的历史人物对照结果。":"No sufficiently clear historical comparison.","专项测试不进行跨主题人物对照。":"Topic tests do not produce cross-theme historical comparisons.","对照议题":"Compared issues","相近":"Aligned","分歧":"Disagreement","中间倾向":"Mixed or neutral","所涉著作与语境":"Works and context"});Object.assign(uiHant,{"历史思想人物对照":"歷史思想人物對照","选定议题最接近":"選定議題最接近","其他接近人物":"其他接近人物","查看人物档案":"查看人物檔案","人物对照依据":"人物對照依據","历史人物并未填写本问卷。仅对照所列三个议题，不代表完整思想相似度。":"歷史人物並未填寫本問卷。僅對照所列三個議題，不代表完整思想相似度。","当前没有足够明确的历史人物对照结果。":"當前沒有足夠明確的歷史人物對照結果。","专项测试不进行跨主题人物对照。":"專項測試不進行跨主題人物對照。","对照议题":"對照議題","相近":"相近","分歧":"分歧","中间倾向":"中間傾向","所涉著作与语境":"所涉著作與語境"});
 
 Object.assign(english,{"48 个维度，480 道题":"48 dimensions, 480 questions"});Object.assign(uiHant,{"48 个维度，480 道题":"48 個維度，480 道題"});
+
+Object.assign(english,{"公民民族主义":"Civic nationalism","国家保守主义":"National conservatism","一国保守主义":"One-nation conservatism","民主计划社会主义":"Democratic planning socialism","绿色政治":"Green politics","平等自由女性主义":"Egalitarian liberal feminism","共同最接近的意识形态":"Closest ideological references","核心议题":"Core issues","区分议题":"Distinguishing issues","与次近流派的区别":"Differences from next closest tradition","核心议题缺失或反向的流派不参与排名。未答议题不增加匹配分。":"Profiles with missing or conflicting core issues are not ranked. Unanswered issues add no matching points.","查看全部匹配结果":"View all matches"});

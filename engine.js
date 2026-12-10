@@ -79,12 +79,17 @@ export function matchIdeologies(results,profiles,{special=false}={}){
  const ranked=profiles.flatMap(p=>{
   const evidence=p.anchors.filter(a=>byId.has(a.axis)).map(a=>{const d=byId.get(a.axis);return {axis:a.axis,direction:a.direction,score:d.score,alignment:d.score*a.direction}});
   if(evidence.length<6)return [];
-  const value=evidence.reduce((s,e)=>s+e.alignment,0)/evidence.length;
+  const core=p.core??[];
+  if(core.some(id=>!evidence.some(e=>e.axis===id&&e.alignment>=25)))return [];
+  // Unanswered non-core anchors contribute zero directional alignment, not positive evidence.
+  const value=evidence.reduce((s,e)=>s+e.alignment,0)/p.anchors.length;
   const agreement=Math.round((100+value)/2);
-  return [{id:p.id,agreement,coverage:evidence.length,total:p.anchors.length,evidence,value}];
- }).sort((a,b)=>b.value-a.value||b.coverage-a.coverage||a.id.localeCompare(b.id));
- if(!ranked.length||ranked[0].value<20)return {status:"insufficient",matches:[]};
- return {status:"matched",close:ranked.length>1&&ranked[0].agreement-ranked[1].agreement<=3,matches:ranked.slice(0,3).map(({value,...m})=>m)};
+  return [{id:p.id,agreement,coverage:evidence.length,total:p.anchors.length,evidence,core,value}];
+ }).filter(m=>m.value>=20).sort((a,b)=>b.value-a.value||b.coverage-a.coverage||a.id.localeCompare(b.id));
+ if(!ranked.length)return {status:"insufficient",matches:[]};
+ const coLeaders=ranked.filter(m=>ranked[0].value-m.value<=6).map(m=>m.id);
+ const matches=ranked.map(({value,...m})=>m);
+ return {status:"matched",close:coLeaders.length>1,coLeaders,matches:matches.slice(0,Math.max(3,coLeaders.length)),allMatches:matches};
 }
 
 /** Historical comparison is deliberately restricted to three fully observed,
