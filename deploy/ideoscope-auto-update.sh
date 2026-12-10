@@ -43,19 +43,24 @@ UNIT
   exit 0
 fi
 [[ $# -eq 0 ]] || { echo "Usage: ideoscope-auto-update [--install]" >&2; exit 2; }
-tmp=$(mktemp)
-trap 'rm -f "$tmp"' EXIT
-# A small release checksum request avoids repeated API polling and ZIP downloads.
-curl --fail --location --http1.1 --proxy "$proxy" --noproxy "" --retry 2 --retry-delay 2 --connect-timeout 10 --max-time 30 --silent --show-error https://github.com/ZJY-HSBL/Ideoscope/releases/latest/download/ideoscope-site.zip.sha256 -o "$tmp"
-read -r expected filename < "$tmp"
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+fetch() {
+  curl --fail --location --http1.1 --proxy "$proxy" --noproxy "" --retry 2 --retry-delay 2 --connect-timeout 10 --max-time 30 --silent --show-error -H 'Cache-Control: no-cache' "$1" -o "$2"
+}
+# Resolve one immutable release tag, then use that same tag for checksum and deployment.
+fetch "https://api.github.com/repos/ZJY-HSBL/Ideoscope/releases/latest?t=$(date +%s)" "$tmp/release.json"
+tag=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["tag_name"])' "$tmp/release.json")
+[[ "$tag" =~ ^build-[0-9a-f]{40}$ || "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[a-zA-Z0-9.-]+)?$ ]] || { echo "Invalid release tag; leaving current site unchanged." >&2; exit 1; }
+echo "Latest tested release: $tag"
+fetch "https://github.com/ZJY-HSBL/Ideoscope/releases/download/$tag/ideoscope-site.zip.sha256" "$tmp/checksum"
+read -r expected filename < "$tmp/checksum"
 [[ "$expected" =~ ^[a-fA-F0-9]{64}$ && "$filename" == ideoscope-site.zip ]] || { echo "Invalid release checksum; leaving current site unchanged." >&2; exit 1; }
 current=$(readlink -f "$root/current")
 if [[ "$current" == "$root/releases/${expected,,}" ]]; then
   echo "Already current: ${expected,,}"
   exit 0
 fi
-echo "New tested release detected; delegating verified installation."
-# The existing deploy command owns the deployment lock, validates the release
-# and atomically switches current only after all required files are staged.
-HTTPS_PROXY="$proxy" https_proxy="$proxy" NO_PROXY= no_proxy= "$deploy"
+echo "New tested release detected: $tag; delegating verified installation."
+HTTPS_PROXY="$proxy" https_proxy="$proxy" NO_PROXY= no_proxy= "$deploy" "$tag"
 echo "Active release: $(readlink -f "$root/current")"
