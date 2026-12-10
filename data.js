@@ -9350,3 +9350,191 @@ Object.assign(english,{"暂无可靠肖像":"No verified portrait","像素肖像
 Object.assign(english,{"原创像素肖像":"Original pixel illustration","历史样貌参考":"Historical appearance reference","艺术化演绎，非历史实像。":"Artistic interpretation, not an authenticated likeness.","根据历史肖像特征创作，并非照片滤镜。":"Original artwork inspired by historical portrait features, not a photo filter.","暂无原创肖像":"Original portrait unavailable"});Object.assign(uiHant,{"原创像素肖像":"原創像素肖像","历史样貌参考":"歷史樣貌參考","艺术化演绎，非历史实像。":"藝術化演繹，非歷史實像。","根据历史肖像特征创作，并非照片滤镜。":"根據歷史肖像特徵創作，並非照片濾鏡。","暂无原创肖像":"暫無原創肖像"});
 
 Object.assign(english,{"人物图鉴":"Portrait gallery","列表":"List","图鉴":"Gallery","返回图鉴":"Back to gallery","原创像素插画 · 仅供历史文化展示":"Original pixel illustrations · historical and cultural context"});Object.assign(uiHant,{"人物图鉴":"人物圖鑑","列表":"列表","图鉴":"圖鑑","返回图鉴":"返回圖鑑","原创像素插画 · 仅供历史文化展示":"原創像素插畫 · 僅供歷史文化展示"});
+
+// Narrow issue comparisons: never included in the broad eight-anchor ranking.
+export const issueProfiles = [
+  {
+    "id": "participatory-democracy",
+    "scope": "参与式民主的公民参与与地方治理",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/democracy/"
+    },
+    "caveat": "民主参与不必然要求特定所有制；地方自治仅作为参与机会的近似议题。",
+    "anchors": [
+      {
+        "axis": "d21",
+        "direction": -1,
+        "note": "重视公民直接参与共同决策。"
+      },
+      {
+        "axis": "d23",
+        "direction": -1,
+        "note": "地方层面的自我治理提供参与实践机会；并非所有参与式民主理论都主张分权。"
+      }
+    ]
+  },
+  {
+    "id": "deliberative-democracy",
+    "scope": "协商民主的公共讨论与程序条件",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/civic-education/"
+    },
+    "caveat": "这些议题只能近似对应包容、自由且平等的公共讨论，不能衡量实际协商质量。",
+    "anchors": [
+      {
+        "axis": "d21",
+        "direction": -1,
+        "note": "公共讨论需要公民参与。"
+      },
+      {
+        "axis": "d25",
+        "direction": -1,
+        "note": "决策的正当性与讨论及决策过程有关。"
+      },
+      {
+        "axis": "d31",
+        "direction": -1,
+        "note": "自由表达是公共讨论的条件之一。"
+      }
+    ]
+  },
+  {
+    "id": "minimal-state",
+    "scope": "诺齐克最小国家理论中的权利与国家职能",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nozick-political/"
+    },
+    "caveat": "不是所有市场经济支持者都认可最小国家；该理论也不等同于无政府主义。",
+    "anchors": [
+      {
+        "axis": "d24",
+        "direction": 1,
+        "note": "国家职能限于保护个人、财产与契约权利等范围。"
+      },
+      {
+        "axis": "d11",
+        "direction": 1,
+        "note": "私人财产权是权利保护论证的重要内容。"
+      },
+      {
+        "axis": "d81",
+        "direction": -1,
+        "note": "个人权利构成对集体目标的道德限制。"
+      }
+    ]
+  },
+  {
+    "id": "individualist-anarchism",
+    "scope": "个人主义无政府主义的个人自主及国家权力批判",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
+    },
+    "caveat": "现有国家规模轴没有无国家端点，因此只能显示有限国家倾向，不可据此判定无政府主义认同。",
+    "anchors": [
+      {
+        "axis": "d81",
+        "direction": -1,
+        "note": "强调个体自我决定及自主。"
+      },
+      {
+        "axis": "d24",
+        "direction": 1,
+        "note": "反对国家强制权力；有限国家方向仅为不完整的近似。"
+      }
+    ]
+  },
+  {
+    "id": "burkean-conservatism",
+    "scope": "伯克式保守主义的传统与渐进变革",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/conservatism/"
+    },
+    "caveat": "这些原则不决定具体经济政策或所有传统的取舍。",
+    "anchors": [
+      {
+        "axis": "d41",
+        "direction": -1,
+        "note": "重视积累的制度经验与传统。"
+      },
+      {
+        "axis": "d84",
+        "direction": -1,
+        "note": "倾向在既有制度基础上谨慎改进，而非依抽象方案全面重建。"
+      }
+    ]
+  },
+  {
+    "id": "pacifism",
+    "scope": "和平主义的反战与限制军事手段",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/pacifism/"
+    },
+    "caveat": "防务克制轴无法区分绝对和平主义与条件性反战；外交干预轴也无法区分军事和非军事干预，因此仅展示一个直接相关议题。",
+    "anchors": [
+      {
+        "axis": "d62",
+        "direction": -1,
+        "note": "反对军事扩张与战争作为政治手段；该轴不能完整衡量非暴力伦理。"
+      }
+    ]
+  },
+  {
+    "id": "confucian-political-thought",
+    "scope": "早期儒家伦理与治理方式",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/confucius/"
+    },
+    "caveat": "以孔子相关论述为限定语境，非整个儒家传统的统一答案；现代文化、刑罚和个人权利轴仅作近似。",
+    "anchors": [
+      {
+        "axis": "d41",
+        "direction": -1,
+        "note": "传统礼制与伦理实践在社会秩序中具有重要作用。"
+      },
+      {
+        "axis": "d34",
+        "direction": -1,
+        "note": "强调德性与教化，不以刑罚威慑作为唯一治理方式。"
+      },
+      {
+        "axis": "d81",
+        "direction": 1,
+        "note": "重视社会关系及角色责任。"
+      }
+    ]
+  },
+  {
+    "id": "fa-tradition",
+    "scope": "战国法家传统中的权力与激励机制",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-legalism/"
+    },
+    "caveat": "以战国法家文本为范围，现代权力和刑罚轴仅反映部分结构，不代表现代法律制度主张。",
+    "anchors": [
+      {
+        "axis": "d22",
+        "direction": 1,
+        "note": "强调统治权的集中与君主控制。"
+      },
+      {
+        "axis": "d34",
+        "direction": 1,
+        "note": "重视奖惩机制及处罚的威慑。"
+      },
+      {
+        "axis": "d86",
+        "direction": 1,
+        "note": "根据对人趋利避害等相对稳定倾向的判断设计制度激励。"
+      }
+    ]
+  }
+];
+Object.assign(english,{"议题思想对照":"Issue-level reference comparisons","仅展示文献涉及的议题，不参与综合排名。":"Only the documented issues are compared; excluded from the overall ranking.","展开议题对照":"Expand issue comparisons","综合参考模型":"General reference model","议题参考模型":"Issue reference model","仅资料档案":"Reference dossier only","全部模型类型":"All model types","模型类型":"Model type","文献方向":"Documented direction","同向":"Aligned direction","反向":"Opposite direction","中间倾向":"Intermediate","资料不足":"Insufficient data","参考范围":"Reference scope","模型对照议题":"Model reference issues","核心议题":"Core issue","非核心议题":"Supporting issue","查看思想资料":"View tradition details"});Object.assign(uiHant,{"议题思想对照":"議題思想對照","仅展示文献涉及的议题，不参与综合排名。":"僅展示文獻涉及的議題，不參與綜合排名。","展开议题对照":"展開議題對照","综合参考模型":"綜合參考模型","议题参考模型":"議題參考模型","仅资料档案":"僅資料檔案","全部模型类型":"全部模型類型","模型类型":"模型類型","文献方向":"文獻方向","同向":"同向","反向":"反向","中间倾向":"中間傾向","资料不足":"資料不足","参考范围":"參考範圍","模型对照议题":"模型對照議題","核心议题":"核心議題","非核心议题":"非核心議題","查看思想资料":"查看思想資料"});

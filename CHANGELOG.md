@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.23.0 — 2026-12-11
+- Add eight scoped issue-reference profiles alongside 24 unchanged general models; individual issue comparison only, no aggregate ranking.
+- Expose model type filters, all model anchors, scope and source notes in the reference library.
+- Add collapsible issue comparisons to results, including missing and opposite directions; no forced match.
+- Add regression coverage for all model types and issue states. Preserve quiz bank, scoring, portraits and static deployment.
+
 ## v0.22.0 — 2026-12-11
 - Add six historical dossiers and original pixel illustrations (36 total).
 - Expand historical comparison models from 15 to 20, keeping three-issue scope and catalog-only entries distinct.

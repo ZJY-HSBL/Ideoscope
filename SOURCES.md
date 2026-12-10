@@ -51,3 +51,7 @@ Four additional three-anchor editorial comparisons: Mohism (SEP Mohism), Hobbes 
 
 ## v0.22.0
 Montesquieu, Tocqueville, Bentham, Engels, Lenin and Keynes: see each dossier's SEP, Yale, OUP or IMF references. Five new limited three-anchor analogies: Montesquieu, Tocqueville, Bentham, Gandhi and Smith. Engels, Lenin and Keynes remain catalog-only pending broader evidence. Existing models unchanged.
+
+## v0.23.0: scoped ideological references
+
+Eight new issue-only reference profiles based on SEP entries Democracy, Civic Education, Nozick's Political Philosophy, Anarchism, Conservatism, Pacifism, Confucius, and Legalism in Chinese Philosophy. The selected directional anchors are editorial analogies, not source questionnaire responses. Each has a separate scope, note and caveat. Pacifism has only one directly relevant axis, rather than inventing positions on unrelated policies. Compare issues individually; no aggregate score, identity label, or cross-profile ranking. The original 24 eight-anchor models remain unchanged. Source references and issue directions are visible in the library even without completing a test.

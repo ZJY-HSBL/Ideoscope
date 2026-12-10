@@ -111,3 +111,9 @@ export function compareThinkers(results,profiles,{special=false}={}){
  const best=ranked[0],tied=ranked.filter(x=>x.aligned===best.aligned&&x.opposed===best.opposed&&Math.abs(x.mean-best.mean)<=5);
  return {status:"matched",close:tied.length>1,coLeaders:tied.map(x=>x.id),matches:ranked.slice(0,Math.max(3,tied.length)),allMatches:ranked};
 }
+
+/** Issue references deliberately have no aggregate score or ranking. */
+export function compareIssues(results,profiles){
+ const byId=new Map(results.filter(d=>Number.isFinite(d.score)&&d.score>=-100&&d.score<=100).map(d=>[d.id,d]));
+ return profiles.map(p=>({id:p.id,scope:p.scope,evidence:p.anchors.map(a=>{const d=byId.get(a.axis);const score=d?.score??null;return {...a,score,status:score===null?"missing":score*a.direction>=25?"aligned":score*a.direction<=-25?"opposed":"neutral"}})}));
+}
