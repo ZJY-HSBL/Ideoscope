@@ -19,3 +19,23 @@ test("coverage is descriptive and missing answers are not neutral",()=>{
  const details=answerDetails(qs,a);assert.equal(details[0].value,0);assert.equal(details[1].value,null);assert.equal(details[2].value,undefined);
 });
 test("coverage complete and empty",()=>{const qs=buildQuiz(dimensions,6,()=>0.5);assert.ok(summarizeResults(score(dimensions,qs,{})).every(g=>g.coverage===0));assert.ok(summarizeResults(score(dimensions,qs,Object.fromEntries(qs.map(q=>[q.id,0])))).every(g=>g.coverage===100&&g.available===6));});
+
+import {sessionScope,buildSpecial,followupQuestions} from "../engine.js";
+test("specialist quizzes scoped and balanced",()=>{
+ for(const group of new Set(dimensions.map(d=>d.group))){
+  const questions=buildSpecial(dimensions,group,()=>0.5),s={mode:"special",group,questions,answers:{},index:0};
+  assert.equal(questions.length,24);assert.equal(sessionScope(dimensions,s).length,6);assert.ok(questions.every(q=>q.group===group));assert.ok(validSession(s,dimensions));assert.equal(validSession({...s,group:"invalid"},dimensions),false);
+  for(const d of sessionScope(dimensions,s))assert.equal(questions.filter(q=>q.dimension===d.id&&q.direction===1).length,2);
+  assert.equal(summarizeResults(score(sessionScope(dimensions,s),questions,{})).length,1);
+ }assert.throws(()=>buildSpecial(dimensions,"invalid"));
+});
+test("followup selects unused balanced questions and preserves records",()=>{
+ const questions=buildQuiz(dimensions,1,()=>0.5),answers=Object.fromEntries(questions.map(q=>[q.id,0])),s={mode:"quick",questions,answers,index:questions.length};
+ const extra=followupQuestions(dimensions,s,()=>0.5);assert.equal(extra.length,6);
+ assert.ok(extra.every(q=>!questions.some(p=>p.id===q.id)&&questions.find(p=>p.dimension===q.dimension).direction===-q.direction));
+ const next={...s,baseLength:questions.length,questions:[...questions,...extra]};assert.ok(validSession(next,dimensions));assert.equal(followupQuestions(dimensions,next).length,0);assert.equal(validSession({...next,baseLength:47},dimensions),false);assert.equal(validSession({...next,questions:[...next.questions,extra[0]]},dimensions),false);
+});
+test("specialist followups stay in scope and stop at exhaustion",()=>{
+ const group=dimensions[0].group,questions=buildSpecial(dimensions,group,()=>0.5),answers=Object.fromEntries(questions.map(q=>[q.id,null])),s={mode:"special",group,questions,answers,index:questions.length};
+ const extra=followupQuestions(dimensions,s,()=>0.5);assert.equal(extra.length,12);assert.ok(extra.every(q=>q.group===group));const combined=[...questions,...extra],next={...s,baseLength:questions.length,questions:combined,index:combined.length,answers:Object.fromEntries(combined.map(q=>[q.id,null]))};assert.ok(validSession(next,dimensions));assert.equal(followupQuestions(dimensions,next).length,0);
+});

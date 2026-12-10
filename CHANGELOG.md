@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.0 — 2026-12-10
+- Eight 24-question specialist tests with scoped reports and PNG export.
+- Optional rule-based followups prioritizing incomplete or divergent answers, with balanced unused items and a maximum of six axes per round.
+- Preserve prior answers and legacy sessions; regression tests for scopes, exhaustion and duplicate prevention.
+- Existing automated release and server pull timer retained. Multilingual translation and external bank import remain pending.
+
 ## Automatic deployment — 2026-12-10
 - Add optional server-side systemd pull timer, using local Mihomo proxy.
 - Compare release checksum to current directory before downloading site; delegate installation to existing validated deploy helper.

@@ -20,18 +20,35 @@ export function score(dimensions,questions,answers){
    return {...d,asked:assigned.length,answered:answered.length,score:mean===null?null:Math.round(100*mean/3),dispersion};
  });
 }
-export function validSession(s,dimensions){
- if(!s||!["quick","standard","deep","full"].includes(s.mode)||!Array.isArray(s.questions)||!s.answers||typeof s.answers!=="object"||Array.isArray(s.answers))return false;
- const counts={quick:[1],standard:[2],deep:[3,4],full:[6]},count=s.questions.length/dimensions.length;
- const byId=new Map(dimensions.flatMap(d=>d.items.map(q=>[q.id,{...q,dimension:d.id,group:d.group}])));
- if(!counts[s.mode].includes(count)||new Set(s.questions.map(q=>q?.id)).size!==s.questions.length)return false;
- if(!s.questions.every(q=>q&&byId.has(q.id)&&["text","direction","dimension","group"].every(k=>q[k]===byId.get(q.id)[k])))return false;
- if(!dimensions.every(d=>s.questions.filter(q=>q.dimension===d.id).length===count))return false;
- if(!Number.isInteger(s.index)||s.index<0||s.index>s.questions.length)return false;
- if(!s.questions.slice(0,s.index).every(q=>Object.hasOwn(s.answers,q.id)))return false;
- return Object.entries(s.answers).every(([id,v])=>s.questions.some(q=>q.id===id)&&(v===null||SCALE.includes(v)));
+export function sessionScope(dimensions,s){
+ return s.mode==="special"?dimensions.filter(d=>d.group===s.group):dimensions;
 }
-
+export function buildSpecial(dimensions,group,random=Math.random){
+ const scope=dimensions.filter(d=>d.group===group);
+ if(!scope.length)throw Error("Unknown theme");
+ return buildQuiz(scope,4,random);
+}
+export function followupQuestions(dimensions,s,random=Math.random,maxAxes=6){
+ if(s.index!==s.questions.length||!Number.isInteger(maxAxes)||maxAxes<1||maxAxes>6)return [];
+ const scope=sessionScope(dimensions,s),used=new Set(s.questions.map(q=>q.id));
+ const candidates=score(scope,s.questions,s.answers).filter(d=>d.items.some(q=>!used.has(q.id))&&(d.answered<4||(d.dispersion!==null&&d.dispersion>=50))).sort((a,b)=>a.answered-b.answered||(b.dispersion??0)-(a.dispersion??0)||a.id.localeCompare(b.id));
+ return shuffled(candidates.slice(0,maxAxes).flatMap(d=>{
+  const prev=s.questions.filter(q=>q.dimension===d.id),left=prev.filter(q=>q.direction===-1).length,right=prev.length-left;
+  const pool=shuffled(d.items.filter(q=>!used.has(q.id)),random);
+  return (left<right?[-1]:right<left?[1]:[-1,1]).map(v=>pool.find(q=>q.direction===v)).filter(Boolean).map(q=>({...q,dimension:d.id,group:d.group}));
+ }),random);
+}
+export function validSession(s,dimensions){
+ if(!s||!["quick","standard","deep","full","special"].includes(s.mode)||!Array.isArray(s.questions)||!s.answers||typeof s.answers!=="object"||Array.isArray(s.answers))return false;
+ if(s.mode==="special"&&!dimensions.some(d=>d.group===s.group))return false;
+ const scope=sessionScope(dimensions,s),counts={quick:[1],standard:[2],deep:[3,4],full:[6],special:[4]},base=s.baseLength??s.questions.length;
+ if(!Number.isInteger(base)||!counts[s.mode].includes(base/scope.length)||base>s.questions.length||s.questions.length>scope.length*6)return false;
+ const byId=new Map(scope.flatMap(d=>d.items.map(q=>[q.id,{...q,dimension:d.id,group:d.group}])));
+ if(new Set(s.questions.map(q=>q?.id)).size!==s.questions.length||!s.questions.every(q=>q&&byId.has(q.id)&&["text","direction","dimension","group"].every(k=>q[k]===byId.get(q.id)[k])))return false;
+ if(!scope.every(d=>s.questions.slice(0,base).filter(q=>q.dimension===d.id).length===base/scope.length))return false;
+ if(!Number.isInteger(s.index)||s.index<0||s.index>s.questions.length||!s.questions.slice(0,s.index).every(q=>Object.hasOwn(s.answers,q.id)))return false;
+ return Object.entries(s.answers).every(([id,v])=>byId.has(id)&&s.questions.some(q=>q.id===id)&&(v===null||SCALE.includes(v)));
+}
 export function summarizeResults(results){
  return [...new Set(results.map(d=>d.group))].map(group=>{
   const axes=results.filter(d=>d.group===group);
