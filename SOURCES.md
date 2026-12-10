@@ -48,3 +48,6 @@ Six new editorial models: civic nationalism (SEP Nationalism), national conserva
 
 ## v0.19.0 historical comparisons
 Four additional three-anchor editorial comparisons: Mohism (SEP Mohism), Hobbes (SEP Hobbes's Moral and Political Philosophy), Wollstonecraft (SEP Mary Wollstonecraft), Arendt (SEP Hannah Arendt). Source URLs and rationales are in thinkerProfiles. Modern axes are limited analogies, not inferred historical questionnaire answers. Portrait assets are not bundled pending provenance and license review. All 15 profiles have three anchors; the ranking rule is unchanged.
+
+## v0.22.0
+Montesquieu, Tocqueville, Bentham, Engels, Lenin and Keynes: see each dossier's SEP, Yale, OUP or IMF references. Five new limited three-anchor analogies: Montesquieu, Tocqueville, Bentham, Gandhi and Smith. Engels, Lenin and Keynes remain catalog-only pending broader evidence. Existing models unchanged.

@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.22.0 — 2026-12-11
+- Add six historical dossiers and original pixel illustrations (36 total).
+- Expand historical comparison models from 15 to 20, keeping three-issue scope and catalog-only entries distinct.
+- Update gallery and model regression tests; retain quiz bank and deployment contract.
+
 ## v0.21.0 — 2026-12-11
 - Complete original pixel artwork for all 30 existing historical dossiers; no photo inputs or new network dependencies.
 - Add a responsive portrait gallery with shared filters and direct dossier navigation.
