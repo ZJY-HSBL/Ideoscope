@@ -91,3 +91,16 @@ test("ideology reference matching handles ties, neutral, missing and topic tests
  assert.ok(m.matches.every(m=>m.agreement>=0&&m.agreement<=100));
  const tied=matchIdeologies(result,[p,{...p,id:"tie"}]);assert.equal(tied.close,true);
 });
+
+import {thinkerProfiles} from "../data.js";
+import {compareThinkers} from "../engine.js";
+test("historical profiles use three documented anchors and abstain for missing data",()=>{
+ assert.equal(thinkerProfiles.length,11);
+ for(const p of thinkerProfiles){assert.ok(people.some(x=>x.id===p.id));assert.equal(p.anchors.length,3);assert.equal(new Set(p.anchors.map(a=>a.axis)).size,3);assert.ok(p.source.url.startsWith("https://"));assert.ok(p.anchors.every(a=>dimensions.some(d=>d.id===a.axis)&&[-1,1].includes(a.direction)&&a.note.length>0))}
+ const p=thinkerProfiles.find(x=>x.id==="hanfei"),map=new Map(p.anchors.map(a=>[a.axis,a.direction]));const r=dimensions.map(d=>({...d,score:map.has(d.id)?100*map.get(d.id):0}));
+ const x=compareThinkers(r,thinkerProfiles);assert.equal(x.status,"matched");assert.equal(x.matches[0].id,p.id);assert.equal(x.matches[0].aligned,3);
+ assert.equal(compareThinkers(r,thinkerProfiles,{special:true}).status,"special");
+ assert.equal(compareThinkers(r.map(d=>({...d,score:0})),thinkerProfiles).status,"insufficient");
+ assert.equal(compareThinkers(r.map(d=>({...d,score:d.id===p.anchors[0].axis?null:d.score})),[p]).status,"insufficient");
+ const tied=compareThinkers(r,[p,{...p,id:"tie"}]);assert.equal(tied.close,true);assert.equal(tied.coLeaders.length,2);
+});

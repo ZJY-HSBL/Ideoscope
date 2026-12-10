@@ -86,3 +86,23 @@ export function matchIdeologies(results,profiles,{special=false}={}){
  if(!ranked.length||ranked[0].value<20)return {status:"insufficient",matches:[]};
  return {status:"matched",close:ranked.length>1&&ranked[0].agreement-ranked[1].agreement<=3,matches:ranked.slice(0,3).map(({value,...m})=>m)};
 }
+
+/** Historical comparison is deliberately restricted to three fully observed,
+ * explicitly documented analogues per thinker. No inferred missing answers.
+ */
+export function compareThinkers(results,profiles,{special=false}={}){
+ const valid=results.filter(d=>Number.isFinite(d.score)&&d.score>=-100&&d.score<=100);
+ if(special||valid.length<24||new Set(valid.map(d=>d.group)).size<4)return {status:special?"special":"insufficient",matches:[]};
+ const byId=new Map(valid.map(d=>[d.id,d]));
+ const ranked=profiles.flatMap(p=>{
+  if(p.anchors.length!==3||!p.anchors.every(a=>byId.has(a.axis)))return [];
+  const evidence=p.anchors.map(a=>({...a,score:byId.get(a.axis).score,alignment:byId.get(a.axis).score*a.direction}));
+  const aligned=evidence.filter(e=>e.alignment>=25).length,opposed=evidence.filter(e=>e.alignment<=-25).length;
+  const mean=evidence.reduce((s,e)=>s+e.alignment,0)/3;
+  if(aligned<2||mean<25)return [];
+  return [{id:p.id,aligned,opposed,total:3,mean,evidence}];
+ }).sort((a,b)=>b.aligned-a.aligned||a.opposed-b.opposed||b.mean-a.mean||a.id.localeCompare(b.id));
+ if(!ranked.length)return {status:"insufficient",matches:[]};
+ const best=ranked[0],tied=ranked.filter(x=>x.aligned===best.aligned&&x.opposed===best.opposed&&Math.abs(x.mean-best.mean)<=5);
+ return {status:"matched",close:tied.length>1,coLeaders:tied.map(x=>x.id),matches:ranked.slice(0,Math.max(3,tied.length))};
+}

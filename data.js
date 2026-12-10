@@ -5888,3 +5888,284 @@ export const ideologyProfiles = [
 
 Object.assign(english,{"最接近的意识形态":"Closest ideological reference","其他接近的流派":"Other close traditions","方向一致度":"Directional agreement","主要吻合议题":"Main points of agreement","主要分歧议题":"Main points of disagreement","匹配依据":"Matching method","参考模型":"Reference model","你的回答":"Your responses","匹配不足":"Insufficient evidence for a match","综合测试有效维度不足或回答过于中立，暂不输出流派结论。":"Too few valid dimensions or mostly neutral responses. No ideological match is shown.","专项测试仅覆盖一个主题，请完成综合测试后查看意识形态结论。":"Topic tests cover one theme only. Complete a general test for ideological comparisons.","开始综合测试":"Start a general test","参考匹配并非政治身份判定。":"A reference match does not establish political identity.","流派匹配基于人工设定的八个方向性议题，未经过人群样本验证。百分数不是身份概率；同一流派内部存在不同观点。":"Matches use eight editorial directional anchors per profile, without population validation. Percentages are not identity probabilities; traditions contain different views.","并列接近":"Close alternatives","无明显分歧":"No strong disagreement","无明显吻合":"No strong agreement","查看流派资料":"View tradition","返回结果":"Back to results"});
 Object.assign(uiHant,{"最接近的意识形态":"最接近的意識形態","其他接近的流派":"其他接近的流派","方向一致度":"方向一致度","主要吻合议题":"主要吻合議題","主要分歧议题":"主要分歧議題","匹配依据":"配對依據","参考模型":"參考模型","你的回答":"你的回答","匹配不足":"配對不足","综合测试有效维度不足或回答过于中立，暂不输出流派结论。":"綜合測試有效維度不足或回答過於中立，暫不輸出流派結論。","专项测试仅覆盖一个主题，请完成综合测试后查看意识形态结论。":"專項測試僅覆蓋一個主題，請完成綜合測試後查看意識形態結論。","开始综合测试":"開始綜合測試","参考匹配并非政治身份判定。":"參考配對並非政治身份判定。","流派匹配基于人工设定的八个方向性议题，未经过人群样本验证。百分数不是身份概率；同一流派内部存在不同观点。":"流派配對基於人工設定的八個方向性議題，未經過人群樣本驗證。百分數不是身份機率；同一流派內部存在不同觀點。","并列接近":"並列接近","无明显分歧":"無明顯分歧","无明显吻合":"無明顯吻合","查看流派资料":"查看流派資料","返回结果":"返回結果"});
+
+// Interpretive comparisons of three selected issues, not historical questionnaire responses.
+export const thinkerProfiles=[
+  {
+    "id": "confucius",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/confucius/"
+    },
+    "scope": "《论语》中的礼与德治",
+    "anchors": [
+      {
+        "axis": "d41",
+        "direction": -1,
+        "note": "礼制及历史传承在社会秩序中具有重要作用。"
+      },
+      {
+        "axis": "d34",
+        "direction": -1,
+        "note": "《论语》2.3侧重德教与自我改正，相对于单纯刑罚而言更重教化。"
+      },
+      {
+        "axis": "d81",
+        "direction": 1,
+        "note": "伦理关系中的相互责任是其道德生活的重要组成部分。"
+      }
+    ]
+  },
+  {
+    "id": "hanfei",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/fall2024/entries/chinese-legalism/"
+    },
+    "scope": "《韩非子》中的君主权威与赏罚",
+    "anchors": [
+      {
+        "axis": "d22",
+        "direction": 1,
+        "note": "强调君主保有最终控制权，防止臣下夺权。"
+      },
+      {
+        "axis": "d34",
+        "direction": 1,
+        "note": "赏罚机制用于约束行为；此处仅对照威慑方向。"
+      },
+      {
+        "axis": "d26",
+        "direction": 1,
+        "note": "政治权威以君主为中心，并非以现代竞争性授权为基础。"
+      }
+    ]
+  },
+  {
+    "id": "locke",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke-political/"
+    },
+    "scope": "《政府论》下篇",
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": 1,
+        "note": "将财产权列入政治共同体应保护的权利。"
+      },
+      {
+        "axis": "d22",
+        "direction": -1,
+        "note": "政府受托行使权力，并受到法律及设立目的约束。"
+      },
+      {
+        "axis": "d25",
+        "direction": -1,
+        "note": "统治正当性与被统治者的同意相关；仅近似对应程序性授权。"
+      }
+    ]
+  },
+  {
+    "id": "rousseau",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/"
+    },
+    "scope": "《社会契约论》",
+    "anchors": [
+      {
+        "axis": "d21",
+        "direction": -1,
+        "note": "人民应是主权者，主权不能简单转交代表。"
+      },
+      {
+        "axis": "d25",
+        "direction": -1,
+        "note": "合法政治秩序须以社会契约和公意为基础。"
+      },
+      {
+        "axis": "d81",
+        "direction": 1,
+        "note": "公民作为共同体成员参与形成共同利益的法律。"
+      }
+    ]
+  },
+  {
+    "id": "mill",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+    },
+    "scope": "《论自由》《代议制政府》",
+    "anchors": [
+      {
+        "axis": "d31",
+        "direction": -1,
+        "note": "论证自由讨论和思想表达对个人及社会的价值。"
+      },
+      {
+        "axis": "d21",
+        "direction": -1,
+        "note": "重视政治参与对公民能力的培养。"
+      },
+      {
+        "axis": "d81",
+        "direction": -1,
+        "note": "伤害原则与个性发展论述强调个人生活选择。"
+      }
+    ]
+  },
+  {
+    "id": "marx",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    },
+    "scope": "《资本论》与共产主义社会论述",
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": -1,
+        "note": "批判资本主义生产资料占有关系，讨论超越私有生产资料支配的社会。"
+      },
+      {
+        "axis": "d15",
+        "direction": -1,
+        "note": "批判雇佣劳动中的阶级支配与劳动异化。"
+      },
+      {
+        "axis": "d84",
+        "direction": 1,
+        "note": "将阶级关系及生产方式的结构性转变视为历史发展问题。"
+      }
+    ]
+  },
+  {
+    "id": "rawls",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2026/entries/rawls/"
+    },
+    "scope": "《正义论》",
+    "anchors": [
+      {
+        "axis": "d31",
+        "direction": -1,
+        "note": "平等的基本自由包括言论及思想自由。"
+      },
+      {
+        "axis": "d35",
+        "direction": -1,
+        "note": "基本自由包含依法接受公平对待的权利。"
+      },
+      {
+        "axis": "d13",
+        "direction": -1,
+        "note": "差别原则要求社会经济不平等有利于最不利者；不等于结果完全相同。"
+      }
+    ]
+  },
+  {
+    "id": "hayek",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/friedrich-hayek/"
+    },
+    "scope": "《自由宪章》《法律、立法与自由》",
+    "anchors": [
+      {
+        "axis": "d12",
+        "direction": 1,
+        "note": "分散知识与价格机制是其市场协调论述的核心。"
+      },
+      {
+        "axis": "d35",
+        "direction": -1,
+        "note": "强调一般、可预见的法律规则而非临时行政裁量。"
+      },
+      {
+        "axis": "d81",
+        "direction": -1,
+        "note": "反对由统一的政治目的取代个体自主选择。"
+      }
+    ]
+  },
+  {
+    "id": "nozick",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nozick-political/"
+    },
+    "scope": "《无政府、国家与乌托邦》",
+    "anchors": [
+      {
+        "axis": "d24",
+        "direction": 1,
+        "note": "从个人权利出发论证职能有限的最小国家。"
+      },
+      {
+        "axis": "d13",
+        "direction": 1,
+        "note": "反对以预定分配模式为目的强制改变正当持有；不等于认可所有不平等。"
+      },
+      {
+        "axis": "d81",
+        "direction": -1,
+        "note": "个人权利限制国家及他人为实现集体目标而采取的行动。"
+      }
+    ]
+  },
+  {
+    "id": "burke",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/conservatism/"
+    },
+    "scope": "《法国革命论》",
+    "anchors": [
+      {
+        "axis": "d41",
+        "direction": -1,
+        "note": "重视继承下来的社会实践和制度经验。"
+      },
+      {
+        "axis": "d84",
+        "direction": -1,
+        "note": "对脱离具体历史环境的剧烈制度重构持审慎态度。"
+      },
+      {
+        "axis": "d81",
+        "direction": 1,
+        "note": "社会秩序与跨代传承的共同体义务密切相关。"
+      }
+    ]
+  },
+  {
+    "id": "sun-yat-sen",
+    "source": {
+      "title": "Columbia University — The Principle of Democracy",
+      "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-sun-yatsen-democracy.htm"
+    },
+    "scope": "1924年《民权主义》讲演",
+    "anchors": [
+      {
+        "axis": "d21",
+        "direction": -1,
+        "note": "提出选举、罢免、创制、复决等人民直接行使的权力。"
+      },
+      {
+        "axis": "d25",
+        "direction": -1,
+        "note": "强调人民行使民权是民主政治的重要依据；并非完整现代程序理论。"
+      },
+      {
+        "axis": "d26",
+        "direction": -1,
+        "note": "选举权是其民权方案的重要部分；不等于主张现代竞争制度的所有特征。"
+      }
+    ]
+  }
+];
+
+Object.assign(english,{"历史思想人物对照":"Historical thinker comparison","选定议题最接近":"Closest on selected issues","其他接近人物":"Other close thinkers","查看人物档案":"View historical profile","人物对照依据":"Comparison evidence","历史人物并未填写本问卷。仅对照所列三个议题，不代表完整思想相似度。":"Historical figures did not take this survey. Only the three listed issues are compared, not their entire philosophies.","当前没有足够明确的历史人物对照结果。":"No sufficiently clear historical comparison.","专项测试不进行跨主题人物对照。":"Topic tests do not produce cross-theme historical comparisons.","对照议题":"Compared issues","相近":"Aligned","分歧":"Disagreement","中间倾向":"Mixed or neutral","所涉著作与语境":"Works and context"});Object.assign(uiHant,{"历史思想人物对照":"歷史思想人物對照","选定议题最接近":"選定議題最接近","其他接近人物":"其他接近人物","查看人物档案":"查看人物檔案","人物对照依据":"人物對照依據","历史人物并未填写本问卷。仅对照所列三个议题，不代表完整思想相似度。":"歷史人物並未填寫本問卷。僅對照所列三個議題，不代表完整思想相似度。","当前没有足够明确的历史人物对照结果。":"當前沒有足夠明確的歷史人物對照結果。","专项测试不进行跨主题人物对照。":"專項測試不進行跨主題人物對照。","对照议题":"對照議題","相近":"相近","分歧":"分歧","中间倾向":"中間傾向","所涉著作与语境":"所涉著作與語境"});

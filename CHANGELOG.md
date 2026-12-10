@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.14.0 — 2026-12-10
+- Add documented historical thinker comparisons below ideological references; 11 figures, 33 issue anchors, explicit work/source context and caveats.
+- Show aligned counts, individual disagreements and close ties instead of full-person similarity percentages. Abstain for specialist, missing or weak data.
+- Link results to the selected historical profile; include comparison in JSON and PNG; add browser and unit regression coverage.
+
 ## v0.13.0 — 2026-12-10
 - Add closest ideological reference and two alternative profiles to comprehensive reports, with explicit directional alignment and evidence.
 - Add 18 editorial eight-anchor models, abstention for insufficient or neutral answers, and no overall result for specialist tests.
