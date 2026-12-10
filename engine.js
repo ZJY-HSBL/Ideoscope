@@ -117,3 +117,34 @@ export function compareIssues(results,profiles){
  const byId=new Map(results.filter(d=>Number.isFinite(d.score)&&d.score>=-100&&d.score<=100).map(d=>[d.id,d]));
  return profiles.map(p=>({id:p.id,scope:p.scope,evidence:p.anchors.map(a=>{const d=byId.get(a.axis);const score=d?.score??null;return {...a,score,status:score===null?"missing":score*a.direction>=25?"aligned":score*a.direction<=-25?"opposed":"neutral"}})}));
 }
+
+/** Local, explicitly saved summaries. Bump schema/bank when items or scoring change. */
+export const HISTORY_BANK="pilot-480-v1", HISTORY_LIMIT=20;
+export function makeHistoryRecord(dimensions,s,id,createdAt){
+ if(!validSession(s,dimensions)||s.index!==s.questions.length||typeof id!=="string"||!id||!Number.isFinite(createdAt))throw Error("Invalid completed test");
+ const axes=score(sessionScope(dimensions,s),s.questions,s.answers).map(({id,score,asked,answered})=>({id,score,asked,answered}));
+ return {id,createdAt,bank:HISTORY_BANK,mode:s.mode,group:s.mode==="special"?s.group:null,baseLength:s.baseLength??s.questions.length,axes};
+}
+export function validHistoryRecord(record,dimensions){
+ if(!record||typeof record.id!=="string"||!record.id||record.id.length>100||!Number.isSafeInteger(record.createdAt)||record.createdAt<0||record.createdAt>8640000000000000||record.bank!==HISTORY_BANK||!["quick","standard","deep","full","exhaustive","special"].includes(record.mode)||!Array.isArray(record.axes))return false;
+ if(record.mode!=="special"&&record.group!==null)return false;
+ const scope=sessionScope(dimensions,record),counts={quick:[1],standard:[2],deep:[3,4],full:[6],exhaustive:[10],special:[4]};
+ if(!scope.length||record.axes.length!==scope.length||!counts[record.mode].includes(record.baseLength/scope.length))return false;
+ const byId=new Map(scope.map(d=>[d.id,d]));
+ if(new Set(record.axes.map(a=>a?.id)).size!==scope.length)return false;
+ return record.axes.every(a=>a&&byId.has(a.id)&&Number.isInteger(a.asked)&&a.asked>=record.baseLength/scope.length&&a.asked<=byId.get(a.id).items.length&&Number.isInteger(a.answered)&&a.answered>=0&&a.answered<=a.asked&&(a.answered===0?a.score===null:Number.isInteger(a.score)&&a.score>=-100&&a.score<=100));
+}
+export function readHistory(raw,dimensions){
+ if(raw===null)return [];
+ const parsed=JSON.parse(raw);
+ if(parsed?.schema!==1||!Array.isArray(parsed.records)||parsed.records.length>HISTORY_LIMIT||!parsed.records.every(r=>validHistoryRecord(r,dimensions))||new Set(parsed.records.map(r=>r.id)).size!==parsed.records.length)throw Error("Invalid history");
+ return parsed.records;
+}
+export function compareHistory(previous,current,dimensions){
+ if(!validHistoryRecord(previous,dimensions)||!validHistoryRecord(current,dimensions)||previous.id===current.id||previous.bank!==current.bank||previous.mode!==current.mode||previous.group!==current.group||previous.baseLength!==current.baseLength)return null;
+ const old=new Map(previous.axes.map(a=>[a.id,a])),now=new Map(current.axes.map(a=>[a.id,a]));
+ return sessionScope(dimensions,current).map(d=>{
+  const a=old.get(d.id),b=now.get(d.id);
+  return {id:d.id,group:d.group,name:d.name,previous:a.score,current:b.score,previousAnswered:a.answered,currentAnswered:b.answered,delta:a.score===null||b.score===null?null:b.score-a.score};
+ });
+}

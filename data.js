@@ -5419,6 +5419,7 @@ const english={
   "每轴六题 · 约30–48分钟 →": "Six per axis · 30–48 min →",
   "全部480题 · 约50–80分钟 →": "All 480 items · 50–80 min →"
 };
+Object.assign(english,{"档案":"Archive","测评档案":"Test archive","查看与对比":"View and compare","存储不可用":"Storage unavailable","保存至测评档案":"Save to archive","已保存至本机测评档案。":"Saved to this device.","无法读取本地档案，请检查浏览器存储或在测评档案中清除损坏记录。":"Cannot read the local archive. Check browser storage or clear damaged records.","档案已满（20份），请先删除不需要的记录。":"Archive full (20 reports). Delete an unwanted record first.","保存失败，当前测试结果未受影响。":"Save failed. Your current results are unchanged.","仅本机保存的分数摘要；不含逐题答案，不上传服务器。":"Score summaries stored only on this device. No individual answers or server upload.","确定删除全部测评档案？此操作不可撤销。":"Delete all archived reports? This cannot be undone.","无法删除本地档案。":"Cannot delete local archive.","清除全部档案":"Clear archive","已保存的测试":"Saved tests","暂无档案。完成测试后，可在结果页主动保存。":"No archived reports. Save one from a completed test.","删除":"Delete","确定删除这份测评档案？":"Delete this archived report?","分数范围 −100 至 +100；空缺表示没有有效回答。":"Scores range from −100 to +100; a dash means no valid response.","选择对比档案":"Choose earlier report","不对比":"No comparison","仅比较相同题库、测试模式、范围与基础题量。随机抽题、补测和回答数量差异均可能影响分数，不代表真实观念变化。":"Compare only the same bank, mode, scope and base length. Item sampling, follow-ups and response counts affect scores; differences do not establish a change in beliefs."});
 export function translate(value,locale="zh-CN"){
  if(typeof value!=="string"||locale==="zh-CN")return value;
  if(locale==="zh-TW"&&Object.hasOwn(uiHant,value))return uiHant[value];

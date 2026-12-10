@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## v0.24.0 — 2026-12-11
+- Add explicitly saved local-only score archives, individual and complete deletion, comparable-mode historical reports and storage failure handling. No raw response duplication or new data collection.
+- Add mobile archive UI, English interface labels, engine and browser regressions. Version the six-file static release.
 - Add reproducible pilot-bank lexical screening, a baseline editorial review report and regression tests. No question wording, IDs, scoring or public UI changes.
 
 ## v0.23.0 — 2026-12-11
