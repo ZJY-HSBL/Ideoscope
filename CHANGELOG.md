@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.18.0 — 2026-12-10
+- Add result topic, keyword and response-state filters with reset and empty state; keep full reports in PNG, JSON and print.
+- Show endpoint values in catalog comparisons, and accurately explain unmet reference-model requirements.
+- Add independent public deployment verification after a successful release; compare all six served assets with the target commit, report unverified or superseded targets without modifying the release.
+- Extend browser acceptance to cover filtered reports, empty search, printing and unfiltered JSON export. Keep quiz bank, local storage, and matching models unchanged.
+
 ## v0.17.0 — 2026-12-10
 - Add a compact 1080×1080 result share image, preserving full PNG/JSON/PDF exports.
 - Add local questionnaire backup/restore with validation, storage failure notice and explicit replacement confirmation.
