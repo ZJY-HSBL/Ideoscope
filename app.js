@@ -41,7 +41,7 @@ function exportImage(r){
  function txt(t,x,y,size=20,color="#20342f",weight="400",align="left"){c.font=weight+" "+size+"px system-ui, sans-serif";c.textAlign=align;c.fillStyle=color;c.fillText(t,x,y);}
  txt("IDEOSCOPE / RESULTS",48,68,20,"#52786d","700");txt("我的政治价值观分布",48,132,48,"#20342f","700");
  const total=r.reduce((n,d)=>n+d.asked,0),valid=r.reduce((n,d)=>n+d.answered,0);
- txt(valid+" / "+total+" 道有效回答 · "+r.length+" 维度 · v0.7.0",48,179,23,"#52645d");
+ txt(valid+" / "+total+" 道有效回答 · "+r.length+" 维度 · v0.8.0",48,179,23,"#52645d");
  txt("负值与正值分别对应各轴两端；不代表价值优劣。",48,215,19,"#52645d");
  const groups=summarizeResults(r);
  groups.forEach((g,gi)=>{
@@ -63,7 +63,7 @@ function results(){
  const stats=node("div","report-stats");
  for(const [label,value] of [["有效回答",answered+"/"+total],["有结果的维度",available+"/"+r.length],["未计分回答",String(total-answered)]]){const p=node("div","panel report-stat");p.append(node("span","muted",label),node("strong","",value));stats.append(p)}
  app.append(stats,node("div","note","范围 −100 至 +100；0 表示方向平衡或中立，不等同于没有回答。每轴 1–10 道题，不能据此确定政治身份。"));
- const nav=node("div","actions report-actions");nav.append(button("导出 PNG 长图",()=>exportImage(r),"primary"),button("打印 / 保存 PDF",()=>window.print()),button("导出结果 JSON",()=>downloadFile(new Blob([JSON.stringify({version:"0.7.0",scope:session.mode==="special"?session.group:"all",groups,results:r.map(({id,group,name,left,right,score,asked,answered,dispersion})=>({id,group,name,left,right,score,asked,answered,dispersion}))},null,2)],{type:"application/json"}),"ideoscope-results.json")));app.append(nav);
+ const nav=node("div","actions report-actions");nav.append(button("导出 PNG 长图",()=>exportImage(r),"primary"),button("打印 / 保存 PDF",()=>window.print()),button("导出结果 JSON",()=>downloadFile(new Blob([JSON.stringify({version:"0.8.0",scope:session.mode==="special"?session.group:"all",groups,results:r.map(({id,group,name,left,right,score,asked,answered,dispersion})=>({id,group,name,left,right,score,asked,answered,dispersion}))},null,2)],{type:"application/json"}),"ideoscope-results.json")));app.append(nav);
  const extra=followupQuestions(dimensions,session);
  if(extra.length){const panel=node("section","panel followup-panel");panel.append(node("h2","","可选补测"),node("p","","优先补充有效回答不足或回答离散度较高的议题。本轮追加 "+extra.length+" 道未答题，覆盖 "+new Set(extra.map(q=>q.dimension)).size+" 个维度。这不是置信度评估，原结果仍可直接使用。"),button("追加 "+extra.length+" 道题",()=>extendSession(extra),"primary"));app.append(panel)}
  app.append(node("h2","report-heading","主题总览"));
@@ -84,27 +84,34 @@ function results(){
  }app.append(grid);
  const actions=node("div","actions");actions.append(button("返回首页",home),button("浏览思想资料及议题对照",()=>library(true),"primary"),button("浏览历史人物观点",()=>figures(true)),button("检查或修改最后一题",()=>{session.index=session.questions.length-1;save();quiz()}));app.append(actions);
 }
+function axisFilter(){
+ const select=node("select","library-input");select.setAttribute("aria-label","相关测试议题");
+ const all=node("option","","全部议题");all.value="";select.append(all);
+ for(const group of new Set(dimensions.map(d=>d.group))){const optgroup=node("optgroup");optgroup.label=group;
+ for(const d of dimensions.filter(d=>d.group===group)){const opt=node("option","",d.name);opt.value=d.id;optgroup.append(opt)}select.append(optgroup)}
+ return select;
+}
 function library(fromResults=false){
  clear("library");
  const complete=session&&session.index>=session.questions.length;
  const own=complete?new Map(score(dimensions,session.questions,session.answers).map(d=>[d.id,d])):null;
- app.append(node("div","eyebrow","LIBRARY / 思想资料"),node("h1","","政治思想资料库"),node("p","","26 个思想传统与分支 · 按名称或议题浏览。资料为概述而非流派的标准答案。"));
+ app.append(node("div","eyebrow","LIBRARY / 思想资料"),node("h1","","政治思想资料库"),node("p","",ideologies.length+" 个思想传统与分支 · 按名称或议题浏览。资料为概述而非流派的标准答案。"));
  const controls=node("div","library-controls"),search=node("input","library-input"),select=node("select","library-input");
  search.type="search";search.placeholder="搜索流派、英文名、议题";search.setAttribute("aria-label","搜索流派");
  select.setAttribute("aria-label","思想类别");
  for(const family of ["全部类别",...new Set(ideologies.map(e=>e.family))]){const opt=node("option","",family);opt.value=family;select.append(opt)}
- controls.append(search,select);
+ const topicFilter=axisFilter();controls.append(search,select,topicFilter);
  const note=node("div","note",own?"可展开条目查看相关维度的个人答题汇总。并列展示不代表认同、相似度、思想归类或推荐。":"不必答题即可浏览。完成测试后可并列查看相关议题上的个人回答。");
  const count=node("p","muted"),list=node("div","library-list");
  app.append(controls,note,count,list);
- function draw(){const term=search.value.trim().toLocaleLowerCase(),family=select.value;const filtered=ideologies.filter(e=>(family==="全部类别"||e.family===family)&&[e.name,e.en,e.family,e.summary,...e.topics.map(id=>dimensions.find(d=>d.id===id).name)].join(" ").toLocaleLowerCase().includes(term));
+ function draw(){const term=search.value.trim().toLocaleLowerCase(),family=select.value;const filtered=ideologies.filter(e=>(family==="全部类别"||e.family===family)&&(!topicFilter.value||e.topics.includes(topicFilter.value))&&[e.name,e.en,e.family,e.summary,...e.topics.map(id=>dimensions.find(d=>d.id===id).name)].join(" ").toLocaleLowerCase().includes(term));
  count.textContent=filtered.length+" / "+ideologies.length+" 条资料";list.replaceChildren();
  for(const e of filtered){const detail=node("details","panel library-entry"),summary=node("summary","library-title");summary.append(node("strong","",e.name),node("span","muted",e.en+" · "+e.family));detail.append(summary,node("p","muted",e.period),node("p","",e.summary),node("div","note",e.caveat));
  const link=node("a","source",e.source.title+" · 阅读来源");link.href=e.source.url;link.target="_blank";link.rel="noopener noreferrer";detail.append(link,node("h3","library-topic-title","相关测试议题（编辑关联）"));
  for(const id of e.topics){const d=dimensions.find(x=>x.id===id),row=node("div","topic-row");row.append(node("strong","",d.name),node("span","muted",d.left+" — "+d.right));if(own){const a=own.get(id);row.append(node("span","topic-value",a.score===null?"你的回答：资料不足":"你的回答： "+(a.score>0?"+":"")+a.score+"（"+a.answered+"/"+a.asked+" 道有效回答）"));}detail.append(row)}
  list.append(detail)}
  if(!filtered.length)list.append(node("p","muted","未找到相关资料。"))}
- search.addEventListener("input",draw);select.addEventListener("change",draw);draw();app.append(button(fromResults&&complete?"返回测试结果":"返回首页",fromResults&&complete?results:home));
+ search.addEventListener("input",draw);select.addEventListener("change",draw);topicFilter.addEventListener("change",draw);draw();app.append(button(fromResults&&complete?"返回测试结果":"返回首页",fromResults&&complete?results:home));
 }
 function figures(fromResults=false){
  clear("figures");
@@ -115,18 +122,18 @@ function figures(fromResults=false){
  search.type="search";search.placeholder="搜索姓名、著作、政治议题";search.setAttribute("aria-label","搜索人物");
  select.setAttribute("aria-label","历史范围");
  for(const region of ["全部范围",...new Set(people.map(p=>p.region))]){const opt=node("option","",region);opt.value=region;select.append(opt)}
- controls.append(search,select);
+ const topicFilter=axisFilter();controls.append(search,select,topicFilter);
  const count=node("p","muted"),list=node("div","library-list");
  app.append(controls,node("div","note","人物观点是带历史语境的文献摘要，并非人物实际填写过本问卷。相关议题仅用于并列阅读，不计算人物相似度、排名或政治身份。"),count,list);
  function draw(){const term=search.value.trim().toLocaleLowerCase(),region=select.value;
- const filtered=people.filter(p=>(region==="全部范围"||p.region===region)&&[p.name,p.en,p.region,p.period,p.work,...p.claims.flatMap(c=>[c.summary,dimensions.find(d=>d.id===c.axis).name])].join(" ").toLocaleLowerCase().includes(term));
+ const filtered=people.filter(p=>(region==="全部范围"||p.region===region)&&(!topicFilter.value||p.claims.some(c=>c.axis===topicFilter.value))&&[p.name,p.en,p.region,p.period,p.work,...p.claims.flatMap(c=>[c.summary,dimensions.find(d=>d.id===c.axis).name])].join(" ").toLocaleLowerCase().includes(term));
  count.textContent=filtered.length+" / "+people.length+" 位人物";list.replaceChildren();
  for(const p of filtered){const card=node("details","panel library-entry"),head=node("summary","library-title");head.append(node("strong","",p.name),node("span","muted",p.en+" · "+p.period));card.append(head,node("p","muted",p.region+" · 相关著作："+p.work));
  for(const c of p.claims){const d=dimensions.find(x=>x.id===c.axis),row=node("div","topic-row");row.append(node("strong","",d.name),node("p","figure-statement",c.summary));
  if(own){const a=own.get(d.id);row.append(node("span","muted","现代测试议题："+d.left+" — "+d.right),node("span","topic-value",a.score===null?"你的回答：资料不足":"你的回答： "+(a.score>0?"+":"")+a.score+"（"+a.answered+"/"+a.asked+" 道有效回答）"))}card.append(row)}
  card.append(node("div","note",p.caveat));const link=node("a","source",p.source.title+" · 阅读研究来源");link.href=p.source.url;link.target="_blank";link.rel="noopener noreferrer";card.append(link);list.append(card)}
  if(!filtered.length)list.append(node("p","muted","未找到相关人物。"))}
- search.addEventListener("input",draw);select.addEventListener("change",draw);draw();app.append(button(fromResults&&complete?"返回测试结果":"返回首页",fromResults&&complete?results:home));
+ search.addEventListener("input",draw);select.addEventListener("change",draw);topicFilter.addEventListener("change",draw);draw();app.append(button(fromResults&&complete?"返回测试结果":"返回首页",fromResults&&complete?results:home));
 }
 function about(){clear("about");app.append(node("div","eyebrow","METHOD / PRIVACY"),node("h1","","测量说明"),node("p","","当前包含 8 个主题、48 条测量轴、480 道原创试测陈述。采用七级同意量表和独立的无法判断选项。"));const p=node("section","panel");p.append(node("h2","","方法"),node("p","","每项陈述标注方向，反向题转换后，按每轴有效回答计算均值并映射至 −100 至 +100。轴之间不合并为整体左右翼分数。题目方向与两端定义均可在开源数据文件中查看。"),node("p","","当前尚无代表性样本、信度或效度验证；每轴题量有限。标准、深度和完整模式使用等量的双向题目；离散度为方向转换后的回答标准差，不是置信度或信度。思想资料库提供文献摘要、相关议题和历史局限；不计算流派相似度、不自动判定身份。历史人物档案提供分议题著作观点、研究来源与历史局限，不为人物编造现代问卷答案。专项测试只覆盖一个主题。可选补测按有效回答数和离散度排序，优先补足正反向题；这是规则式选题而非 IRT 测量。题目源自项目原创撰写，参考题库设计方向见开源仓库的 SOURCES.md。"),node("h2","","隐私"),node("p","","网站没有账号、后端、分析追踪或外部脚本。测试进度只存本地，可在首页清除。"));app.append(p,button("返回首页",home))}
 document.querySelector("#about").onclick=about;document.querySelector("#library").onclick=()=>library(false);document.querySelector("#figures").onclick=()=>figures(false);document.querySelector(".brand").onclick=e=>{e.preventDefault();home()};

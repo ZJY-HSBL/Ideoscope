@@ -3814,6 +3814,400 @@ export const ideologies = [
       "d46"
     ],
     "caveat": "老庄及后续道家解释存在差别，不应将无为等同于现代有限政府。"
+  },
+  {
+    "id": "left-libertarianism",
+    "name": "左翼自由意志主义",
+    "en": "Left-libertarianism",
+    "family": "自由与权利",
+    "period": "当代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/libertarianism/"
+    },
+    "summary": "将个人自主和某些资源平等原则结合起来；部分理论认为自然资源的价值应由所有人公平分享。",
+    "topics": [
+      "d11",
+      "d82",
+      "d83"
+    ],
+    "caveat": "左翼自由意志主义一词有多个用法；并非所有理论都主张同一产权制度。"
+  },
+  {
+    "id": "minimal-state",
+    "name": "最小国家理论",
+    "en": "Minimal-state libertarianism",
+    "family": "自由与权利",
+    "period": "20世纪",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nozick-political/"
+    },
+    "summary": "以严格的个人权利限制国家职能，诺齐克的代表性理论将国家职责集中于保护个人免受侵犯等事项。",
+    "topics": [
+      "d24",
+      "d82",
+      "d14"
+    ],
+    "caveat": "不应将诺齐克的理论视为所有自由意志主义者的统一立场。"
+  },
+  {
+    "id": "egalitarianism",
+    "name": "平等主义",
+    "en": "Egalitarianism",
+    "family": "经济与社会",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/egalitarianism/"
+    },
+    "summary": "把平等作为正义的重要价值，讨论应平等对待什么、如何处理资源差异以及平等与其他价值的关系。",
+    "topics": [
+      "d13",
+      "d82",
+      "d83"
+    ],
+    "caveat": "平等主义并不必然要求所有人的收入或生活结果完全相同。"
+  },
+  {
+    "id": "analytical-marxism",
+    "name": "分析马克思主义",
+    "en": "Analytical Marxism",
+    "family": "经济与社会",
+    "period": "20世纪后期",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marxism-analytical/"
+    },
+    "summary": "运用分析哲学和社会科学方法重新考察马克思主义的解释、规范基础和社会主义制度设计。",
+    "topics": [
+      "d11",
+      "d13",
+      "d15"
+    ],
+    "caveat": "内部对历史理论、阶级分析和制度方案仍有分歧。"
+  },
+  {
+    "id": "worker-self-management",
+    "name": "工人自治型社会主义",
+    "en": "Worker self-management socialism",
+    "family": "经济与社会",
+    "period": "20世纪以来",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy — Socialism (2026)",
+      "url": "https://plato.stanford.edu/archives/spr2026/entries/socialism/"
+    },
+    "summary": "探索由劳动者参与控制生产组织的社会主义安排，包括合作企业和以自治为基础的市场协调。",
+    "topics": [
+      "d11",
+      "d12",
+      "d15"
+    ],
+    "caveat": "这是经济制度的一组方案，并不对应唯一的国家政治结构。"
+  },
+  {
+    "id": "burkean-conservatism",
+    "name": "伯克式保守主义",
+    "en": "Burkean conservatism",
+    "family": "传统与共同体",
+    "period": "18世纪以来",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/conservatism/"
+    },
+    "summary": "强调历史积累的制度经验和审慎改革，对脱离具体条件的整体制度重构持怀疑态度。",
+    "topics": [
+      "d41",
+      "d84",
+      "d56"
+    ],
+    "caveat": "伯克的历史政治立场不能自动代表当代保守派政党的政策。"
+  },
+  {
+    "id": "traditionalist-conservatism",
+    "name": "传统主义保守主义",
+    "en": "Traditionalist conservatism",
+    "family": "传统与共同体",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/conservatism/"
+    },
+    "summary": "从继承的习俗、社会制度及其长期实践价值理解政治秩序，重视传统的连续性。",
+    "topics": [
+      "d41",
+      "d43",
+      "d84"
+    ],
+    "caveat": "不同社会所继承的传统不同，对改革的接受程度也不同。"
+  },
+  {
+    "id": "civic-humanism",
+    "name": "公民人文主义",
+    "en": "Civic humanism",
+    "family": "权力与参与",
+    "period": "文艺复兴及现代研究",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/republicanism/"
+    },
+    "summary": "关注公民生活、共和政治及公共德性的历史传统。",
+    "topics": [
+      "d21",
+      "d81",
+      "d25"
+    ],
+    "caveat": "它是历史思想分类，不等同于现代民主制度的完整纲领。"
+  },
+  {
+    "id": "deep-ecology",
+    "name": "深层生态学",
+    "en": "Deep ecology",
+    "family": "生态与发展",
+    "period": "20世纪后期",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ethics-environmental/"
+    },
+    "summary": "反思只以人类利益衡量自然价值的观念，强调人与非人类自然的伦理关系。",
+    "topics": [
+      "d74",
+      "d85"
+    ],
+    "caveat": "生态伦理原则不直接规定唯一的环境税率、产业政策或政体。"
+  },
+  {
+    "id": "ecofeminism",
+    "name": "生态女性主义",
+    "en": "Ecofeminism",
+    "family": "生态与发展",
+    "period": "20世纪后期",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/feminism-environmental/"
+    },
+    "summary": "考察性别支配、社会权力关系和环境破坏之间的联系，形成多种伦理与政治解释。",
+    "topics": [
+      "d44",
+      "d74",
+      "d83"
+    ],
+    "caveat": "内部包含不同哲学基础，不能归结为单一的性别或环保政策。"
+  },
+  {
+    "id": "social-ecology",
+    "name": "社会生态学",
+    "en": "Social ecology",
+    "family": "生态与发展",
+    "period": "20世纪后期",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ethics-environmental/"
+    },
+    "summary": "从社会结构与支配关系理解生态问题，关注环境治理背后的社会组织条件。",
+    "topics": [
+      "d74",
+      "d21",
+      "d22"
+    ],
+    "caveat": "这一传统不等同于所有绿色政治或环境主义。"
+  },
+  {
+    "id": "pacifism",
+    "name": "和平主义",
+    "en": "Pacifism",
+    "family": "国家与世界",
+    "period": "古典传统与近现代发展",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/pacifism/"
+    },
+    "summary": "围绕战争及暴力的道德正当性展开，从原则性反对战争到特定条件下的反战立场均有讨论。",
+    "topics": [
+      "d62",
+      "d63",
+      "d85"
+    ],
+    "caveat": "和平主义内部对自卫、强制与政治参与存在不同解释。"
+  },
+  {
+    "id": "international-realism",
+    "name": "国际关系现实主义",
+    "en": "International relations realism",
+    "family": "国家与世界",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/realism-intl-relations/"
+    },
+    "summary": "从国家利益、安全和权力关系理解国际政治，强调国际体系中的竞争及不确定性。",
+    "topics": [
+      "d61",
+      "d62",
+      "d55"
+    ],
+    "caveat": "是国际关系理论家族，不意味着支持任何特定战争或无限制使用权力。"
+  },
+  {
+    "id": "national-self-determination",
+    "name": "民族自决理论",
+    "en": "National self-determination",
+    "family": "国家与世界",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy — Nationalism (2026)",
+      "url": "https://plato.stanford.edu/archives/spr2026/entries/nationalism/"
+    },
+    "summary": "讨论民族共同体如何决定自身政治安排，以及领土、自治与国家独立之间的关系。",
+    "topics": [
+      "d52",
+      "d55",
+      "d23"
+    ],
+    "caveat": "自决不一定要求建立独立国家，也存在权利范围及适用条件的争论。"
+  },
+  {
+    "id": "three-peoples-principles",
+    "name": "三民主义",
+    "en": "Three Principles of the People",
+    "family": "中国近现代思想",
+    "period": "20世纪初",
+    "source": {
+      "title": "Columbia University — Sun Yat-sen, The Principle of Democracy (1924)",
+      "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-sun-yatsen-democracy.htm"
+    },
+    "summary": "孙中山的政治论述以民族、民权和民生为基本纲领，回应国家建设、政治授权及社会经济问题。",
+    "topics": [
+      "d52",
+      "d21",
+      "d13"
+    ],
+    "caveat": "不同时期的演讲及后续政治实践对这些原则有不同阐释；本条来源重点为1924年民权讲演。"
+  },
+  {
+    "id": "late-qing-constitutional-reform",
+    "name": "晚清立宪改革思想",
+    "en": "Late Qing constitutional reform",
+    "family": "中国近现代思想",
+    "period": "19世纪末至20世纪初",
+    "source": {
+      "title": "Chronicles of Modern China — Liang Qichao",
+      "url": "https://www.cmcarchive.org/figures/liang-qichao"
+    },
+    "summary": "以制度改良、立宪和国民政治能力的培养回应晚清国家转型问题，梁启超是相关代表人物。",
+    "topics": [
+      "d22",
+      "d21",
+      "d84"
+    ],
+    "caveat": "立宪改良者并非统一组织或恒定政治立场。"
+  },
+  {
+    "id": "gandhian-swaraj",
+    "name": "甘地式自治思想",
+    "en": "Gandhian Swaraj",
+    "family": "亚洲与反殖民思想",
+    "period": "20世纪上半叶",
+    "source": {
+      "title": "Oxford University Press — Mohandas Gandhi",
+      "url": "https://academic.oup.com/edited-volume/42641/chapter-abstract/378371147"
+    },
+    "summary": "将政治自治与个人自律、非暴力实践以及社会建设联系起来。",
+    "topics": [
+      "d55",
+      "d81",
+      "d85"
+    ],
+    "caveat": "自治在甘地的思想中具有多层含义，不能只理解为地方行政分权。"
+  },
+  {
+    "id": "anti-caste-democracy",
+    "name": "反种姓民主思想",
+    "en": "Anti-caste democratic thought",
+    "family": "亚洲与反殖民思想",
+    "period": "20世纪",
+    "source": {
+      "title": "Supreme Court of India — Ambedkar centenary address",
+      "url": "https://api.sci.gov.in/AMB/Speech.php"
+    },
+    "summary": "以安贝德卡尔为代表的论述关注社会等级对民主和平等的制约，并强调宪政和社会改革。",
+    "topics": [
+      "d83",
+      "d25",
+      "d21"
+    ],
+    "caveat": "这是议题型思想条目，不代表印度所有反种姓运动或其共同政策纲领。"
+  },
+  {
+    "id": "pan-africanism",
+    "name": "泛非主义",
+    "en": "Pan-Africanism",
+    "family": "非洲与反殖民思想",
+    "period": "19世纪末以来",
+    "source": {
+      "title": "LSE Hub for African Thought — Kwame Nkrumah",
+      "url": "https://www.lse.ac.uk/africa/hub-for-african-thought/Thinkers/Kwame-Nkrumah"
+    },
+    "summary": "强调非洲及非洲 diaspora 群体之间的团结，恩克鲁玛的一支路线主张推进非洲政治统一。",
+    "topics": [
+      "d55",
+      "d51",
+      "d66"
+    ],
+    "caveat": "泛非主义内部对统一的制度形式、实现路径及范围存在不同主张。"
+  },
+  {
+    "id": "ujamaa",
+    "name": "乌贾马社会主义",
+    "en": "Ujamaa",
+    "family": "非洲与反殖民思想",
+    "period": "20世纪",
+    "source": {
+      "title": "Oxford University Press — Ujamaa",
+      "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553407677?login=false"
+    },
+    "summary": "尼雷尔在坦桑尼亚提出的社会发展思想重视自力更生、共同劳动和公共所有安排。",
+    "topics": [
+      "d11",
+      "d15",
+      "d81"
+    ],
+    "caveat": "应区分思想主张与集村化等政策的实际执行及其争议。"
+  },
+  {
+    "id": "ubuntu-ethics",
+    "name": "乌班图伦理",
+    "en": "Ubuntu ethics",
+    "family": "非洲与反殖民思想",
+    "period": "传统及当代哲学",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy — Contemporary Africana Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2025/entries/africana-contemporary/"
+    },
+    "summary": "当代非洲哲学的一部分研究从人与人的关系及共同体理解伦理与政治责任。",
+    "topics": [
+      "d81",
+      "d85"
+    ],
+    "caveat": "乌班图有多种哲学解释，不能代表整个非洲，也不是固定政体方案。"
+  },
+  {
+    "id": "liberation-philosophy",
+    "name": "解放哲学",
+    "en": "Philosophy of liberation",
+    "family": "拉丁美洲思想",
+    "period": "20世纪后期",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/liberation/"
+    },
+    "summary": "从拉丁美洲的历史经验、边缘处境和被排斥群体的视角反思哲学、伦理及政治秩序。",
+    "topics": [
+      "d83",
+      "d52",
+      "d55"
+    ],
+    "caveat": "内部存在多种哲学方法，不应将其等同于任何单一政府或政党。"
   }
 ];
 
@@ -4255,5 +4649,258 @@ export const people = [
       }
     ],
     "caveat": "殖民战争语境下的论述不能直接套用于一般现代外交或国内政策。"
+  },
+  {
+    "id": "machiavelli",
+    "name": "尼科洛·马基雅维利",
+    "en": "Niccolò Machiavelli",
+    "region": "欧洲近现代",
+    "period": "文艺复兴时期",
+    "work": "《君主论》《论李维》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/machiavelli/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "从实际政治条件及国家维持的问题考察政治统治。"
+      },
+      {
+        "axis": "d21",
+        "summary": "在共和政治论述中关注不同社会力量与公民参与的作用。"
+      }
+    ],
+    "caveat": "《君主论》与《论李维》的论证语境不同，不能用一种权术标签概括。"
+  },
+  {
+    "id": "hayek",
+    "name": "弗里德里希·哈耶克",
+    "en": "Friedrich Hayek",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《自由宪章》《法律、立法与自由》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/friedrich-hayek/"
+    },
+    "claims": [
+      {
+        "axis": "d12",
+        "summary": "强调分散知识对于市场协调的重要性，批评集中计划对知识的掌握能力。"
+      },
+      {
+        "axis": "d35",
+        "summary": "重视一般规则对政府行动及个人经济活动的规范作用。"
+      }
+    ],
+    "caveat": "其政治论证并非主张取消一切公共机构或规则。"
+  },
+  {
+    "id": "nozick",
+    "name": "罗伯特·诺齐克",
+    "en": "Robert Nozick",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《无政府、国家与乌托邦》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nozick-political/"
+    },
+    "claims": [
+      {
+        "axis": "d24",
+        "summary": "从个人权利出发论证职能有限的国家。"
+      },
+      {
+        "axis": "d82",
+        "summary": "强调财产权取得、转让及纠正不正义的历史条件，批评模式化分配。"
+      }
+    ],
+    "caveat": "该档案主要对应1974年著作，不代表其所有时期观点。"
+  },
+  {
+    "id": "sun-yat-sen",
+    "name": "孙中山",
+    "en": "Sun Yat-sen",
+    "region": "中国近现代",
+    "period": "19世纪末至20世纪初",
+    "work": "《三民主义·民权主义》",
+    "source": {
+      "title": "Columbia University — Sun Yat-sen, The Principle of Democracy (1924)",
+      "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-sun-yatsen-democracy.htm"
+    },
+    "claims": [
+      {
+        "axis": "d21",
+        "summary": "1924年民权讲演将人民政治权力作为基本讨论对象。"
+      },
+      {
+        "axis": "d22",
+        "summary": "区分人民行使政治权力与政府机构的治理能力。"
+      }
+    ],
+    "caveat": "以1924年民权讲演为范围；不能用后世政党实践替代其著作观点。"
+  },
+  {
+    "id": "liang-qichao",
+    "name": "梁启超",
+    "en": "Liang Qichao",
+    "region": "中国近现代",
+    "period": "晚清至民国初期",
+    "work": "《新民说》",
+    "source": {
+      "title": "Chronicles of Modern China — Liang Qichao",
+      "url": "https://www.cmcarchive.org/figures/liang-qichao"
+    },
+    "claims": [
+      {
+        "axis": "d21",
+        "summary": "把国民意识及政治能力的改变视为制度改革的重要条件。"
+      },
+      {
+        "axis": "d84",
+        "summary": "晚清时期积极参与立宪改革相关的论述与实践。"
+      }
+    ],
+    "caveat": "政治立场随历史阶段变化；本条重点为1898年至1906年间的相关活动。"
+  },
+  {
+    "id": "gandhi",
+    "name": "莫罕达斯·甘地",
+    "en": "Mohandas Gandhi",
+    "region": "南亚思想",
+    "period": "20世纪上半叶",
+    "work": "Hind Swaraj（《印度自治》）",
+    "source": {
+      "title": "Oxford University Press — Mohandas Gandhi",
+      "url": "https://academic.oup.com/edited-volume/42641/chapter-abstract/378371147"
+    },
+    "claims": [
+      {
+        "axis": "d55",
+        "summary": "自治既指印度的政治自主，也涉及个人及社会生活的自我治理。"
+      },
+      {
+        "axis": "d85",
+        "summary": "非暴力方法与社会建设在其政治实践和伦理主张中具有重要地位。"
+      }
+    ],
+    "caveat": "此处概述非暴力和自治思想，不对其全部历史观点作统一评价。"
+  },
+  {
+    "id": "ambedkar",
+    "name": "比姆拉奥·安贝德卡尔",
+    "en": "B. R. Ambedkar",
+    "region": "南亚思想",
+    "period": "20世纪",
+    "work": "Annihilation of Caste（《消灭种姓》）",
+    "source": {
+      "title": "Supreme Court of India — Ambedkar centenary address",
+      "url": "https://api.sci.gov.in/AMB/Speech.php"
+    },
+    "claims": [
+      {
+        "axis": "d83",
+        "summary": "强调社会等级和不平等是实现民主的障碍。"
+      },
+      {
+        "axis": "d25",
+        "summary": "以自由、平等、友爱及宪政原则讨论民主政治。"
+      }
+    ],
+    "caveat": "现代种姓问题有特定社会历史背景，不等同于一般收入差距。"
+  },
+  {
+    "id": "nkrumah",
+    "name": "夸梅·恩克鲁玛",
+    "en": "Kwame Nkrumah",
+    "region": "非洲思想",
+    "period": "20世纪",
+    "work": "Africa Must Unite（《非洲必须统一》）",
+    "source": {
+      "title": "LSE Hub for African Thought — Kwame Nkrumah",
+      "url": "https://www.lse.ac.uk/africa/hub-for-african-thought/Thinkers/Kwame-Nkrumah"
+    },
+    "claims": [
+      {
+        "axis": "d55",
+        "summary": "主张非洲国家加强政治统一，以回应殖民统治结束后的挑战。"
+      },
+      {
+        "axis": "d66",
+        "summary": "把非洲范围的联合与争取政治经济自主联系起来。"
+      }
+    ],
+    "caveat": "需区分其不同时期思想、加纳国内政治实践和泛非主义其他路线。"
+  },
+  {
+    "id": "nyerere",
+    "name": "朱利叶斯·尼雷尔",
+    "en": "Julius Nyerere",
+    "region": "非洲思想",
+    "period": "20世纪",
+    "work": "Ujamaa: Essays on Socialism",
+    "source": {
+      "title": "Oxford University Press — Ujamaa",
+      "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553407677?login=false"
+    },
+    "claims": [
+      {
+        "axis": "d11",
+        "summary": "将共同所有与农村社会发展联系起来。"
+      },
+      {
+        "axis": "d81",
+        "summary": "强调共同劳动、自力更生及广泛参与国家建设。"
+      }
+    ],
+    "caveat": "相关政策的实际效果和强制执行问题需要独立考察。"
+  },
+  {
+    "id": "dussel",
+    "name": "恩里克·杜塞尔",
+    "en": "Enrique Dussel",
+    "region": "拉丁美洲思想",
+    "period": "20世纪后期至21世纪初",
+    "work": "Philosophy of Liberation（《解放哲学》）",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/liberation/"
+    },
+    "claims": [
+      {
+        "axis": "d83",
+        "summary": "从被排斥者和边缘群体的处境反思伦理及社会秩序。"
+      },
+      {
+        "axis": "d55",
+        "summary": "将拉丁美洲解放问题置于殖民历史和全球关系中考察。"
+      }
+    ],
+    "caveat": "解放哲学的伦理分析不能直接换算为当代政策量表分数。"
+  },
+  {
+    "id": "mariategui",
+    "name": "何塞·卡洛斯·马里亚特吉",
+    "en": "José Carlos Mariátegui",
+    "region": "拉丁美洲思想",
+    "period": "20世纪前期",
+    "work": "《秘鲁现实的七篇解释性论文》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/liberation/"
+    },
+    "claims": [
+      {
+        "axis": "d52",
+        "summary": "强调理解秘鲁社会需要关注原住民与本地历史背景。"
+      },
+      {
+        "axis": "d83",
+        "summary": "从秘鲁的具体社会结构出发讨论解放问题。"
+      }
+    ],
+    "caveat": "思想产生于20世纪前期秘鲁，不应与后来的各种拉美社会主义实践混同。"
   }
 ];

@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.0 — 2026-12-10
+- Expand catalog to 48 political thought entries and 30 historical profiles (60 issue summaries).
+- Add Chinese modern, South Asian, African, Latin American and ecological traditions.
+- Add test-axis filters to both libraries, alongside search and category filters.
+- Support multiple named research institutions and test catalog source metadata. Preserve 480-question bank and automatic deployment. Independent source/translation and browser review pending.
+
 ## v0.7.0 — 2026-12-10
 - Add 192 original policy scenario statements, bringing the bank to 480 (10 per axis, 5 per direction).
 - Add exhaustive 480-question mode; preserve 288-question long mode and legacy sessions.

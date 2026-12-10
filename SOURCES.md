@@ -25,3 +25,7 @@ The 26 Chinese-language summaries are editorial paraphrases of the Stanford Ency
 ## v0.7.0 expansion
 
 192 new original pilot statements (four per axis, two per direction), for 480 total. Existing item IDs, wording and keys are retained. New items emphasize concrete policy contexts; exact duplicates and direction balance are checked automatically. Semantic overlap, editorial neutrality, reliability and validity still require independent review. No third-party bank was imported in this release.
+
+## v0.8.0 catalog expansion
+
+Added 22 thematic/tradition entries and 11 historical profiles with named research links. Sources now include Stanford Encyclopedia of Philosophy, Columbia University, Oxford University Press, LSE, the Supreme Court of India and Chronicles of Modern China. Summaries are editorial paraphrases, some based on accessible abstracts or overview pages, not comprehensive primary-text audits. Topic mappings are navigation aids only. No new numerical ideology or person scores. No third-party bank imports.
