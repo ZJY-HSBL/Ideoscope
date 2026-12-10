@@ -2187,3 +2187,474 @@ export const modes = [
     "description": "全部题库 · 约30–48分钟"
   }
 ];
+
+// Educational summaries and topic cross-references; no inferred ideology vectors.
+export const ideologies = [
+  {
+    "id": "liberalism",
+    "name": "自由主义",
+    "en": "Liberalism",
+    "family": "自由与权利",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    "summary": "政治权力需要得到正当化，个人自由构成核心问题。不同支派对财产权、社会福利及国家职能有不同解释。",
+    "topics": [
+      "d31",
+      "d24",
+      "d82"
+    ],
+    "caveat": "不能将自由主义统一等同于自由市场或某一种具体政党。"
+  },
+  {
+    "id": "classical-liberalism",
+    "name": "古典自由主义",
+    "en": "Classical liberalism",
+    "family": "自由与权利",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    "summary": "重视个人自由、财产权和市场交换；对公共权力范围存在不同论证。",
+    "topics": [
+      "d11",
+      "d12",
+      "d24"
+    ],
+    "caveat": "不同作者对公共教育、税收和社会救济的意见并不一致。"
+  },
+  {
+    "id": "social-liberalism",
+    "name": "社会自由主义",
+    "en": "Social liberalism",
+    "family": "自由与权利",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    "summary": "部分现代自由主义理论将实际行使自由所需的社会条件纳入正义讨论，并论证公共干预的正当性。",
+    "topics": [
+      "d24",
+      "d71",
+      "d83"
+    ],
+    "caveat": "福利安排及市场制度的具体组合并无单一方案。"
+  },
+  {
+    "id": "libertarianism",
+    "name": "自由意志主义",
+    "en": "Libertarianism",
+    "family": "自由与权利",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/libertarianism/"
+    },
+    "summary": "以个人自由、财产权和对强制的限制为中心，同时包含对自然资源分配有不同看法的派别。",
+    "topics": [
+      "d24",
+      "d81",
+      "d11"
+    ],
+    "caveat": "不能把左翼和右翼自由意志主义视作同一财产理论。"
+  },
+  {
+    "id": "republicanism",
+    "name": "公民共和主义",
+    "en": "Civic republicanism",
+    "family": "自由与权利",
+    "period": "古典传统与现代复兴",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/republicanism/"
+    },
+    "summary": "现代共和主义的一条重要路线将自由理解为不受任意权力支配。",
+    "topics": [
+      "d22",
+      "d35",
+      "d21"
+    ],
+    "caveat": "非支配自由不等于不存在任何公共干预。"
+  },
+  {
+    "id": "socialism",
+    "name": "社会主义",
+    "en": "Socialism",
+    "family": "经济与社会",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    "summary": "强调对生产资料及经济活动的社会控制；在民主、市场与计划的具体安排上存在多种方案。",
+    "topics": [
+      "d11",
+      "d12",
+      "d15"
+    ],
+    "caveat": "不能由公有制偏好直接推断对其他政治制度的立场。"
+  },
+  {
+    "id": "market-socialism",
+    "name": "市场社会主义",
+    "en": "Market socialism",
+    "family": "经济与社会",
+    "period": "现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    "summary": "探索社会所有或社会控制与市场协调机制的结合。",
+    "topics": [
+      "d11",
+      "d12",
+      "d15"
+    ],
+    "caveat": "市场协调与生产资料所有权是不同问题。"
+  },
+  {
+    "id": "democratic-socialism",
+    "name": "民主社会主义",
+    "en": "Democratic socialism",
+    "family": "经济与社会",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    "summary": "在社会主义讨论中强调民主控制和参与，将民主原则延伸至经济领域。",
+    "topics": [
+      "d21",
+      "d15",
+      "d11"
+    ],
+    "caveat": "民主制度与经济组织的具体方案存在分歧。"
+  },
+  {
+    "id": "social-democracy",
+    "name": "社会民主主义",
+    "en": "Social democracy",
+    "family": "经济与社会",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    "summary": "现代讨论中常关注通过民主政治、公共保障及经济规制缓解资本主义制度产生的问题。",
+    "topics": [
+      "d71",
+      "d13",
+      "d14"
+    ],
+    "caveat": "历史上的社会民主主义和当代福利资本主义方案并不完全相同。"
+  },
+  {
+    "id": "conservatism",
+    "name": "保守主义",
+    "en": "Conservatism",
+    "family": "传统与共同体",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/conservatism/"
+    },
+    "summary": "重视既有制度、社会经验与传统连续性，对抽象设计和剧烈变革保持审慎。",
+    "topics": [
+      "d41",
+      "d84",
+      "d56"
+    ],
+    "caveat": "不同历史背景下的保守主义所维护的制度并不相同。"
+  },
+  {
+    "id": "communitarianism",
+    "name": "社群主义",
+    "en": "Communitarianism",
+    "family": "传统与共同体",
+    "period": "现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/communitarianism/"
+    },
+    "summary": "强调社会关系与共同体在塑造个人认同和政治判断方面的重要性。",
+    "topics": [
+      "d81",
+      "d41",
+      "d46"
+    ],
+    "caveat": "重视共同体不自动意味着赞成集中行政权力。"
+  },
+  {
+    "id": "nationalism",
+    "name": "民族主义",
+    "en": "Nationalism",
+    "family": "国家与世界",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nationalism/"
+    },
+    "summary": "围绕民族身份、政治自主以及民族共同体的政治价值展开讨论。",
+    "topics": [
+      "d51",
+      "d52",
+      "d55"
+    ],
+    "caveat": "民族定义、国家边界与对外政策具有不同解释。"
+  },
+  {
+    "id": "liberal-nationalism",
+    "name": "自由主义民族主义",
+    "en": "Liberal nationalism",
+    "family": "国家与世界",
+    "period": "现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nationalism/"
+    },
+    "summary": "尝试协调民族归属、自决诉求与自由主义的个人权利和正义原则。",
+    "topics": [
+      "d51",
+      "d52",
+      "d31"
+    ],
+    "caveat": "对少数群体与国家成员资格的制度安排仍有争论。"
+  },
+  {
+    "id": "cosmopolitanism",
+    "name": "世界主义",
+    "en": "Cosmopolitanism",
+    "family": "国家与世界",
+    "period": "古典传统与现代发展",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+    },
+    "summary": "强调道德关切或政治共同体不必局限在国界之内。",
+    "topics": [
+      "d51",
+      "d65",
+      "d66"
+    ],
+    "caveat": "道德世界主义不必然要求建立统一的世界政府。"
+  },
+  {
+    "id": "political-cosmopolitanism",
+    "name": "政治世界主义",
+    "en": "Political cosmopolitanism",
+    "family": "国家与世界",
+    "period": "现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/cosmopolitanism/"
+    },
+    "summary": "关注能够跨越国界的政治机构与公共规则如何形成和获得正当性。",
+    "topics": [
+      "d55",
+      "d61",
+      "d66"
+    ],
+    "caveat": "不同方案对全球机构权限与国家主权的安排有差异。"
+  },
+  {
+    "id": "anarchism",
+    "name": "无政府主义",
+    "en": "Anarchism",
+    "family": "权力与参与",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
+    },
+    "summary": "质疑国家权威和强制性等级结构的正当性，内部存在多种组织与经济观念。",
+    "topics": [
+      "d24",
+      "d22",
+      "d81"
+    ],
+    "caveat": "反对国家权威不能直接推出特定市场或财产立场。"
+  },
+  {
+    "id": "individualist-anarchism",
+    "name": "个人主义无政府主义",
+    "en": "Individualist anarchism",
+    "family": "权力与参与",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
+    },
+    "summary": "从个人自主及对强制性权威的批判出发讨论社会组织。",
+    "topics": [
+      "d81",
+      "d24"
+    ],
+    "caveat": "不同理论对市场、财产和自愿组织的安排不同。"
+  },
+  {
+    "id": "social-anarchism",
+    "name": "社会无政府主义",
+    "en": "Social anarchism",
+    "family": "权力与参与",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
+    },
+    "summary": "从反等级支配及自由联合的角度探索社会合作。",
+    "topics": [
+      "d15",
+      "d21",
+      "d24"
+    ],
+    "caveat": "与个人主义路线的区别不应被简化成单条国家规模轴。"
+  },
+  {
+    "id": "participatory-democracy",
+    "name": "参与式民主",
+    "en": "Participatory democracy",
+    "family": "权力与参与",
+    "period": "现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/democracy/"
+    },
+    "summary": "强调公民参与公共决策的价值，关注参与渠道与代表制度之间的关系。",
+    "topics": [
+      "d21",
+      "d26",
+      "d23"
+    ],
+    "caveat": "参与式制度可与代议机构并存。"
+  },
+  {
+    "id": "deliberative-democracy",
+    "name": "协商民主",
+    "en": "Deliberative democracy",
+    "family": "权力与参与",
+    "period": "现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/democracy/"
+    },
+    "summary": "关注公共讨论、理由交换及其在集体决策正当性中的作用。",
+    "topics": [
+      "d21",
+      "d25",
+      "d35"
+    ],
+    "caveat": "并不等同于所有议题都必须直接投票。"
+  },
+  {
+    "id": "multiculturalism",
+    "name": "多元文化主义",
+    "en": "Multiculturalism",
+    "family": "文化与平等",
+    "period": "现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/multiculturalism/"
+    },
+    "summary": "讨论制度如何承认并回应社会中的文化差异，以及群体权利与个人权利之间的关系。",
+    "topics": [
+      "d46",
+      "d54",
+      "d42"
+    ],
+    "caveat": "文化承认的具体范围与限制存在争论。"
+  },
+  {
+    "id": "feminist-political-philosophy",
+    "name": "女性主义政治哲学",
+    "en": "Feminist political philosophy",
+    "family": "文化与平等",
+    "period": "近现代",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/feminism-political/"
+    },
+    "summary": "研究性别与权力、政治制度和公共私人领域之间的关系。",
+    "topics": [
+      "d44",
+      "d43",
+      "d83"
+    ],
+    "caveat": "不同理论对平等、差异和政策工具的理解并不一致。"
+  },
+  {
+    "id": "confucian-political-thought",
+    "name": "儒家政治思想",
+    "en": "Confucian political thought",
+    "family": "中国思想传统",
+    "period": "先秦以来",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/fall2023/entries/chinese-social-political/"
+    },
+    "summary": "儒家传统将伦理修养、礼、社会关系与治理秩序联系起来，历史上形成多种解释。",
+    "topics": [
+      "d41",
+      "d81",
+      "d25"
+    ],
+    "caveat": "古代德治、礼制与现代选举、税收等制度不是同一概念。"
+  },
+  {
+    "id": "mohism",
+    "name": "墨家政治思想",
+    "en": "Mohism",
+    "family": "中国思想传统",
+    "period": "战国时期",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mohism/"
+    },
+    "summary": "强调公共福祉、兼顾他人利益以及政治秩序的伦理依据。",
+    "topics": [
+      "d81",
+      "d85",
+      "d51"
+    ],
+    "caveat": "古代兼爱与现代世界主义、公民福利并非直接等价。"
+  },
+  {
+    "id": "fa-tradition",
+    "name": "法家政治思想",
+    "en": "Fa tradition / Legalism",
+    "family": "中国思想传统",
+    "period": "战国时期",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-legalism/"
+    },
+    "summary": "以治理标准、行政方法及政治秩序为重要讨论对象，后世以法家概括相关思想。",
+    "topics": [
+      "d22",
+      "d35",
+      "d25"
+    ],
+    "caveat": "古代法、术、势不能直接套用现代法治或威权量表。"
+  },
+  {
+    "id": "daoist-political-thought",
+    "name": "道家政治思想",
+    "en": "Daoist political thought",
+    "family": "中国思想传统",
+    "period": "先秦以来",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/daoism/"
+    },
+    "summary": "部分道家文本对强制、统一价值规范以及过度治理提出质疑。",
+    "topics": [
+      "d24",
+      "d81",
+      "d46"
+    ],
+    "caveat": "老庄及后续道家解释存在差别，不应将无为等同于现代有限政府。"
+  }
+];

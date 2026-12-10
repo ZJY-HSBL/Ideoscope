@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.0 — 2026-12-10
+- Add 26 sourced political thought entries in seven categories, including Chinese traditions and modern branches.
+- Search, category filtering, expandable notes, source links, and optional side-by-side display of related questionnaire topics.
+- No ideology ranking, synthetic similarity percentages or inferred identities. Existing test sessions remain compatible.
+- Add catalog integrity tests. Deployment package unchanged.
+
 ## v0.2.0 — 2026-12-10
 - Expand original pilot bank from 144 to 288 distinct items, with three items per direction per axis.
 - Four test lengths; randomized sampling with balanced directions in longer modes.

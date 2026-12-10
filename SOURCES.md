@@ -13,3 +13,7 @@
 Before importing or translating any existing bank, verify the exact source file, revision, applicable content license, attribution, answer orientation and translation equivalence. Do not assume a software license covers every upstream survey dataset. Do not equate descriptive response dispersion with validated measurement reliability.
 
 No demographic profiling, analytics, third-party requests or server-side answer collection.
+
+## Political thought library (v0.3.0)
+
+The 26 Chinese-language summaries are editorial paraphrases of the Stanford Encyclopedia of Philosophy entries linked in `data.js`. Related axis IDs are editorial navigation links, not empirical loadings or claims that a school takes a particular numeric position. The Chinese historical traditions cannot be projected onto modern institutions without qualification. The library is introductory, not exhaustive or independently peer reviewed. No source text or portraits are redistributed.
