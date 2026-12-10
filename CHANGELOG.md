@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.25.0 — 2026-12-11
+- Rebuild the homepage around a compact product introduction, real bank counts, five accessible test modes, eight specialist topics and consolidated library/archive navigation.
+- Align home actions with the existing brand mark; keep light/dark themes, mobile layout and all quiz, data, export and storage contracts.
+- Add desktop, tablet and phone layout and navigation checks. No question or scoring changes.
+
 ## v0.24.0 — 2026-12-11
 - Add explicitly saved local-only score archives, individual and complete deletion, comparable-mode historical reports and storage failure handling. No raw response duplication or new data collection.
 - Add mobile archive UI, English interface labels, engine and browser regressions. Version the six-file static release.
