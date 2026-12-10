@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.4.0 — 2026-12-10
+- Add 19 historical thinkers with 38 contextual issue summaries, representative works and research links.
+- Add person search, historical group filtering and expandable evidence notes, with optional user-response display by related topic.
+- Preserve v0.1–v0.3 questionnaire records and static six-file deployment package.
+- Add profile integrity regression test. No fabricated historical questionnaire answers or numerical political similarity rankings.
+
 ## v0.3.0 — 2026-12-10
 - Add 26 sourced political thought entries in seven categories, including Chinese traditions and modern branches.
 - Search, category filtering, expandable notes, source links, and optional side-by-side display of related questionnaire topics.

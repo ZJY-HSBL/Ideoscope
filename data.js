@@ -2658,3 +2658,444 @@ export const ideologies = [
     "caveat": "老庄及后续道家解释存在差别，不应将无为等同于现代有限政府。"
   }
 ];
+
+// Historical source summaries; no fabricated answers or numeric profile scores.
+export const people = [
+  {
+    "id": "confucius",
+    "name": "孔子",
+    "en": "Confucius",
+    "region": "先秦中国",
+    "period": "春秋末期",
+    "work": "《论语》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/confucius/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "治理者的德行及示范作用是政治秩序的重要基础。"
+      },
+      {
+        "axis": "d41",
+        "summary": "礼及其伦理实践具有维持社会关系的作用。"
+      }
+    ],
+    "caveat": "《论语》由不同传承层次的材料组成，并非孔子亲笔定稿。"
+  },
+  {
+    "id": "mencius",
+    "name": "孟子",
+    "en": "Mencius",
+    "region": "先秦中国",
+    "period": "战国时期",
+    "work": "《孟子》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mencius/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "以仁政和人民生活为统治正当性的重要内容。"
+      },
+      {
+        "axis": "d86",
+        "summary": "人的道德倾向具有先天萌芽，需要适当环境与培养。"
+      }
+    ],
+    "caveat": "民本思想不等同于现代选举民主。"
+  },
+  {
+    "id": "xunzi",
+    "name": "荀子",
+    "en": "Xunzi",
+    "region": "先秦中国",
+    "period": "战国晚期",
+    "work": "《荀子》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/xunzi/"
+    },
+    "claims": [
+      {
+        "axis": "d86",
+        "summary": "强调通过学习、师法和有意识的努力形成道德行为。"
+      },
+      {
+        "axis": "d41",
+        "summary": "礼义及其规范在协调欲望和维持社会秩序中发挥作用。"
+      }
+    ],
+    "caveat": "性恶论不能直接等同于现代遗传决定论。"
+  },
+  {
+    "id": "mozi",
+    "name": "墨子",
+    "en": "Mozi",
+    "region": "先秦中国",
+    "period": "战国早期",
+    "work": "《墨子》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mohism/"
+    },
+    "claims": [
+      {
+        "axis": "d81",
+        "summary": "兼爱思想要求将对他人的关切扩展至自身亲近群体之外。"
+      },
+      {
+        "axis": "d85",
+        "summary": "墨家论证政策时重视其对社会整体利益的影响。"
+      }
+    ],
+    "caveat": "墨家文献包含后学作品；兼爱不能简单等同于现代世界主义。"
+  },
+  {
+    "id": "hanfei",
+    "name": "韩非",
+    "en": "Han Fei",
+    "region": "先秦中国",
+    "period": "战国晚期",
+    "work": "《韩非子》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/chinese-legalism/"
+    },
+    "claims": [
+      {
+        "axis": "d22",
+        "summary": "讨论君主如何凭借制度化的控制方法防范臣下侵夺权力。"
+      },
+      {
+        "axis": "d35",
+        "summary": "强调治理标准及赏罚机制在行政秩序中的作用。"
+      }
+    ],
+    "caveat": "古代法、术、势与现代司法独立及宪政概念不可直接换算。"
+  },
+  {
+    "id": "plato",
+    "name": "柏拉图",
+    "en": "Plato",
+    "region": "古典地中海",
+    "period": "公元前4世纪",
+    "work": "《理想国》《法律篇》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ancient-political/"
+    },
+    "claims": [
+      {
+        "axis": "d21",
+        "summary": "《理想国》讨论具有哲学知识的统治者与政治专业能力。"
+      },
+      {
+        "axis": "d25",
+        "summary": "将正义、人的德性及城邦的良好秩序置于政治哲学核心。"
+      }
+    ],
+    "caveat": "不同对话录提出的制度设计并不完全一致。"
+  },
+  {
+    "id": "aristotle",
+    "name": "亚里士多德",
+    "en": "Aristotle",
+    "region": "古典地中海",
+    "period": "公元前4世纪",
+    "work": "《政治学》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aristotle-politics/"
+    },
+    "claims": [
+      {
+        "axis": "d21",
+        "summary": "考察不同政体下公民参与议事与裁判的条件。"
+      },
+      {
+        "axis": "d25",
+        "summary": "区分为共同利益而治理的政体与仅服务统治者利益的政体。"
+      }
+    ],
+    "caveat": "古希腊城邦公民身份排除了大量居民；不可套用现代普选概念。"
+  },
+  {
+    "id": "hobbes",
+    "name": "托马斯·霍布斯",
+    "en": "Thomas Hobbes",
+    "region": "欧洲近现代",
+    "period": "17世纪",
+    "work": "《利维坦》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+    },
+    "claims": [
+      {
+        "axis": "d22",
+        "summary": "主张以具有最终决定权的主权权威避免内战与政治解体。"
+      },
+      {
+        "axis": "d25",
+        "summary": "通过授权及保护秩序的需要解释服从政治权威的理由。"
+      }
+    ],
+    "caveat": "霍布斯讨论的主权不必由君主个人独占。"
+  },
+  {
+    "id": "locke",
+    "name": "约翰·洛克",
+    "en": "John Locke",
+    "region": "欧洲近现代",
+    "period": "17世纪",
+    "work": "《政府论》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke-political/"
+    },
+    "claims": [
+      {
+        "axis": "d22",
+        "summary": "政府权力具有受托性质，不能任意违背其设立目的。"
+      },
+      {
+        "axis": "d25",
+        "summary": "以同意及自然权利论证政治权力的来源与限制。"
+      }
+    ],
+    "caveat": "自然权利理论与当代公民资格和财产制度存在历史差异。"
+  },
+  {
+    "id": "rousseau",
+    "name": "让-雅克·卢梭",
+    "en": "Jean-Jacques Rousseau",
+    "region": "欧洲近现代",
+    "period": "18世纪",
+    "work": "《社会契约论》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/"
+    },
+    "claims": [
+      {
+        "axis": "d21",
+        "summary": "讨论人民如何通过共同立法成为政治共同体的主权者。"
+      },
+      {
+        "axis": "d25",
+        "summary": "试图解释个人自由与共同政治权威如何相容。"
+      }
+    ],
+    "caveat": "公意不能直接理解为任何一次多数意见的简单总和。"
+  },
+  {
+    "id": "smith",
+    "name": "亚当·斯密",
+    "en": "Adam Smith",
+    "region": "欧洲近现代",
+    "period": "18世纪",
+    "work": "《道德情操论》《国富论》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/smith-moral-political/"
+    },
+    "claims": [
+      {
+        "axis": "d12",
+        "summary": "分析交换、分工与商业社会中的经济协调。"
+      },
+      {
+        "axis": "d24",
+        "summary": "讨论司法、公共工程等公共机构的作用，而非仅讨论市场。"
+      }
+    ],
+    "caveat": "斯密对社会道德、正义及公共事务的论述不能由单一经济标签概括。"
+  },
+  {
+    "id": "burke",
+    "name": "埃德蒙·伯克",
+    "en": "Edmund Burke",
+    "region": "欧洲近现代",
+    "period": "18世纪",
+    "work": "《法国革命论》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/burke/"
+    },
+    "claims": [
+      {
+        "axis": "d84",
+        "summary": "批评法国革命中以抽象原则迅速重构既有制度的方式。"
+      },
+      {
+        "axis": "d41",
+        "summary": "强调历史继承、制度经验及政治判断中的具体环境。"
+      }
+    ],
+    "caveat": "其政治实践具有特定的英国与帝国历史背景。"
+  },
+  {
+    "id": "wollstonecraft",
+    "name": "玛丽·沃斯通克拉夫特",
+    "en": "Mary Wollstonecraft",
+    "region": "欧洲近现代",
+    "period": "18世纪",
+    "work": "《女权辩护》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+    },
+    "claims": [
+      {
+        "axis": "d44",
+        "summary": "批评将女性置于从属地位的社会安排与观念。"
+      },
+      {
+        "axis": "d45",
+        "summary": "重视女性教育和发展独立理性判断的机会。"
+      }
+    ],
+    "caveat": "18世纪的教育、家庭与权利论述不能直接推出所有现代性别政策立场。"
+  },
+  {
+    "id": "mill",
+    "name": "约翰·斯图亚特·密尔",
+    "en": "John Stuart Mill",
+    "region": "欧洲近现代",
+    "period": "19世纪",
+    "work": "《论自由》《代议制政府》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mill-moral-political/"
+    },
+    "claims": [
+      {
+        "axis": "d31",
+        "summary": "从个人发展和公共讨论的价值论证思想与表达自由。"
+      },
+      {
+        "axis": "d21",
+        "summary": "讨论政治参与及代议制度对公民能力的作用。"
+      }
+    ],
+    "caveat": "伤害原则并不意味着否认政府的一切公共职能。"
+  },
+  {
+    "id": "marx",
+    "name": "卡尔·马克思",
+    "en": "Karl Marx",
+    "region": "欧洲近现代",
+    "period": "19世纪",
+    "work": "《资本论》《哥达纲领批判》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    },
+    "claims": [
+      {
+        "axis": "d11",
+        "summary": "从生产关系与生产资料占有方式分析资本主义社会。"
+      },
+      {
+        "axis": "d15",
+        "summary": "考察资本积累、雇佣劳动及阶级关系。"
+      }
+    ],
+    "caveat": "马克思的不同写作时期和后来的马克思主义政治实践必须区分。"
+  },
+  {
+    "id": "rawls",
+    "name": "约翰·罗尔斯",
+    "en": "John Rawls",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《正义论》《政治自由主义》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rawls/"
+    },
+    "claims": [
+      {
+        "axis": "d82",
+        "summary": "把平等的基本自由置于正义原则的重要位置，并讨论分配正义。"
+      },
+      {
+        "axis": "d83",
+        "summary": "公平机会与最不利者的利益构成其社会经济正义讨论的重要内容。"
+      }
+    ],
+    "caveat": "差别原则不是追求所有人结果完全相同。"
+  },
+  {
+    "id": "arendt",
+    "name": "汉娜·阿伦特",
+    "en": "Hannah Arendt",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《人的境况》《论革命》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/arendt/"
+    },
+    "claims": [
+      {
+        "axis": "d21",
+        "summary": "重视人们在公共领域通过行动与言说共同参与政治。"
+      },
+      {
+        "axis": "d25",
+        "summary": "将政治权力与人们的共同协作及其正当性联系起来。"
+      }
+    ],
+    "caveat": "她对权力、暴力与公共行动的概念区分不同于普通行政权力分类。"
+  },
+  {
+    "id": "dubois",
+    "name": "W. E. B. 杜波依斯",
+    "en": "W. E. B. Du Bois",
+    "region": "20世纪思想",
+    "period": "19世纪末至20世纪",
+    "work": "《黑人的灵魂》《美国的黑人重建》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/dubois/"
+    },
+    "claims": [
+      {
+        "axis": "d52",
+        "summary": "分析种族等级与政治共同体成员资格之间的关系。"
+      },
+      {
+        "axis": "d83",
+        "summary": "考察奴隶制遗产、劳动关系与种族不平等对民主制度的影响。"
+      }
+    ],
+    "caveat": "其观点随时代与政治实践演变，档案不试图代表全部时期。"
+  },
+  {
+    "id": "fanon",
+    "name": "弗朗茨·法农",
+    "en": "Frantz Fanon",
+    "region": "20世纪思想",
+    "period": "20世纪中叶",
+    "work": "《黑皮肤，白面具》《全世界受苦的人》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frantz-fanon/"
+    },
+    "claims": [
+      {
+        "axis": "d52",
+        "summary": "分析殖民统治、种族化身份及其对主体经验的影响。"
+      },
+      {
+        "axis": "d55",
+        "summary": "讨论反殖民斗争、民族解放及独立之后的政治制度问题。"
+      }
+    ],
+    "caveat": "殖民战争语境下的论述不能直接套用于一般现代外交或国内政策。"
+  }
+];

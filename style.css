@@ -2,3 +2,5 @@
 .axis-detail{font-size:11px;margin-top:5px}
 
 .top-nav{display:flex;gap:8px}.library-controls{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.library-input{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:10px 12px;min-width:0}.library-input[type=search]{flex:1 1 220px}.library-list{display:grid;gap:10px;margin-bottom:22px}.library-entry{padding:18px 22px}.library-title{cursor:pointer;list-style-position:inside}.library-title strong{font-size:17px;margin-right:10px}.library-title span{display:inline-block}.library-entry[open] .library-title{margin-bottom:14px}.library-topic-title{margin-top:20px}.topic-row{display:grid;gap:2px;border-top:1px solid var(--line);padding:9px 0}.topic-value{font-size:12px;color:var(--accent)}@media(max-width:480px){.top-nav{gap:5px}.top-nav .quiet{padding:7px 9px;font-size:12px}.brand{font-size:19px;gap:6px}.brand img{width:30px;height:30px}}
+
+.figure-statement{margin:3px 0;color:var(--ink);font-size:14px}@media(max-width:420px){.top-nav .quiet{padding:6px;font-size:11px}.brand{font-size:17px}.brand img{width:26px;height:26px}}

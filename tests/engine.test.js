@@ -7,3 +7,6 @@ test("sampling does not mutate bank and randomizes selection",()=>{const before=
 
 import {ideologies} from "../data.js";
 test("ideology library references, unique IDs and no synthetic rankings",()=>{assert.equal(ideologies.length,26);assert.equal(new Set(ideologies.map(e=>e.id)).size,26);for(const e of ideologies){assert.ok(e.summary&&e.caveat&&e.period);assert.ok(e.source.url.startsWith("https://plato.stanford.edu/"));assert.ok(e.topics.length>=2);assert.equal(new Set(e.topics).size,e.topics.length);assert.ok(e.topics.every(id=>dimensions.some(d=>d.id===id)));assert.equal(Object.hasOwn(e,"score"),false);assert.equal(Object.hasOwn(e,"weights"),false)}});
+
+import {people} from "../data.js";
+test("historical profiles contain sources, contextual caveats and valid topic IDs",()=>{assert.equal(people.length,19);assert.equal(new Set(people.map(p=>p.id)).size,19);assert.equal(people.reduce((n,p)=>n+p.claims.length,0),38);for(const p of people){assert.ok(p.name&&p.en&&p.period&&p.region&&p.work&&p.caveat);assert.ok(p.source.url.startsWith("https://plato.stanford.edu/entries/"));assert.equal(new Set(p.claims.map(c=>c.axis)).size,p.claims.length);assert.ok(p.claims.every(c=>c.summary&&dimensions.some(d=>d.id===c.axis)));assert.equal(Object.hasOwn(p,"score"),false);assert.equal(Object.hasOwn(p,"answers"),false)}});

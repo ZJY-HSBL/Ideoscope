@@ -17,3 +17,7 @@ No demographic profiling, analytics, third-party requests or server-side answer 
 ## Political thought library (v0.3.0)
 
 The 26 Chinese-language summaries are editorial paraphrases of the Stanford Encyclopedia of Philosophy entries linked in `data.js`. Related axis IDs are editorial navigation links, not empirical loadings or claims that a school takes a particular numeric position. The Chinese historical traditions cannot be projected onto modern institutions without qualification. The library is introductory, not exhaustive or independently peer reviewed. No source text or portraits are redistributed.
+
+## Historical thinkers (v0.4.0)
+
+19 introductory profiles; 38 editorial issue summaries. Each profile links to a relevant Stanford Encyclopedia of Philosophy entry located during source research. Works are bibliographic reading suggestions; summaries are not direct quotations or comprehensive primary-text audits. Issue cross-references are editorial and do not imply that historical people answered modern questions. No portraits or third-party text copies are distributed. Independent historical review remains pending.
