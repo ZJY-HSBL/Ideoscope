@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Add reproducible pilot-bank lexical screening, a baseline editorial review report and regression tests. No question wording, IDs, scoring or public UI changes.
+
 ## v0.23.0 — 2026-12-11
 - Add eight scoped issue-reference profiles alongside 24 unchanged general models; individual issue comparison only, no aggregate ranking.
 - Expose model type filters, all model anchors, scope and source notes in the reference library.
