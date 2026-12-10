@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.17.0 — 2026-12-10
+- Add a compact 1080×1080 result share image, preserving full PNG/JSON/PDF exports.
+- Add local questionnaire backup/restore with validation, storage failure notice and explicit replacement confirmation.
+- Fix tied ideology scores to display a range and per-candidate values; link the leading entry to its dossier.
+- Add versioned static assets, metadata, no-script explanation, keyboard skip link and focus management.
+- Clarify local data handling and server access-log limitations; add browser regression tests for exports, backup restore and blocked storage.
+- Existing question bank and model rules unchanged.
+
 ## v0.16.0 — 2026-12-10
 - Expand to 54 catalog entries and 24 editorial ideology models with six new references.
 - Require core-issue alignment, avoid rewarding missing non-core answers, retain close ties and expandable rankings.
