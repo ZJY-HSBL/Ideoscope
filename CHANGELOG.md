@@ -1,5 +1,10 @@
 # Changelog
 
+## Automatic deployment — 2026-12-10
+- Add optional server-side systemd pull timer, using local Mihomo proxy.
+- Compare release checksum to current directory before downloading site; delegate installation to existing validated deploy helper.
+- Publish installer asset with tested releases; preserve manual rollback and site configuration.
+
 ## v0.5.0 — 2026-12-10
 - Redesign report with coverage overview and linked 48-axis detail panels.
 - Add per-question review, explicit missingness and zero markers, local PNG long-image export, and expanded JSON summary.

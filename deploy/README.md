@@ -19,6 +19,22 @@ The installer creates only the Ideoscope vhost if no existing configuration is f
 
 `sudo ideoscope-deploy` downloads the latest release (no git clone). A specific build tag can be supplied to roll back. Site files are validated and atomically activated; no Nginx reload needed for ordinary updates.
 
+## Optional automatic updates (existing Mihomo server)
+
+After the release containing `ideoscope-auto-update.sh` is published, download and inspect that helper, then run:
+
+```bash
+curl -fL --http1.1 --proxy http://127.0.0.1:7890 --retry 3 https://github.com/ZJY-HSBL/Ideoscope/releases/latest/download/ideoscope-auto-update.sh -o /tmp/ideoscope-auto-update.sh
+sudo bash /tmp/ideoscope-auto-update.sh --install
+sudo systemctl start ideoscope-pull.service
+systemctl list-timers ideoscope-pull.timer
+sudo journalctl -u ideoscope-pull.service -n 20 --no-pager
+```
+
+The timer checks the latest release checksum after boot and two minutes after each check completes. Unchanged releases do not download the ZIP or query the GitHub API. Changed releases use the existing deploy script and its exclusive lock, archive validation and atomic switch. The check and download use the local Mihomo HTTP proxy. Network failures leave the current site in place and are retried on the next timer run. No Nginx, certificate, or other project configuration is changed. The helper is not self-updating.
+
+To pause automatic updates before manual rollback: `sudo systemctl disable --now ideoscope-pull.timer`. Re-enable with `sudo systemctl enable --now ideoscope-pull.timer` when ready to track latest again. The timer is only installed by the server operator; CI cannot activate it remotely.
+
 ## Network fallback
 
 If the server cannot reach GitHub, download the three release assets in a browser and upload them to the server with FinalShell/SFTP, then run:

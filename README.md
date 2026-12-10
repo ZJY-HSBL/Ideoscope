@@ -2,7 +2,7 @@
 
 多维政治价值观测试。基于具体政策陈述观察观点分布，不将个人简化为单一左右翼标签。
 
-拟部署地址：https://ideoscope.haishengbulang.cn/ （待 DNS、Nginx 和 HTTPS 配置）
+拟部署地址：https://ideoscope.haishengbulang.cn/ 
 
 ## 当前版本 · v0.5.0
 
@@ -40,7 +40,7 @@ python3 -m http.server 8080
 
 ## 部署
 
-每次推送 main 后，Actions 自动测试并发布静态站点 Release。首次安装见 [部署说明](deploy/README.md)，后续执行 `sudo ideoscope-deploy` 即可更新。
+每次推送 main 后，Actions 自动测试并发布静态站点 Release。首次安装见 [部署说明](deploy/README.md)，支持手动更新及可选 systemd 自动拉取（每两分钟检查一次，使用本机 Mihomo 代理）。服务器需一次性启用定时器，见部署说明。
 
 ## License
 

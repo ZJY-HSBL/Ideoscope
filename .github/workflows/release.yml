@@ -20,12 +20,14 @@ jobs:
       - run: npm test
       - run: node --check app.js
       - run: bash -n deploy/ideoscope-deploy.sh
+      - run: bash -n deploy/ideoscope-auto-update.sh
       - name: Package site
         run: |
           mkdir -p release
           zip -j release/ideoscope-site.zip index.html style.css app.js engine.js data.js logo.svg
           (cd release && sha256sum ideoscope-site.zip > ideoscope-site.zip.sha256)
           cp deploy/ideoscope-deploy.sh release/ideoscope-deploy.sh
+          cp deploy/ideoscope-auto-update.sh release/ideoscope-auto-update.sh
           unzip -t release/ideoscope-site.zip
       - name: Publish immutable build
         env:
@@ -35,5 +37,5 @@ jobs:
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "Release already exists: $tag"
           else
-            gh release create "$tag" release/ideoscope-site.zip release/ideoscope-site.zip.sha256 release/ideoscope-deploy.sh --target "$GITHUB_SHA" --title "Ideoscope build ${GITHUB_SHA:0:8}" --notes "Tested static site and deployment helper. Commit: $GITHUB_SHA" --latest
+            gh release create "$tag" release/ideoscope-site.zip release/ideoscope-site.zip.sha256 release/ideoscope-deploy.sh release/ideoscope-auto-update.sh --target "$GITHUB_SHA" --title "Ideoscope build ${GITHUB_SHA:0:8}" --notes "Tested static site and deployment helper. Commit: $GITHUB_SHA" --latest
           fi
