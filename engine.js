@@ -67,3 +67,22 @@ export function endpointScores(score){
  const right=Math.round((100+score)*5)/10;
  return {left:Math.round((100-right)*10)/10,right};
 }
+
+/** Compare only voluntarily answered questionnaire axes to editorial reference directions.
+ * Equal eight-anchor profiles; neutral axis = 50 directional agreement; missing is excluded.
+ * A low or nearly neutral response is not forced into an ideological label.
+ */
+export function matchIdeologies(results,profiles,{special=false}={}){
+ const valid=results.filter(d=>Number.isFinite(d.score)&&d.score>=-100&&d.score<=100);
+ if(special||valid.length<24||new Set(valid.map(d=>d.group)).size<4)return {status:special?"special":"insufficient",matches:[]};
+ const byId=new Map(valid.map(d=>[d.id,d]));
+ const ranked=profiles.flatMap(p=>{
+  const evidence=p.anchors.filter(a=>byId.has(a.axis)).map(a=>{const d=byId.get(a.axis);return {axis:a.axis,direction:a.direction,score:d.score,alignment:d.score*a.direction}});
+  if(evidence.length<6)return [];
+  const value=evidence.reduce((s,e)=>s+e.alignment,0)/evidence.length;
+  const agreement=Math.round((100+value)/2);
+  return [{id:p.id,agreement,coverage:evidence.length,total:p.anchors.length,evidence,value}];
+ }).sort((a,b)=>b.value-a.value||b.coverage-a.coverage||a.id.localeCompare(b.id));
+ if(!ranked.length||ranked[0].value<20)return {status:"insufficient",matches:[]};
+ return {status:"matched",close:ranked.length>1&&ranked[0].agreement-ranked[1].agreement<=3,matches:ranked.slice(0,3).map(({value,...m})=>m)};
+}

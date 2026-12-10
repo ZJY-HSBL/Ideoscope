@@ -36,3 +36,6 @@ Added 22 thematic/tradition entries and 11 historical profiles with named resear
 - https://cnvalues.github.io/results.html — Chinese endpoint labels and percentage bars.
 - https://dbhq.github.io/results/ — axis-centered results organization.
 Original implementation; no external source code, logos, icons, or ideology profiles copied. Endpoint scores are a linear presentation of the existing signed score, not probabilities.
+
+## Ideology reference models (v0.13.0)
+8values closest-match presentation: https://8values.github.io/results.html. Ideoscope uses original editorial directional anchors for 18 selected contemporary interpretations linked to existing catalog references (including Stanford Encyclopedia of Philosophy). These are heuristic interpretations, not empirical data, not a claim that all adherents agree, and not measured answers of historical figures. Each model contains eight anchors, with at least six observed. Ranking is the mean directional alignment converted to 0–100; requires 24 valid axes across at least four themes and best mean alignment of at least 20. No inference from external data or account attributes; local voluntary responses only. Independent scholarly and psychometric review pending.

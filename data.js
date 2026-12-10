@@ -5215,3 +5215,676 @@ Object.assign(uiHant,{"48 个维度 · 480 道题":"48 個維度 · 480 道題",
 
 Object.assign(english,{"端点分值为归一化得分，不是概率或支持率。":"Endpoint values are normalized scores, not probabilities or approval rates.","50% / 50% 表示中立或两端平衡；没有有效回答的维度以 — 标记。各维度不合并为单一政治身份。":"50% / 50% indicates a neutral or balanced score; — indicates no valid responses. Axes are not combined into a single political identity."});
 Object.assign(uiHant,{"端点分值为归一化得分，不是概率或支持率。":"端點分值為歸一化得分，不是概率或支持率。","50% / 50% 表示中立或两端平衡；没有有效回答的维度以 — 标记。各维度不合并为单一政治身份。":"50% / 50% 表示中立或兩端平衡；沒有有效回答的維度以 — 標記。各維度不合併為單一政治身份。"});
+
+// Editorial directional models of selected variants; not empirical profiles of adherents.
+export const ideologyProfiles = [
+  {
+    "id": "classical-liberalism",
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": 1
+      },
+      {
+        "axis": "d12",
+        "direction": 1
+      },
+      {
+        "axis": "d24",
+        "direction": 1
+      },
+      {
+        "axis": "d31",
+        "direction": -1
+      },
+      {
+        "axis": "d33",
+        "direction": -1
+      },
+      {
+        "axis": "d35",
+        "direction": -1
+      },
+      {
+        "axis": "d81",
+        "direction": -1
+      },
+      {
+        "axis": "d82",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "social-liberalism",
+    "anchors": [
+      {
+        "axis": "d12",
+        "direction": 1
+      },
+      {
+        "axis": "d71",
+        "direction": -1
+      },
+      {
+        "axis": "d72",
+        "direction": -1
+      },
+      {
+        "axis": "d31",
+        "direction": -1
+      },
+      {
+        "axis": "d33",
+        "direction": -1
+      },
+      {
+        "axis": "d46",
+        "direction": -1
+      },
+      {
+        "axis": "d24",
+        "direction": -1
+      },
+      {
+        "axis": "d81",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "libertarianism",
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": 1
+      },
+      {
+        "axis": "d12",
+        "direction": 1
+      },
+      {
+        "axis": "d14",
+        "direction": 1
+      },
+      {
+        "axis": "d24",
+        "direction": 1
+      },
+      {
+        "axis": "d31",
+        "direction": -1
+      },
+      {
+        "axis": "d32",
+        "direction": -1
+      },
+      {
+        "axis": "d81",
+        "direction": -1
+      },
+      {
+        "axis": "d82",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "republicanism",
+    "anchors": [
+      {
+        "axis": "d21",
+        "direction": -1
+      },
+      {
+        "axis": "d22",
+        "direction": -1
+      },
+      {
+        "axis": "d33",
+        "direction": -1
+      },
+      {
+        "axis": "d35",
+        "direction": -1
+      },
+      {
+        "axis": "d31",
+        "direction": -1
+      },
+      {
+        "axis": "d25",
+        "direction": -1
+      },
+      {
+        "axis": "d26",
+        "direction": -1
+      },
+      {
+        "axis": "d81",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "id": "market-socialism",
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": -1
+      },
+      {
+        "axis": "d12",
+        "direction": 1
+      },
+      {
+        "axis": "d15",
+        "direction": -1
+      },
+      {
+        "axis": "d13",
+        "direction": -1
+      },
+      {
+        "axis": "d71",
+        "direction": -1
+      },
+      {
+        "axis": "d21",
+        "direction": -1
+      },
+      {
+        "axis": "d82",
+        "direction": 1
+      },
+      {
+        "axis": "d72",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "democratic-socialism",
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": -1
+      },
+      {
+        "axis": "d15",
+        "direction": -1
+      },
+      {
+        "axis": "d13",
+        "direction": -1
+      },
+      {
+        "axis": "d21",
+        "direction": -1
+      },
+      {
+        "axis": "d22",
+        "direction": -1
+      },
+      {
+        "axis": "d26",
+        "direction": -1
+      },
+      {
+        "axis": "d71",
+        "direction": -1
+      },
+      {
+        "axis": "d82",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "id": "social-democracy",
+    "anchors": [
+      {
+        "axis": "d12",
+        "direction": 1
+      },
+      {
+        "axis": "d13",
+        "direction": -1
+      },
+      {
+        "axis": "d14",
+        "direction": -1
+      },
+      {
+        "axis": "d16",
+        "direction": -1
+      },
+      {
+        "axis": "d21",
+        "direction": -1
+      },
+      {
+        "axis": "d26",
+        "direction": -1
+      },
+      {
+        "axis": "d71",
+        "direction": -1
+      },
+      {
+        "axis": "d72",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "socialism",
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": -1
+      },
+      {
+        "axis": "d13",
+        "direction": -1
+      },
+      {
+        "axis": "d15",
+        "direction": -1
+      },
+      {
+        "axis": "d24",
+        "direction": -1
+      },
+      {
+        "axis": "d71",
+        "direction": -1
+      },
+      {
+        "axis": "d72",
+        "direction": -1
+      },
+      {
+        "axis": "d82",
+        "direction": 1
+      },
+      {
+        "axis": "d83",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "id": "conservatism",
+    "anchors": [
+      {
+        "axis": "d41",
+        "direction": -1
+      },
+      {
+        "axis": "d43",
+        "direction": 1
+      },
+      {
+        "axis": "d84",
+        "direction": -1
+      },
+      {
+        "axis": "d81",
+        "direction": 1
+      },
+      {
+        "axis": "d56",
+        "direction": -1
+      },
+      {
+        "axis": "d35",
+        "direction": -1
+      },
+      {
+        "axis": "d22",
+        "direction": -1
+      },
+      {
+        "axis": "d86",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "id": "communitarianism",
+    "anchors": [
+      {
+        "axis": "d81",
+        "direction": 1
+      },
+      {
+        "axis": "d41",
+        "direction": -1
+      },
+      {
+        "axis": "d46",
+        "direction": 1
+      },
+      {
+        "axis": "d54",
+        "direction": 1
+      },
+      {
+        "axis": "d84",
+        "direction": -1
+      },
+      {
+        "axis": "d24",
+        "direction": -1
+      },
+      {
+        "axis": "d45",
+        "direction": 1
+      },
+      {
+        "axis": "d51",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "nationalism",
+    "anchors": [
+      {
+        "axis": "d51",
+        "direction": -1
+      },
+      {
+        "axis": "d55",
+        "direction": -1
+      },
+      {
+        "axis": "d52",
+        "direction": 1
+      },
+      {
+        "axis": "d56",
+        "direction": -1
+      },
+      {
+        "axis": "d54",
+        "direction": 1
+      },
+      {
+        "axis": "d53",
+        "direction": 1
+      },
+      {
+        "axis": "d66",
+        "direction": 1
+      },
+      {
+        "axis": "d81",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "id": "liberal-nationalism",
+    "anchors": [
+      {
+        "axis": "d51",
+        "direction": -1
+      },
+      {
+        "axis": "d52",
+        "direction": -1
+      },
+      {
+        "axis": "d55",
+        "direction": -1
+      },
+      {
+        "axis": "d31",
+        "direction": -1
+      },
+      {
+        "axis": "d33",
+        "direction": -1
+      },
+      {
+        "axis": "d35",
+        "direction": -1
+      },
+      {
+        "axis": "d26",
+        "direction": -1
+      },
+      {
+        "axis": "d84",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "political-cosmopolitanism",
+    "anchors": [
+      {
+        "axis": "d51",
+        "direction": 1
+      },
+      {
+        "axis": "d55",
+        "direction": 1
+      },
+      {
+        "axis": "d61",
+        "direction": -1
+      },
+      {
+        "axis": "d65",
+        "direction": -1
+      },
+      {
+        "axis": "d66",
+        "direction": -1
+      },
+      {
+        "axis": "d46",
+        "direction": -1
+      },
+      {
+        "axis": "d52",
+        "direction": -1
+      },
+      {
+        "axis": "d54",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "social-anarchism",
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": -1
+      },
+      {
+        "axis": "d15",
+        "direction": -1
+      },
+      {
+        "axis": "d21",
+        "direction": -1
+      },
+      {
+        "axis": "d23",
+        "direction": -1
+      },
+      {
+        "axis": "d24",
+        "direction": 1
+      },
+      {
+        "axis": "d31",
+        "direction": -1
+      },
+      {
+        "axis": "d81",
+        "direction": -1
+      },
+      {
+        "axis": "d84",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "id": "left-libertarianism",
+    "anchors": [
+      {
+        "axis": "d13",
+        "direction": -1
+      },
+      {
+        "axis": "d24",
+        "direction": 1
+      },
+      {
+        "axis": "d31",
+        "direction": -1
+      },
+      {
+        "axis": "d32",
+        "direction": -1
+      },
+      {
+        "axis": "d81",
+        "direction": -1
+      },
+      {
+        "axis": "d83",
+        "direction": 1
+      },
+      {
+        "axis": "d15",
+        "direction": -1
+      },
+      {
+        "axis": "d35",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "worker-self-management",
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": -1
+      },
+      {
+        "axis": "d15",
+        "direction": -1
+      },
+      {
+        "axis": "d12",
+        "direction": 1
+      },
+      {
+        "axis": "d13",
+        "direction": -1
+      },
+      {
+        "axis": "d21",
+        "direction": -1
+      },
+      {
+        "axis": "d23",
+        "direction": -1
+      },
+      {
+        "axis": "d82",
+        "direction": 1
+      },
+      {
+        "axis": "d83",
+        "direction": 1
+      }
+    ]
+  },
+  {
+    "id": "traditionalist-conservatism",
+    "anchors": [
+      {
+        "axis": "d41",
+        "direction": -1
+      },
+      {
+        "axis": "d42",
+        "direction": 1
+      },
+      {
+        "axis": "d43",
+        "direction": 1
+      },
+      {
+        "axis": "d45",
+        "direction": 1
+      },
+      {
+        "axis": "d46",
+        "direction": 1
+      },
+      {
+        "axis": "d56",
+        "direction": -1
+      },
+      {
+        "axis": "d81",
+        "direction": 1
+      },
+      {
+        "axis": "d84",
+        "direction": -1
+      }
+    ]
+  },
+  {
+    "id": "multiculturalism",
+    "anchors": [
+      {
+        "axis": "d46",
+        "direction": -1
+      },
+      {
+        "axis": "d54",
+        "direction": -1
+      },
+      {
+        "axis": "d52",
+        "direction": -1
+      },
+      {
+        "axis": "d42",
+        "direction": -1
+      },
+      {
+        "axis": "d31",
+        "direction": -1
+      },
+      {
+        "axis": "d43",
+        "direction": -1
+      },
+      {
+        "axis": "d53",
+        "direction": -1
+      },
+      {
+        "axis": "d56",
+        "direction": 1
+      }
+    ]
+  }
+];
+
+Object.assign(english,{"最接近的意识形态":"Closest ideological reference","其他接近的流派":"Other close traditions","方向一致度":"Directional agreement","主要吻合议题":"Main points of agreement","主要分歧议题":"Main points of disagreement","匹配依据":"Matching method","参考模型":"Reference model","你的回答":"Your responses","匹配不足":"Insufficient evidence for a match","综合测试有效维度不足或回答过于中立，暂不输出流派结论。":"Too few valid dimensions or mostly neutral responses. No ideological match is shown.","专项测试仅覆盖一个主题，请完成综合测试后查看意识形态结论。":"Topic tests cover one theme only. Complete a general test for ideological comparisons.","开始综合测试":"Start a general test","参考匹配并非政治身份判定。":"A reference match does not establish political identity.","流派匹配基于人工设定的八个方向性议题，未经过人群样本验证。百分数不是身份概率；同一流派内部存在不同观点。":"Matches use eight editorial directional anchors per profile, without population validation. Percentages are not identity probabilities; traditions contain different views.","并列接近":"Close alternatives","无明显分歧":"No strong disagreement","无明显吻合":"No strong agreement","查看流派资料":"View tradition","返回结果":"Back to results"});
+Object.assign(uiHant,{"最接近的意识形态":"最接近的意識形態","其他接近的流派":"其他接近的流派","方向一致度":"方向一致度","主要吻合议题":"主要吻合議題","主要分歧议题":"主要分歧議題","匹配依据":"配對依據","参考模型":"參考模型","你的回答":"你的回答","匹配不足":"配對不足","综合测试有效维度不足或回答过于中立，暂不输出流派结论。":"綜合測試有效維度不足或回答過於中立，暫不輸出流派結論。","专项测试仅覆盖一个主题，请完成综合测试后查看意识形态结论。":"專項測試僅覆蓋一個主題，請完成綜合測試後查看意識形態結論。","开始综合测试":"開始綜合測試","参考匹配并非政治身份判定。":"參考配對並非政治身份判定。","流派匹配基于人工设定的八个方向性议题，未经过人群样本验证。百分数不是身份概率；同一流派内部存在不同观点。":"流派配對基於人工設定的八個方向性議題，未經過人群樣本驗證。百分數不是身份機率；同一流派內部存在不同觀點。","并列接近":"並列接近","无明显分歧":"無明顯分歧","无明显吻合":"無明顯吻合","查看流派资料":"查看流派資料","返回结果":"返回結果"});

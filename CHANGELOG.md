@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.13.0 — 2026-12-10
+- Add closest ideological reference and two alternative profiles to comprehensive reports, with explicit directional alignment and evidence.
+- Add 18 editorial eight-anchor models, abstention for insufficient or neutral answers, and no overall result for specialist tests.
+- Include reference match in JSON and PNG reports; test synthetic matches and missing responses in unit and browser checks.
+- Preserve prior axes and scoring. Models are exploratory, not validated identity predictions.
+
 ## v0.12.0 — 2026-12-10
 - Put all 48 spectra first, using paired endpoint values and full-width two-color bars, with compact group navigation and expandable answer details.
 - Separate missing data from neutral scores; preserve signed scores in JSON.

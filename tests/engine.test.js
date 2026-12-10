@@ -76,3 +76,18 @@ test("endpoint display transformation preserves direction, neutrality and missin
  for(let s=-100;s<=100;s++){const x=endpointScores(s);assert.equal(x.left+x.right,100);assert.equal(x.right-x.left,s)}
  assert.throws(()=>endpointScores(101));
 });
+
+import {ideologyProfiles} from "../data.js";
+import {matchIdeologies} from "../engine.js";
+test("reference profiles are explicit, fixed-size and linked to catalog",()=>{
+ assert.equal(ideologyProfiles.length,18);for(const p of ideologyProfiles){assert.ok(ideologies.some(e=>e.id===p.id));assert.equal(p.anchors.length,8);assert.equal(new Set(p.anchors.map(a=>a.axis)).size,8);assert.ok(p.anchors.every(a=>dimensions.some(d=>d.id===a.axis)&&[-1,1].includes(a.direction)))}
+});
+test("ideology reference matching handles ties, neutral, missing and topic tests",()=>{
+ const p=ideologyProfiles.find(e=>e.id==="social-democracy"),target=new Map(p.anchors.map(a=>[a.axis,a.direction]));const result=dimensions.map(d=>({...d,score:target.has(d.id)?100*target.get(d.id):0}));
+ const m=matchIdeologies(result,ideologyProfiles);assert.equal(m.status,"matched");assert.equal(m.matches[0].id,p.id);assert.equal(m.matches[0].agreement,100);assert.equal(m.matches[0].coverage,8);
+ assert.equal(matchIdeologies(result,ideologyProfiles,{special:true}).status,"special");
+ assert.equal(matchIdeologies(result.map(d=>({...d,score:0})),ideologyProfiles).status,"insufficient");
+ assert.equal(matchIdeologies(result.map(d=>({...d,score:null})),ideologyProfiles).status,"insufficient");
+ assert.ok(m.matches.every(m=>m.agreement>=0&&m.agreement<=100));
+ const tied=matchIdeologies(result,[p,{...p,id:"tie"}]);assert.equal(tied.close,true);
+});
