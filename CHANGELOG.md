@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.20.1 — 2026-12-10
+- Replace the photo-resampling workflow with fifteen original 64×64 pixel illustrations, one for each current thinker comparison model.
+- Independently design silhouettes, hairstyles, facial hair, glasses, clothes and colors; render discrete pixels locally from editable art specifications.
+- Label ancient figures as artistic interpretations; retain appearance reference links and missing-image placeholders.
+- Remove external image downloads and Pillow build dependency; test 15 distinct loaded portraits. Preserve six-file deployment and live verification.
+
 ## v0.20.0 — 2026-12-10
 - Add source-derived pixel portraits to thinker results, catalog and detail; seven curated initial source records with explicit missing-state handling.
 - Build 32x32 PNGs locally into data.js; preserve source/rights links and no visitor-side third-party downloads.

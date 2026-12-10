@@ -27,7 +27,7 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,4.2vw,37px);font-weight:730;line-hei
 
 .catalog-model-status{font-size:11px;color:var(--muted);line-height:1.4}.thinker-other-row{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:5px 0}.thinker-other-row button{text-align:left}.catalog-reader .dossier-work{overflow-wrap:anywhere}
 
-/* Portraits are actual low-resolution local PNGs, enlarged with nearest-neighbor.
+/* Original hand-authored pixel illustrations, rendered from discrete color cells.
    Missing images are explicitly non-person placeholders. */
 .pixel-portrait{display:inline-grid;place-items:center;flex:0 0 auto;width:48px;height:48px;overflow:hidden;background:var(--note);border:1px solid var(--line);border-radius:2px;vertical-align:middle}
 .pixel-image{display:block;width:100%;height:100%;image-rendering:pixelated;object-fit:contain}
