@@ -148,3 +148,15 @@ export function compareHistory(previous,current,dimensions){
   return {id:d.id,group:d.group,name:d.name,previous:a.score,current:b.score,previousAnswered:a.answered,currentAnswered:b.answered,delta:a.score===null||b.score===null?null:b.score-a.score};
  });
 }
+
+/** Navigation counts include explicit unsure responses, but valid answers do not. */
+export function quizProgress(session){
+ const total=session.questions.length;
+ let answered=0,valid=0,unsure=0,firstUnanswered=-1;
+ session.questions.forEach((q,i)=>{
+  if(!Object.hasOwn(session.answers,q.id)){if(firstUnanswered<0)firstUnanswered=i;return}
+  const value=session.answers[q.id];
+  if(value===null){answered++;unsure++}else if(SCALE.includes(value)){answered++;valid++}
+ });
+ return {total,answered,valid,unsure,remaining:total-answered,percent:total?Math.floor(answered*100/total):0,firstUnanswered};
+}

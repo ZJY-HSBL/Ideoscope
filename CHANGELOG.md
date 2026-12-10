@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.26.0 — 2026-12-11
+- Refine quiz reading area, mobile answer controls, precise completion progress and local save status.
+- Add answered-question forward review, keyboard arrows, lazy 40-item question navigation, distinct unsure status and accessible controls.
+- Keep answer semantics, sampling, scoring, stored sessions and exports unchanged; add progress and browser regressions.
+
 ## v0.25.0 — 2026-12-11
 - Rebuild the homepage around a compact product introduction, real bank counts, five accessible test modes, eight specialist topics and consolidated library/archive navigation.
 - Align home actions with the existing brand mark; keep light/dark themes, mobile layout and all quiz, data, export and storage contracts.
