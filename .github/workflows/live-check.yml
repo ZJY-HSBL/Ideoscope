@@ -14,17 +14,22 @@ jobs:
   verify:
     if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 18
     env:
       GH_TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
       TARGET_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
       BASE_URL: https://ideoscope.haishengbulang.cn
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
-          persist-credentials: false
+      - name: Download and validate immutable release
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/ideoscope-expected"
+          cd "$RUNNER_TEMP/ideoscope-expected"
+          gh release download "build-$TARGET_SHA" --repo "$REPO" --pattern ideoscope-site.zip --pattern ideoscope-site.zip.sha256
+          sha256sum -c ideoscope-site.zip.sha256
+          unzip -q ideoscope-site.zip
       - name: Verify public site matches tested release
         shell: bash
         run: |
@@ -32,23 +37,26 @@ jobs:
           tag="build-$TARGET_SHA"
           tmp=$(mktemp -d)
           trap 'rm -rf "$tmp"' EXIT
+          expected="$RUNNER_TEMP/ideoscope-expected"
           echo "Target: $tag"
           files=(index.html style.css app.js engine.js data.js logo.svg)
-          for attempt in $(seq 1 8); do
+          deadline=$((SECONDS+900))
+          attempt=0
+          while (( SECONDS < deadline )); do
+            attempt=$((attempt+1))
             latest=$(gh release view --repo "$REPO" --json tagName --jq .tagName) || latest=""
             if [[ -n "$latest" && "$latest" != "$tag" ]]; then
-              echo "::notice::Latest release is $latest; this verification target is not the current latest release."
-              echo "Target $tag is not latest ($latest); no deployment claim." >> "$GITHUB_STEP_SUMMARY"
+              echo "::notice::Latest release is $latest; target is superseded."
+              echo "Target $tag superseded by $latest; no deployment claim." >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
             ok=1
-            # Compare public bytes, not the footer or the successful publish status.
             for file in "${files[@]}"; do
               path="$file"
               [[ "$file" != index.html ]] || path=""
               if ! curl --fail --silent --show-error --location --connect-timeout 5 --max-time 8 -H 'Cache-Control: no-cache' "$BASE_URL/$path?verify=$TARGET_SHA-$attempt" -o "$tmp/$file"; then
                 ok=0
-              elif ! cmp -s "$file" "$tmp/$file"; then
+              elif ! cmp -s "$expected/$file" "$tmp/$file"; then
                 echo "Attempt $attempt: $file differs from release"
                 ok=0
               fi
@@ -58,7 +66,7 @@ jobs:
               echo "Verified all six public site assets against $tag at $BASE_URL." >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
-            [[ "$attempt" == 8 ]] || sleep 20
+            sleep 20
           done
           echo "Public assets not verified for $tag. Inspect server pull logs and HTTP reachability." >> "$GITHUB_STEP_SUMMARY"
           echo "::error::Live site could not be verified; release itself is unchanged."

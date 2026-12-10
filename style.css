@@ -26,3 +26,14 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,4.2vw,37px);font-weight:730;line-hei
 @media print{.report-filter,.report-empty{display:none!important}.spectrum-group[hidden],.report-axis[hidden]{display:block!important}}
 
 .catalog-model-status{font-size:11px;color:var(--muted);line-height:1.4}.thinker-other-row{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding:5px 0}.thinker-other-row button{text-align:left}.catalog-reader .dossier-work{overflow-wrap:anywhere}
+
+/* Portraits are actual low-resolution local PNGs, enlarged with nearest-neighbor.
+   Missing images are explicitly non-person placeholders. */
+.pixel-portrait{display:inline-grid;place-items:center;flex:0 0 auto;width:48px;height:48px;overflow:hidden;background:var(--note);border:1px solid var(--line);border-radius:2px;vertical-align:middle}
+.pixel-image{display:block;width:100%;height:100%;image-rendering:pixelated;object-fit:contain}
+.pixel-medium{width:64px;height:64px}.pixel-lead{width:80px;height:80px}.pixel-large{width:128px;height:128px}
+.pixel-placeholder{display:block;width:56%;height:56%;background:var(--muted);opacity:.56;clip-path:polygon(25% 0,75% 0,75% 12.5%,87.5% 12.5%,87.5% 50%,62.5% 50%,62.5% 62.5%,87.5% 62.5%,87.5% 75%,100% 75%,100% 100%,0 100%,0 75%,12.5% 75%,12.5% 62.5%,37.5% 62.5%,37.5% 50%,12.5% 50%,12.5% 12.5%,25% 12.5%)}
+.thinker-result-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px}.thinker-result-head>div{min-width:0}.thinker-name{overflow-wrap:anywhere}.thinker-count{align-self:start;margin-top:6px}
+.catalog-item.catalog-person{display:grid;grid-template-columns:48px minmax(0,1fr);gap:9px;align-items:center}.catalog-person-info{display:grid;gap:2px;min-width:0}.catalog-person-info strong{overflow-wrap:anywhere}
+.dossier-portrait-head{display:flex;gap:18px;align-items:center}.portrait-identity{min-width:0}.portrait-identity h2{overflow-wrap:anywhere}.portrait-credit{margin:0 0 16px}.portrait-credit p{font-size:11px;margin:4px 0}.portrait-credit .source{font-size:12px}
+@media(max-width:660px){.pixel-lead{width:64px;height:64px}.pixel-medium{width:48px;height:48px}.pixel-large{width:96px;height:96px}.dossier-portrait-head{gap:12px}.catalog-item.catalog-person{grid-template-columns:32px minmax(0,1fr);gap:6px}.catalog-person .pixel-portrait{width:32px;height:32px}.thinker-result-head{gap:8px}.thinker-result-head .thinker-name{font-size:18px}.thinker-lead .thinker-name{font-size:22px}}

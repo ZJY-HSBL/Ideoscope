@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.20.0 — 2026-12-10
+- Add source-derived pixel portraits to thinker results, catalog and detail; seven curated initial source records with explicit missing-state handling.
+- Build 32x32 PNGs locally into data.js; preserve source/rights links and no visitor-side third-party downloads.
+- Verify generated portraits in Chromium; extend live deployment retry window to 15 minutes and compare public files with verified release ZIP.
+- Keep all 30 historical dossiers, 15 thinker models, 480 questions and six-file deployment format.
+
 ## v0.19.0 — 2026-12-10
 - Expand documented thinker comparisons from 11 to 15: Mozi, Hobbes, Wollstonecraft, Arendt.
 - Add a filter for comparable figures, clear comparison availability in the catalog, and issue-level evidence in each dossier.
