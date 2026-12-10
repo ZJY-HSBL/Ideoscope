@@ -1,6 +1,7 @@
 # Changelog
 
 ## v0.27.0 — 2026-12-11
+- Fix quiz navigation toggle timing found by Chromium acceptance; wait for visible question chips in browser tests.
 - Reorganize result header, primary share/archive actions and secondary exports; add descriptive topic overview with independent signed axes and missing states.
 - Topic selection navigates to full filtered details. Preserve all matching evidence, answer records, scoring and full exports; add overview and browser regressions.
 

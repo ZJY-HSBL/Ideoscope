@@ -183,7 +183,8 @@ function quiz(){
  const legend=node("div","question-legend");for(const [label,cls] of [["已答","is-answered"],["无法判断","is-unsure"],["未答",""]]){const entry=node("span","legend-entry"),swatch=node("i","question-chip "+cls);entry.append(swatch,node("span","",label));legend.append(entry)}
  const go=button(first<0?"返回测试结果":"继续未答题",()=>gotoQuestion(first<0?total:first),"primary");
  mapBody.append(node("p","muted","已答题可随时修改，未答题按顺序进行。"),legend,pager,map,go);jump.append(mapBody);
- jump.addEventListener("toggle",()=>{if(jump.isConnected){showQuestionMap=jump.open;if(jump.open)drawPage();else map.replaceChildren()}});if(jump.open)drawPage();
+ function syncMap(){if(!jump.isConnected)return;showQuestionMap=jump.open;if(jump.open){if(!map.childElementCount)drawPage()}else map.replaceChildren()}
+ summary.addEventListener("click",e=>{e.preventDefault();jump.open=!jump.open;syncMap()});jump.addEventListener("toggle",syncMap);if(jump.open)drawPage();
  const status=node("div","quiz-status");status.append(node("span","",storageOK?"进度已保存在本机":"进度尚未写入本机"),node("span","quiz-shortcuts","数字键 1–8 作答 · ← → 切换已答题"));
  wrap.append(list,actions,status,jump,recordControls());app.append(wrap);
 }
