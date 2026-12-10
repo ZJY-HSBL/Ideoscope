@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.27.0 — 2026-12-11
+- Reorganize result header, primary share/archive actions and secondary exports; add descriptive topic overview with independent signed axes and missing states.
+- Topic selection navigates to full filtered details. Preserve all matching evidence, answer records, scoring and full exports; add overview and browser regressions.
+
 ## v0.26.0 — 2026-12-11
 - Refine quiz reading area, mobile answer controls, precise completion progress and local save status.
 - Add answered-question forward review, keyboard arrows, lazy 40-item question navigation, distinct unsure status and accessible controls.

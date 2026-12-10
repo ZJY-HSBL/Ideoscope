@@ -160,3 +160,13 @@ export function quizProgress(session){
  });
  return {total,answered,valid,unsure,remaining:total-answered,percent:total?Math.floor(answered*100/total):0,firstUnanswered};
 }
+
+/** Descriptive overview only: coverage is not confidence, and axes are not aggregated. */
+export function reportOverview(results){
+ const groups=summarizeResults(results);
+ return {asked:groups.reduce((n,g)=>n+g.asked,0),answered:groups.reduce((n,g)=>n+g.answered,0),
+  available:groups.reduce((n,g)=>n+g.available,0),total:results.length,
+  groups:groups.map(g=>({...g,axes:results.filter(d=>d.group===g.group).map(d=>({
+   id:d.id,name:d.name,left:d.left,right:d.right,score:d.score,asked:d.asked,answered:d.answered
+  }))}))};
+}
