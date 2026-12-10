@@ -4923,7 +4923,7 @@ const english={
   "测量说明": "Method",
   "开源测试": "Open-source survey",
   "语言": "Language",
-  "思想，不止一条轴。": "Ideas are more than one axis.",
+
   "通过具体政策与价值判断，观察你在经济、制度、权利、文化、国家、外交、社会发展和政治哲学上的观点分布。": "Explore your views across economic policy, institutions, rights, culture, identity, foreign affairs, development and political philosophy.",
   "快速测试": "Quick test",
   "标准测试": "Standard test",
@@ -5206,3 +5206,6 @@ export function translate(value,locale="zh-CN"){
 
 const uiHant={"开始标准测试":"開始標準測試","了解测量方法":"了解測量方法","测量维度":"測量維度","原创题目":"原創題目","思想条目":"思想條目","历史人物":"歷史人物","综合测试":"綜合測試","思想与历史":"思想與歷史","确定清除本地答题记录？":"確定清除本地答題記錄？","开始新测试将替换上次本地记录。继续？":"開始新測試將替換上次本地記錄。繼續？","答题进度":"答題進度","题号导航":"題號導航","已答题可随时修改，未答题按顺序进行。":"已答題可隨時修改，未答題按順序進行。","继续未答题":"繼續未答題","外观":"外觀","跟随系统":"跟隨系統","浅色":"淺色","深色":"深色"};
 Object.assign(english,{"开始标准测试":"Start standard test","了解测量方法":"Measurement method","测量维度":"Dimensions","原创题目":"Original items","思想条目":"Traditions","历史人物":"Historical thinkers","综合测试":"General tests","思想与历史":"Thought and history","确定清除本地答题记录？":"Clear the local response record?","开始新测试将替换上次本地记录。继续？":"A new test replaces your previous local record. Continue?","答题进度":"Progress","题号导航":"Question navigator","已答题可随时修改，未答题按顺序进行。":"Review answered questions; new questions follow the original order.","继续未答题":"Resume unanswered questions","外观":"Appearance","跟随系统":"System","浅色":"Light","深色":"Dark"});
+
+Object.assign(english,{"48 个维度，480 道题。选择测试长度，完成后查看各维度结果。":"48 dimensions, 480 questions. Choose a test length to see your results.","题":"items","每项24题，覆盖6个维度。":"24 questions across six dimensions per topic.","资料库":"Reference","关于测试":"About the test","答题记录仅保存在当前浏览器。":"Answers are stored in this browser only.","本测试未经心理测量验证，结果仅供参考。":"This survey is not psychometrically validated. Results are for reference.","测试结果":"Test results"});
+Object.assign(uiHant,{"48 个维度，480 道题。选择测试长度，完成后查看各维度结果。":"48 個維度，480 道題。選擇測試長度，完成後查看各維度結果。","题":"題","每项24题，覆盖6个维度。":"每項24題，覆蓋6個維度。","资料库":"資料庫","关于测试":"關於測試","答题记录仅保存在当前浏览器。":"答題記錄僅保存在當前瀏覽器。","本测试未经心理测量验证，结果仅供参考。":"本測試未經心理測量驗證，結果僅供參考。","测试结果":"測試結果"});

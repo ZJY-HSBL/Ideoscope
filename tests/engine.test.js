@@ -65,3 +65,5 @@ test("v0.10 UI hooks and translations",()=>{
  assert.equal(translate("题号导航","en"),"Question navigator");assert.equal(translate("题号导航","zh-TW"),"題號導航");assert.equal(translate("浅色","zh-TW"),"淺色");
  assert.ok(app.includes('ideoscope.theme'));assert.ok(app.includes('question-grid'));assert.ok(app.includes('navigator')||app.includes('question-map'));
 });
+
+test("home contains direct test navigation without promotional copy",()=>{const app=readFileSync(new URL("../app.js",import.meta.url),"utf8");assert.ok(app.includes("mode-list"));assert.ok(app.includes("topic-list"));assert.ok(!app.includes("思想，不止一条轴"));assert.ok(!app.includes("ATLAS OF VALUES"));assert.ok(!app.includes("hero-art"));});

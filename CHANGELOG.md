@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.10.1 — 2026-12-10
+- Remove promotional slogan, decorative hero graphic, numbered English section labels, and homepage metric cards.
+- Replace landing page with direct test list, compact topic selector and reference sidebar; neutral colors, smaller type, flat library rows.
+- Keep all survey modes, local records, language/theme controls, reports and deployment intact. Browser visual review pending.
+
 ## v0.10.0 — 2026-12-10
 - Redesign home, test cards, quiz, reports and reference libraries with responsive editorial layout.
 - Add persisted system/light/dark theme, keyboard focus and reduced-motion styles.
