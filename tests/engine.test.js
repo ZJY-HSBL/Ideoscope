@@ -69,3 +69,10 @@ test("v0.10 UI hooks and translations",()=>{
 test("home contains direct test navigation without promotional copy",()=>{const app=readFileSync(new URL("../app.js",import.meta.url),"utf8");assert.ok(app.includes("mode-list"));assert.ok(app.includes("topic-list"));assert.ok(!app.includes("思想，不止一条轴"));assert.ok(!app.includes("ATLAS OF VALUES"));assert.ok(!app.includes("hero-art"));});
 
 test("atlas and dossier UI hooks preserve core navigation",()=>{const app=readFileSync(new URL("../app.js",import.meta.url),"utf8");for(const hook of ["atlas-topic","catalog-index","catalog-reader","start-test","groupTone"])assert.ok(app.includes(hook));assert.ok(!app.includes("ATLAS OF VALUES"));});
+
+import {endpointScores} from "../engine.js";
+test("endpoint display transformation preserves direction, neutrality and missingness",()=>{
+ assert.deepEqual(endpointScores(-100),{left:100,right:0});assert.deepEqual(endpointScores(100),{left:0,right:100});assert.deepEqual(endpointScores(0),{left:50,right:50});assert.equal(endpointScores(null),null);assert.deepEqual(endpointScores(33),{left:33.5,right:66.5});
+ for(let s=-100;s<=100;s++){const x=endpointScores(s);assert.equal(x.left+x.right,100);assert.equal(x.right-x.left,s)}
+ assert.throws(()=>endpointScores(101));
+});

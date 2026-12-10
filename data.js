@@ -5212,3 +5212,6 @@ Object.assign(uiHant,{"48 个维度，480 道题。选择测试长度，完成�
 
 Object.assign(english,{"48 个维度 · 480 道题":"48 dimensions · 480 questions","选择测试长度":"Choose test length","开始测试":"Start test"});
 Object.assign(uiHant,{"48 个维度 · 480 道题":"48 個維度 · 480 道題","选择测试长度":"選擇測試長度","开始测试":"開始測試"});
+
+Object.assign(english,{"端点分值为归一化得分，不是概率或支持率。":"Endpoint values are normalized scores, not probabilities or approval rates.","50% / 50% 表示中立或两端平衡；没有有效回答的维度以 — 标记。各维度不合并为单一政治身份。":"50% / 50% indicates a neutral or balanced score; — indicates no valid responses. Axes are not combined into a single political identity."});
+Object.assign(uiHant,{"端点分值为归一化得分，不是概率或支持率。":"端點分值為歸一化得分，不是概率或支持率。","50% / 50% 表示中立或两端平衡；没有有效回答的维度以 — 标记。各维度不合并为单一政治身份。":"50% / 50% 表示中立或兩端平衡；沒有有效回答的維度以 — 標記。各維度不合併為單一政治身份。"});

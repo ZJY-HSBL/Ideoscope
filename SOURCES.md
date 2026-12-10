@@ -29,3 +29,10 @@ The 26 Chinese-language summaries are editorial paraphrases of the Stanford Ency
 ## v0.8.0 catalog expansion
 
 Added 22 thematic/tradition entries and 11 historical profiles with named research links. Sources now include Stanford Encyclopedia of Philosophy, Columbia University, Oxford University Press, LSE, the Supreme Court of India and Chronicles of Modern China. Summaries are editorial paraphrases, some based on accessible abstracts or overview pages, not comprehensive primary-text audits. Topic mappings are navigation aids only. No new numerical ideology or person scores. No third-party bank imports.
+
+## Result presentation references (v0.12.0)
+- https://8values.github.io/results.html — paired endpoint bars and share image.
+- https://9axes.github.io/results.html — repeated axis presentation.
+- https://cnvalues.github.io/results.html — Chinese endpoint labels and percentage bars.
+- https://dbhq.github.io/results/ — axis-centered results organization.
+Original implementation; no external source code, logos, icons, or ideology profiles copied. Endpoint scores are a linear presentation of the existing signed score, not probabilities.

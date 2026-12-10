@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.12.0 — 2026-12-10
+- Put all 48 spectra first, using paired endpoint values and full-width two-color bars, with compact group navigation and expandable answer details.
+- Separate missing data from neutral scores; preserve signed scores in JSON.
+- Rebuild share PNG as compact two-column report (single column for topic tests).
+- Extend browser acceptance to full 48-axis report, skipped responses, mobile report and export. Reference 8values, 9Axes and CNValues presentation patterns without copying assets.
+
 ## v0.11.0 — 2026-12-10
 - Replace generic homepage with an eight-topic atlas showing all 48 actual axis labels and direct specialist test links, plus a compact radio-based general test selector.
 - Add searchable catalog index and dedicated dossier reader, topic color coding and restrained typography. No fabricated portraits or promotional slogans.

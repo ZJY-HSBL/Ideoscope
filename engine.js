@@ -59,3 +59,11 @@ export function summarizeResults(results){
 export function answerDetails(questions,answers){
  return questions.map(q=>({id:q.id,dimension:q.dimension,text:q.text,direction:q.direction,value:Object.hasOwn(answers,q.id)?answers[q.id]:undefined}));
 }
+
+/** Display transform of the existing signed score; never a probability. */
+export function endpointScores(score){
+ if(score===null)return null;
+ if(!Number.isFinite(score)||score<-100||score>100)throw Error("Invalid axis score");
+ const right=Math.round((100+score)*5)/10;
+ return {left:Math.round((100-right)*10)/10,right};
+}

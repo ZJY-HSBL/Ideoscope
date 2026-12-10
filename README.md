@@ -4,7 +4,7 @@
 
 网站：https://ideoscope.haishengbulang.cn/ 
 
-## 当前版本 · v0.11.0
+## 当前版本 · v0.12.0
 
 - 8 个主题，48 个轴，480 道原创试测题；48 / 96 / 192 / 288 / 480 题模式；八种24题专项测试及可选规则式补测。
 - 七级同意量表，独立的无法判断选项，随机抽题和题序、返回上一题、本地续答。
@@ -46,3 +46,5 @@ python3 -m http.server 8080
 ## License
 
 MIT (software and original pilot content). External materials are not included.
+
+结果页参考 8values、9Axes、CNValues 的双端色带信息表达；显示归一化端点分值而非概率或人群支持率。48轴原始分数、缺失状态和逐题记录均保留。PNG改为紧凑双列排版。
