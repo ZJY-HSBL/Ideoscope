@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.0 — 2026-12-10
+- Expand original pilot bank from 144 to 288 distinct items, with three items per direction per axis.
+- Four test lengths; randomized sampling with balanced directions in longer modes.
+- Preserve valid v0.1 sessions; show descriptive response dispersion and missingness.
+- Add item provenance and external source review notes. No third-party item imports yet.
+- Expand regression coverage for data, selection, scoring, and resume validation.
+
 ## Release pipeline — 2026-12-10
 - Publish tested static ZIP, SHA-256 and standalone installer on main pushes.
 - Replace git clone with release download; support offline upload, atomic activation and first-time dedicated Nginx setup.
