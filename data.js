@@ -6605,6 +6605,106 @@ export const thinkerProfiles=[
         "note": "选举权是其民权方案的重要部分；不等于主张现代竞争制度的所有特征。"
       }
     ]
+  },
+  {
+    "id": "mozi",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/mohism/"
+    },
+    "scope": "《墨子》中的尚同、非攻与利天下",
+    "anchors": [
+      {
+        "axis": "d22",
+        "direction": 1,
+        "note": "尚同学说主张由层级化的政治权威协调社会规范；此处只对照权力集中方向。"
+      },
+      {
+        "axis": "d62",
+        "direction": -1,
+        "note": "非攻反对侵略性战争，同时容许防御；并不等同于绝对和平主义。"
+      },
+      {
+        "axis": "d85",
+        "direction": 1,
+        "note": "以增进天下的整体福祉衡量行为和政策；其伦理标准有特定宗教及历史背景。"
+      }
+    ]
+  },
+  {
+    "id": "hobbes",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/"
+    },
+    "scope": "《利维坦》中的主权理论",
+    "anchors": [
+      {
+        "axis": "d22",
+        "direction": 1,
+        "note": "为避免内战，霍布斯论证主权的最终决定权不应分割。"
+      },
+      {
+        "axis": "d31",
+        "direction": 1,
+        "note": "主权者拥有管理公共教义的权力；这里只对照公共表达的管控方向，不推断其私人信念。"
+      },
+      {
+        "axis": "d33",
+        "direction": 1,
+        "note": "主权者掌握最终裁判权，反对相互竞争的最高权威；与现代行政协调轴仅作近似比较。"
+      }
+    ]
+  },
+  {
+    "id": "wollstonecraft",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+    },
+    "scope": "《女权辩护》及其关于自主的论述",
+    "anchors": [
+      {
+        "axis": "d44",
+        "direction": -1,
+        "note": "反对以性别为由限制女性的社会地位，强调改变造成从属的制度条件；不推断具体的现代配额政策。"
+      },
+      {
+        "axis": "d45",
+        "direction": -1,
+        "note": "教育应培养独立的理性判断，而非使女性只服从既有角色。"
+      },
+      {
+        "axis": "d81",
+        "direction": -1,
+        "note": "将摆脱他人任意支配、发展独立人格视为重要的自由条件。"
+      }
+    ]
+  },
+  {
+    "id": "arendt",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/arendt/"
+    },
+    "scope": "《人的境况》《论革命》及公民参与",
+    "anchors": [
+      {
+        "axis": "d21",
+        "direction": -1,
+        "note": "重视公民在公共事务中的共同讨论与行动，而非仅由代表代替参与。"
+      },
+      {
+        "axis": "d31",
+        "direction": -1,
+        "note": "公共表达和意见交流是政治行动及判断的重要条件。"
+      },
+      {
+        "axis": "d52",
+        "direction": -1,
+        "note": "反对把政治共同体的资格建立于种族或族裔血缘；此处近似对应公民身份方向。"
+      }
+    ]
   }
 ];
 
@@ -6617,3 +6717,5 @@ Object.assign(english,{"公民民族主义":"Civic nationalism","国家保守主
 Object.assign(english,{"备份答题记录":"Back up answers","恢复答题备份":"Restore answer backup","恢复备份将替换当前答题记录。继续？":"Restoring this backup will replace the current record. Continue?","无法恢复：文件不是有效的 Ideoscope 答题备份。当前记录未被替换。":"Invalid Ideoscope backup. The current record was not replaced.","浏览器无法保存答题记录。关闭或刷新页面可能丢失进度。":"Your browser cannot save answers. Closing or refreshing may lose your progress.","清除失败：浏览器拒绝修改本地记录。":"Could not clear the record: browser storage is unavailable.","本次答题暂存在页面中。":"Answers are stored in this page temporarily.","保存分享卡片":"Save share card","主要倾向（按绝对轴分排序）":"Strongest axis tendencies","各候选流派":"Candidate traditions","分享图片可能包含敏感的个人观点，请自行决定是否公开。":"Share images may disclose sensitive personal views. Decide carefully whether to publish them."});
 
 Object.assign(english,{"维度详情":"Axis details","搜索维度或端点":"Search axes or endpoints","搜索结果维度":"Search result axes","回答状态":"Response status","全部维度":"All axes","有有效回答":"Answered","无有效回答":"No valid answers","主题筛选":"Filter by topic","全部主题":"All topics","没有符合筛选条件的维度。":"No axes match these filters.","显示维度":"Showing axes","重置筛选":"Reset filters","筛选仅改变当前页面展示，导出仍包含完整报告。":"Filters change this view only; exports include the entire report.","相关议题显示本次测试回答；资料库可独立浏览，不代表认同或推荐。":"Related issues show your test responses. The catalog is independently browsable and does not imply endorsement or recommendation.","当前有效回答未满足流派参考模型的核心议题与一致度要求，暂不输出流派结论。":"Your valid answers do not meet the reference profiles' core-issue and agreement requirements. No ideological match is shown."});Object.assign(uiHant,{"维度详情":"維度詳情","搜索维度或端点":"搜尋維度或端點","搜索结果维度":"搜尋結果維度","回答状态":"回答狀態","全部维度":"全部維度","有有效回答":"有有效回答","无有效回答":"無有效回答","主题筛选":"主題篩選","全部主题":"全部主題","没有符合筛选条件的维度。":"沒有符合篩選條件的維度。","显示维度":"顯示維度","重置筛选":"重設篩選","筛选仅改变当前页面展示，导出仍包含完整报告。":"篩選僅改變目前頁面顯示，匯出仍包含完整報告。","相关议题显示本次测试回答；资料库可独立浏览，不代表认同或推荐。":"相關議題顯示本次測試回答；資料庫可獨立瀏覽，不代表認同或推薦。","当前有效回答未满足流派参考模型的核心议题与一致度要求，暂不输出流派结论。":"目前有效回答未滿足流派參考模型的核心議題與一致度要求，暫不輸出流派結論。"});
+
+Object.assign(english,{"可参与结果对照":"Available for result comparisons","全部人物":"All thinkers","仅可对照人物":"Comparable thinkers only","已建立对照模型":"Comparison model available","文献对照议题":"Documented comparison issues","参考方向":"Reference direction","其他候选人物":"Other candidate thinkers","查看全部人物对照":"View all thinker comparisons","未建立对照模型":"No comparison model yet","当前仅提供文献档案，不参与测试结果排序。":"This entry provides reference material only and is not included in result rankings.","人物对照仅覆盖列出的议题。":"Comparisons cover only the listed issues."});Object.assign(uiHant,{"可参与结果对照":"可參與結果對照","全部人物":"全部人物","仅可对照人物":"僅可對照人物","已建立对照模型":"已建立對照模型","文献对照议题":"文獻對照議題","参考方向":"參考方向","其他候选人物":"其他候選人物","查看全部人物对照":"查看全部人物對照","未建立对照模型":"未建立對照模型","当前仅提供文献档案，不参与测试结果排序。":"目前僅提供文獻檔案，不參與測試結果排序。","人物对照仅覆盖列出的议题。":"人物對照僅覆蓋列出的議題。"});

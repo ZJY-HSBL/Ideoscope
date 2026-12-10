@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.19.0 — 2026-12-10
+- Expand documented thinker comparisons from 11 to 15: Mozi, Hobbes, Wollstonecraft, Arendt.
+- Add a filter for comparable figures, clear comparison availability in the catalog, and issue-level evidence in each dossier.
+- Expose all qualifying thinker candidates in expandable results; keep prior ranking and evidence limits.
+- Add browser and synthetic-anchor regressions. No unverified portraits or new external runtime dependencies.
+
 ## v0.18.0 — 2026-12-10
 - Add result topic, keyword and response-state filters with reset and empty state; keep full reports in PNG, JSON and print.
 - Show endpoint values in catalog comparisons, and accurately explain unmet reference-model requirements.

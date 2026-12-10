@@ -45,3 +45,6 @@ Original implementation; no external source code, logos, icons, or ideology prof
 
 ## v0.16.0 reference models
 Six new editorial models: civic nationalism (SEP Nationalism), national conservatism (2022 movement statement, primary source), one-nation conservatism (SEP Conservatism), democratic planning socialism (SEP Socialism), green politics (Global Greens Charter in EU Official Journal), egalitarian liberal feminism (SEP Liberal Feminism). See each catalog entry for URLs and caveats. Eight editorial anchors, two or three required core anchors aligned at least 25 points. Missing non-core anchors contribute zero alignment, not positive support. Profiles below 20 mean alignment are excluded; matches within six mean-alignment points are co-leaders. This is a heuristic, not validated ideological identity inference.
+
+## v0.19.0 historical comparisons
+Four additional three-anchor editorial comparisons: Mohism (SEP Mohism), Hobbes (SEP Hobbes's Moral and Political Philosophy), Wollstonecraft (SEP Mary Wollstonecraft), Arendt (SEP Hannah Arendt). Source URLs and rationales are in thinkerProfiles. Modern axes are limited analogies, not inferred historical questionnaire answers. Portrait assets are not bundled pending provenance and license review. All 15 profiles have three anchors; the ranking rule is unchanged.

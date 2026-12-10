@@ -109,5 +109,5 @@ export function compareThinkers(results,profiles,{special=false}={}){
  }).sort((a,b)=>b.aligned-a.aligned||a.opposed-b.opposed||b.mean-a.mean||a.id.localeCompare(b.id));
  if(!ranked.length)return {status:"insufficient",matches:[]};
  const best=ranked[0],tied=ranked.filter(x=>x.aligned===best.aligned&&x.opposed===best.opposed&&Math.abs(x.mean-best.mean)<=5);
- return {status:"matched",close:tied.length>1,coLeaders:tied.map(x=>x.id),matches:ranked.slice(0,Math.max(3,tied.length))};
+ return {status:"matched",close:tied.length>1,coLeaders:tied.map(x=>x.id),matches:ranked.slice(0,Math.max(3,tied.length)),allMatches:ranked};
 }
