@@ -51,3 +51,6 @@ Place the actual axis overview before secondary interpretation. Provide optional
 
 ## v0.50 acceptance gates
 Run npm test (including lifecycle tests), browser acceptance and release packaging. The lifecycle matrix uses deterministic synthetic sessions, not collected user responses, and checks all 13 test entry points. Review expansion is synchronous on user activation, with native toggle fallback. Browser coverage includes editing an unsure response and restoring a supplementary session. Passing synthetic checks is not evidence of psychometric validity or a human device usability audit.
+
+## v0.53 specialist continuation
+A real measurement workflow rather than an extra catalog feature. A completed 24-item specialist test covers the same four base items per axis as the 192-item deep general test. Carry over those base items and optional answered supplements, add 168 unused items from the other seven themes, preserve the base-length invariant and do not ask previously answered supplemental items again on the first pass. The continuation panel reports exact reused, added and total question counts. Explicit confirmation explains that the standalone report is replaced unless manually archived or backed up. No automatic archival, no inferred responses, no changes to scoring or active bank.

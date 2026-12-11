@@ -348,3 +348,18 @@ body[data-view=results] .result-heading{display:grid;grid-template-columns:minma
  @media(max-width:660px){.report-next-steps{grid-template-columns:1fr}.quiz-nav{width:100%}}
 }
 @media print{.report-next-steps{display:none!important}}
+
+/* v0.53: specialist-to-general continuation */
+@media screen{
+ .report-expand{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 18px;align-items:center;margin:0 0 14px;padding:16px;border:1px solid var(--line);border-radius:9px}
+ .report-expand-copy h2{font-size:17px;margin:0 0 5px}
+ .report-expand-copy p,.report-expand>p{margin:0;font-size:13px}
+ .report-expand-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+ .report-expand-counts>div{display:grid;gap:3px;min-width:0}
+ .report-expand-counts strong{font-size:22px;line-height:1.2;font-variant-numeric:tabular-nums}
+ .report-expand-counts span{font-size:12px}
+ .report-expand>.primary{justify-self:start;min-height:44px}
+ .report-expand>p{justify-self:end}
+ @media(max-width:660px){.report-expand{grid-template-columns:1fr;gap:10px}.report-expand>.primary{width:100%}.report-expand>p{justify-self:start}.report-expand-counts{gap:8px}}
+}
+@media print{.report-expand{display:none!important}}

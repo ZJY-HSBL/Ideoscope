@@ -50,6 +50,16 @@ export function buildSpecial(dimensions,group,random=Math.random){
  if(!scope.length)throw Error("Unknown theme");
  return buildQuiz(scope,4,random);
 }
+/** Expand a completed specialist session to a four-item-per-axis general test.
+ * Keep the original base items first and any answered supplements at the end. */
+export function expandSpecialSession(dimensions,s,random=Math.random){
+ if(!s||s.mode!=="special"||!validSession(s,dimensions)||s.index!==s.questions.length||quizProgress(s).remaining!==0)return null;
+ const scope=sessionScope(dimensions,s),baseLength=scope.length*4,base=s.questions.slice(0,baseLength),supplements=s.questions.slice(baseLength);
+ if(!scope.every(d=>[-1,1].every(direction=>base.filter(q=>q.dimension===d.id&&q.direction===direction).length===2)))return null;
+ const added=buildQuiz(dimensions.filter(d=>d.group!==s.group),4,random);
+ const result={...measurementVersion(),mode:"deep",baseLength:dimensions.length*4,questions:[...base,...added,...supplements],answers:{...s.answers},index:base.length};
+ return validSession(result,dimensions)?result:null;
+}
 export function followupQuestions(dimensions,s,random=Math.random,maxAxes=6){
  if(s.index!==s.questions.length||!Number.isInteger(maxAxes)||maxAxes<1||maxAxes>6)return [];
  const scope=sessionScope(dimensions,s),used=new Set(s.questions.map(q=>q.id));

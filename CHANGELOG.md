@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.53.0 — 2026-12-11
+- Continue a completed specialist questionnaire into the four-item-per-axis deep general mode, retaining every response, including prior supplemental items, and adding 168 items from the other seven themes. Preserve the 192-item balanced base and place previously answered supplements after the new base items; skip them on first-pass completion without changing manual review. Explicit confirmation and archive/backup guidance before replacing the standalone specialist report. No bank or scoring changes. Add all-eight-theme continuation tests, including supplemented and legacy sessions, and browser checks for cancellation, resume and report completion.
+
 ## v0.52.0 — 2026-12-11
 - Preserve a canonical v1 scoring-item snapshot; add an offline bilingual editorial draft for four problematic constructs (40 new candidate items with new IDs). Add structural, legacy fingerprint and synthetic direction checks. The candidate is not included in the browser, scoring, reference profiles or production bank. Independent semantic review, empirical validation, and multi-bank execution remain prerequisites to activation.
 
