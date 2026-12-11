@@ -33,3 +33,6 @@ Use stronger control borders separate from decorative dividers, slightly darker 
 
 ## v0.45 product entry
 A deep-green brand panel contrasts with the test selector. The radial diagram shows eight theme spokes and six dots per spoke, representing the structure of the questionnaire only, never a synthetic user result. A live selected-mode summary and mobile jump button make the starting action clearer. Topic cards and a two-by-two reference directory have real labels rather than decorative icons; no external artwork or font downloads. Keep previous functionality, theme controls, and explicit local storage/measurement caveats. Visual inspection on real devices remains necessary.
+
+## v0.46 focused questionnaire
+Use a green progress header consistent with the homepage, one question/answer workspace, and secondary utility controls. All seven scored responses use equal size and neutral color; uncertainty is visually separated but remains a full-size answer. The review instruction changes only for an answered item, and the local-save indicator uses text and a shape as well as color. Keep immediate advance, native focus, shortcuts and the entire review/navigation system. No sticky bars or animations that could obscure or delay responses. Compact mobile spacing; desktop uses a single calm reading surface. No changes to scoring or question data.

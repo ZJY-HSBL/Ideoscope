@@ -17499,3 +17499,6 @@ Object.assign(english,{"免费政治价值观测试，48个维度、480道原创
 
 Object.assign(english,{"你的观点，不止左右之分。":"Your views go beyond left and right.","8 个主题 · 48 个维度":"8 themes · 48 dimensions","选择测试":"Choose a test"});
 Object.assign(uiHant,{"你的观点，不止左右之分。":"你的觀點，不止左右之分。","8 个主题 · 48 个维度":"8 個主題 · 48 個維度","选择测试":"選擇測試"});
+
+Object.assign(english,{"正在复核已答题，可重新选择或前往下一题。":"Reviewing an answered question. Change your response or continue."});
+Object.assign(uiHant,{"正在复核已答题，可重新选择或前往下一题。":"正在複核已答題，可重新選擇或前往下一題。"});
