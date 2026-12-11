@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.52.0 — 2026-12-11
+- Preserve a canonical v1 scoring-item snapshot; add an offline bilingual editorial draft for four problematic constructs (40 new candidate items with new IDs). Add structural, legacy fingerprint and synthetic direction checks. The candidate is not included in the browser, scoring, reference profiles or production bank. Independent semantic review, empirical validation, and multi-bank execution remain prerequisites to activation.
+
 ## v0.51.0 — 2026-12-11
 - Add explicit bank and scoring identifiers to new sessions, archive summaries and JSON results, plus an item-definition fingerprint regression guard. Accept legacy unversioned sessions only if their existing item validation succeeds; reject explicitly unknown versions. Keep incompatible raw sessions intact until explicitly replaced and allow raw session/archive export. No item, scoring, storage key or schema change; no multi-bank interpreter or migration for future revised banks yet.
 

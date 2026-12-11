@@ -15,3 +15,6 @@
 - 现有存储键、备份schema 1、档案schema 1不变。旧版档案无scoring时仅按既有规则兼容。
 - 后续实质改题前必须保留原版题库快照、定义新版本和题目ID规则、实现旧版本读取和明确的迁移/并存策略、验证各版本评分并限制跨版本对比。不得把旧答案默认当作修改后题目的答案。
 - 当前没有跨题库版本执行器，也未实现未来版本迁移，尚不能安全上线实质性改题。未取得真实试测样本，软件回归测试不代表心理测量效度。
+
+## v0.52
+The canonical Chinese item/axis snapshot is retained at `research/banks/pilot-480-v1.json`. It is not a complete runnable bank: translations, provenance, redundancy clusters and reference profiles are not included. `research/banks/candidate-v2.json` is an offline editorial draft with new axis/item IDs. Neither file is shipped in static site assets. Do not simply substitute these axes into existing ideology/thinker anchor models: the constructs changed. Full multi-bank execution and explicit reference remapping are still required.
