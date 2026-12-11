@@ -52,7 +52,7 @@ test("locale changes are presentation only",()=>{
  assert.equal(translate("非常同意","en"),"Strongly agree");
  assert.equal(translate("48 道题 · 48 个维度","en"),"48 questions · 48 dimensions");
  const before=JSON.stringify(dimensions);
- for(const d of dimensions){assert.notEqual(translate(d.name,"en"),d.name);assert.ok(translate(d.left,"en"));assert.ok(translate(d.right,"en"));for(const q of d.items)assert.ok(translate(q.text,"zh-TW"));}
+ for(const d of dimensions){assert.notEqual(translate(d.name,"en"),d.name);assert.ok(translate(d.left,"en"));assert.ok(translate(d.right,"en"));for(const q of d.items){assert.ok(translate(q.text,"zh-TW"));assert.notEqual(translate(q.text,"en"),q.text);assert.ok(!/\p{Script=Han}/u.test(translate(q.text,"en")));}}
  assert.equal(JSON.stringify(dimensions),before);
  const q=buildQuiz(dimensions,2,()=>0.5);assert.ok(validSession({mode:"standard",questions:q,answers:{},index:0},dimensions));
 });

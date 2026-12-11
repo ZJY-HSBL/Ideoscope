@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.39.0 — 2026-12-11
+- Add English translations for all 480 existing survey items; preserve Chinese source text, IDs, directions, response scale, scoring and local session format. English questionnaire coverage is complete; reference text localization and cross-language measurement validation remain pending.
+- Add English bank and language-switch regression coverage.
+
 ## v0.38.0 — 2026-12-11
 - Add independent historical practice archive with 17 statespeople, 34 documented events, source links, search/region/era/issue filters and side-by-side comparison. Link Wang Anshi's separate theory and practice dossiers. No scoring, portraits or inferred ideology in the practice archive.
 - Add data and browser regressions; preserve existing 100-thinker catalog and quiz.
