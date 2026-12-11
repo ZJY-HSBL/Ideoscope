@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.51.0 — 2026-12-11
+- Add explicit bank and scoring identifiers to new sessions, archive summaries and JSON results, plus an item-definition fingerprint regression guard. Accept legacy unversioned sessions only if their existing item validation succeeds; reject explicitly unknown versions. Keep incompatible raw sessions intact until explicitly replaced and allow raw session/archive export. No item, scoring, storage key or schema change; no multi-bank interpreter or migration for future revised banks yet.
+
 ## v0.50.0 — 2026-12-11
 - Product acceptance: fix lazy review expansion so the selected answer list is ready immediately after opening. Add reproducible lifecycle tests for all five general and eight specialist modes, covering resume serialization, valid/unsure counts, edits, endpoint direction, archive summaries, bounded unused supplementary questions and exhaustion. Add browser checks for reviewing and returning without changes, editing an unsure answer and resuming a supplementary test after reload. No questionnaire, scoring or storage schema changes.
 

@@ -17511,3 +17511,6 @@ Object.assign(uiHant,{"所有测评结果均未公开":"所有測評結果均未
 
 Object.assign(english,{"复核答题记录":"Review answers","道无法判断":"unsure responses","复核范围":"Review scope","仅无法判断的题目":"Unsure responses only","全部已答题":"All answered questions","没有符合条件的题目。":"No matching questions."});
 Object.assign(uiHant,{"复核答题记录":"複核答題記錄","道无法判断":"道無法判斷","复核范围":"複核範圍","仅无法判断的题目":"僅無法判斷的題目","全部已答题":"全部已答題","没有符合条件的题目。":"沒有符合條件的題目。"});
+
+Object.assign(english,{"题库版本":"Question bank","计分版本":"Scoring version","导出原始档案":"Export raw archive","导出原始答题记录":"Export raw session","无法读取本地档案。":"Cannot read the local archive.","本地答题记录无法兼容当前题库或格式，原始记录尚未删除。建议先导出备份。":"The local session is incompatible with the current bank or format. The original has not been deleted. Export a backup before replacing it."});
+Object.assign(uiHant,{"题库版本":"題庫版本","计分版本":"計分版本","导出原始档案":"匯出原始檔案","导出原始答题记录":"匯出原始答題記錄","无法读取本地档案。":"無法讀取本機檔案。","本地答题记录无法兼容当前题库或格式，原始记录尚未删除。建议先导出备份。":"本機答題記錄無法相容目前題庫或格式，原始記錄尚未刪除。建議先匯出備份。"});

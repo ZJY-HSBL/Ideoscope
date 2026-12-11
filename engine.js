@@ -62,6 +62,7 @@ export function followupQuestions(dimensions,s,random=Math.random,maxAxes=6){
 }
 export function validSession(s,dimensions){
  if(!s||!["quick","standard","deep","full","exhaustive","special"].includes(s.mode)||!Array.isArray(s.questions)||!s.answers||typeof s.answers!=="object"||Array.isArray(s.answers))return false;
+ if(!compatibleMeasurement(s))return false;
  if(s.mode==="special"&&!dimensions.some(d=>d.group===s.group))return false;
  const scope=sessionScope(dimensions,s),counts={quick:[1],standard:[2],deep:[3,4],full:[6],exhaustive:[10],special:[4]},base=s.baseLength??s.questions.length;
  if(!Number.isInteger(base)||!counts[s.mode].includes(base/scope.length)||base>s.questions.length||s.questions.length>scope.reduce((n,d)=>n+d.items.length,0))return false;
@@ -141,14 +142,25 @@ export function compareIssues(results,profiles){
 }
 
 /** Local, explicitly saved summaries. Bump schema/bank when items or scoring change. */
-export const HISTORY_BANK="pilot-480-v1", HISTORY_LIMIT=20;
+export const HISTORY_BANK="pilot-480-v1", SCORING_VERSION="signed-mean-v1", HISTORY_LIMIT=20;
+export const BANK_FINGERPRINT="2f4b1143";
+// Non-cryptographic change detector for the canonical item and axis definitions.
+export function bankFingerprint(dimensions){
+ const canonical=JSON.stringify(dimensions.map(({id,group,name,left,right,items})=>({id,group,name,left,right,items:items.map(({id,text,direction})=>({id,text,direction}))})));
+ let hash=2166136261;for(let i=0;i<canonical.length;i++)hash=Math.imul(hash^canonical.charCodeAt(i),16777619)>>>0;
+ return hash.toString(16).padStart(8,"0");
+}
+export function measurementVersion(){return {bank:HISTORY_BANK,scoring:SCORING_VERSION}}
+export function compatibleMeasurement(record){
+ return (!Object.hasOwn(record,"bank")||record.bank===HISTORY_BANK)&&(!Object.hasOwn(record,"scoring")||record.scoring===SCORING_VERSION);
+}
 export function makeHistoryRecord(dimensions,s,id,createdAt){
  if(!validSession(s,dimensions)||s.index!==s.questions.length||typeof id!=="string"||!id||!Number.isFinite(createdAt))throw Error("Invalid completed test");
  const axes=score(sessionScope(dimensions,s),s.questions,s.answers).map(({id,score,asked,answered})=>({id,score,asked,answered}));
- return {id,createdAt,bank:HISTORY_BANK,mode:s.mode,group:s.mode==="special"?s.group:null,baseLength:s.baseLength??s.questions.length,axes};
+ return {id,createdAt,...measurementVersion(),mode:s.mode,group:s.mode==="special"?s.group:null,baseLength:s.baseLength??s.questions.length,axes};
 }
 export function validHistoryRecord(record,dimensions){
- if(!record||typeof record.id!=="string"||!record.id||record.id.length>100||!Number.isSafeInteger(record.createdAt)||record.createdAt<0||record.createdAt>8640000000000000||record.bank!==HISTORY_BANK||!["quick","standard","deep","full","exhaustive","special"].includes(record.mode)||!Array.isArray(record.axes))return false;
+ if(!record||typeof record.id!=="string"||!record.id||record.id.length>100||!Number.isSafeInteger(record.createdAt)||record.createdAt<0||record.createdAt>8640000000000000||record.bank!==HISTORY_BANK||!compatibleMeasurement(record)||!["quick","standard","deep","full","exhaustive","special"].includes(record.mode)||!Array.isArray(record.axes))return false;
  if(record.mode!=="special"&&record.group!==null)return false;
  const scope=sessionScope(dimensions,record),counts={quick:[1],standard:[2],deep:[3,4],full:[6],exhaustive:[10],special:[4]};
  if(!scope.length||record.axes.length!==scope.length||!counts[record.mode].includes(record.baseLength/scope.length))return false;
