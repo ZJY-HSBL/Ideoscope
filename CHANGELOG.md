@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.29.0 — 2026-12-11
+- Audit all 276 general-model pairs; add candidate anchor contrast, overlap warnings and explicit evidence-state counts. No new political identity inference, no changes to rank or thresholds.
+- Distinguish unspecified from opposition, explain core gating and add engine/browser regressions.
+
 ## v0.28.0 — 2026-12-11
 - Add 67 editorial overlap groups and minimize within-group repetition in balanced subsets and follow-up items. All 480 original items remain available; no changes to IDs, wording, scoring, legacy sessions or archive schema.
 - Document remaining semantic and construct concerns; add sampling, metadata and compatibility regression tests. No empirical psychometric claims.

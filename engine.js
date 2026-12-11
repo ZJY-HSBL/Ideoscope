@@ -192,3 +192,28 @@ export function reportOverview(results){
    id:d.id,name:d.name,left:d.left,right:d.right,score:d.score,asked:d.asked,answered:d.answered
   }))}))};
 }
+
+/** Compare editorial models on their union of stated anchors. Absence is not opposition. */
+export function contrastProfiles(results,first,second){
+ const scores=new Map(results.filter(d=>Number.isFinite(d.score)&&d.score>=-100&&d.score<=100).map(d=>[d.id,d.score]));
+ const a=new Map(first.anchors.map(x=>[x.axis,x.direction])),b=new Map(second.anchors.map(x=>[x.axis,x.direction]));
+ const rows=[...new Set([...a.keys(),...b.keys()])].sort().map(axis=>{
+  const left=a.get(axis)??null,right=b.get(axis)??null,score=scores.get(axis)??null;
+  const relation=left===null?"second-only":right===null?"first-only":left===right?"shared":"opposed";
+  return {axis,first:left,second:right,score,relation,firstCore:(first.core??[]).includes(axis),secondCore:(second.core??[]).includes(axis)};
+ });
+ const counts=Object.fromEntries(["shared","opposed","first-only","second-only"].map(k=>[k,rows.filter(row=>row.relation===k).length]));
+ return {first:first.id,second:second.id,counts,rows,observedOpposed:rows.filter(row=>row.relation==="opposed"&&row.score!==null).length,near:counts.shared>=5&&counts.opposed===0};
+}
+/** Diagnostic status separates missing, neutral, and contrary evidence. Ranking unchanged. */
+export function modelEvidence(results,profile){
+ const scores=new Map(results.filter(d=>Number.isFinite(d.score)&&d.score>=-100&&d.score<=100).map(d=>[d.id,d.score]));
+ const rows=profile.anchors.map(a=>{
+  const score=scores.get(a.axis)??null,alignment=score===null?null:score*a.direction,core=(profile.core??[]).includes(a.axis);
+  return {axis:a.axis,direction:a.direction,score,alignment,core,status:alignment===null?"missing":alignment>=25?"aligned":alignment<=-25?"opposed":"neutral"};
+ });
+ const counts=Object.fromEntries(["aligned","opposed","neutral","missing"].map(k=>[k,rows.filter(row=>row.status===k).length]));
+ const coverage=rows.length-counts.missing,value=rows.reduce((sum,row)=>sum+(row.alignment??0),0)/rows.length;
+ const corePassed=rows.every(row=>!row.core||row.status==="aligned");
+ return {id:profile.id,rows,counts,coverage,total:rows.length,corePassed,passes:coverage>=6&&corePassed&&value>=20};
+}
