@@ -54,5 +54,51 @@ try{
  await lifecycle.evaluate(()=>{const k="ideoscope.v0.1.session",s=JSON.parse(localStorage.getItem(k));for(let n=s.index;n<s.baseLength-1;n++)s.answers[s.questions[n].id]=0;s.index=s.baseLength-1;localStorage.setItem(k,JSON.stringify(s))});
  await lifecycle.reload();await lifecycle.locator(".resume-panel button").first().click();await lifecycle.locator(".answer").nth(3).click();await lifecycle.locator(".report-overview").waitFor();assert.equal(await lifecycle.locator(".report-axis").count(),48);const completed=await lifecycle.evaluate(()=>JSON.parse(localStorage.getItem("ideoscope.v0.1.session")));assert.equal(completed.index,completed.questions.length);for(const [id,value] of Object.entries(specialist.answers))assert.equal(completed.answers[id],value);
  assert.equal(completed.attemptId,specialist.attemptId);await lifecycle.getByRole("button",{name:"保存至测评档案",exact:true}).click();const archived=await lifecycle.evaluate(()=>JSON.parse(localStorage.getItem("ideoscope.history.v1")).records[0]);await lifecycle.locator(".report-review summary").click();await lifecycle.locator(".report-review-row").first().click();await lifecycle.locator(".answer").nth(0).click();await lifecycle.locator(".quiz-return-result").click();await lifecycle.getByRole("button",{name:"保存至测评档案",exact:true}).click();assert.equal(await lifecycle.locator(".history-status").textContent(),"已更新本次测评档案。");const edited=await lifecycle.evaluate(()=>JSON.parse(localStorage.getItem("ideoscope.history.v1")).records);assert.equal(edited.length,1);assert.equal(edited[0].id,archived.id);assert.equal(edited[0].createdAt,archived.createdAt);assert.ok(edited[0].updatedAt>=archived.createdAt);await lifecycle.close();
- const incompatible=await browser.newPage({viewport:{width:390,height:844},acceptDownloads:true});const bad={...fixture.session,bank:"future-bank"};await incompatible.addInitScript(raw=>localStorage.setItem("ideoscope.v0.1.session",raw),JSON.stringify(bad));await incompatible.goto(url);await incompatible.locator(".incompatible-session").waitFor();assert.equal(await incompatible.locator(".resume-panel").count(),0);assert.equal(await incompatible.evaluate(()=>localStorage.getItem("ideoscope.v0.1.session")),JSON.stringify(bad));const [rawDownload]=await Promise.all([incompatible.waitForEvent("download"),incompatible.locator(".incompatible-session button").click()]);assert.equal(await readFile(await rawDownload.path(),"utf8"),JSON.stringify(bad));incompatible.once("dialog",d=>d.dismiss());await incompatible.locator(".start-test").click();assert.equal(await incompatible.evaluate(()=>localStorage.getItem("ideoscope.v0.1.session")),JSON.stringify(bad));await incompatible.close();console.log("Browser smoke passed.");
+ const incompatible=await browser.newPage({viewport:{width:390,height:844},acceptDownloads:true});const bad={...fixture.session,bank:"future-bank"};await incompatible.addInitScript(raw=>localStorage.setItem("ideoscope.v0.1.session",raw),JSON.stringify(bad));await incompatible.goto(url);await incompatible.locator(".incompatible-session").waitFor();assert.equal(await incompatible.locator(".resume-panel").count(),0);assert.equal(await incompatible.evaluate(()=>localStorage.getItem("ideoscope.v0.1.session")),JSON.stringify(bad));const [rawDownload]=await Promise.all([incompatible.waitForEvent("download"),incompatible.locator(".incompatible-session button").click()]);assert.equal(await readFile(await rawDownload.path(),"utf8"),JSON.stringify(bad));incompatible.once("dialog",d=>d.dismiss());await incompatible.locator(".start-test").click();assert.equal(await incompatible.evaluate(()=>localStorage.getItem("ideoscope.v0.1.session")),JSON.stringify(bad));await incompatible.close();
+ // Release matrix: actual entry points and stable local-only session behavior.
+ const matrix=await browser.newContext({viewport:{width:390,height:844}}),matrixPage=await matrix.newPage(),matrixErrors=[],unexpected=[];
+ matrixPage.on("pageerror",e=>matrixErrors.push(e.message));
+ const allowed=new Set(["/","/index.html","/app.js","/data.js","/engine.js","/style.css","/logo.svg"]);
+ await matrix.route("**/*",async route=>{const request=route.request(),u=new URL(request.url());
+  if(u.origin!==url||!allowed.has(u.pathname)||!["GET","HEAD"].includes(request.method())){unexpected.push({url:u.origin+u.pathname,method:request.method()});await route.abort();return}await route.continue()});
+ const entryPoints=[...["quick","standard","deep","full","exhaustive"].map((mode,i)=>({mode,count:[48,96,192,288,480][i]})),...Array.from({length:8},(_,i)=>({mode:"special",topic:i,count:24}))];
+ matrixPage.on("dialog",d=>d.accept());
+ for(const [i,entry] of entryPoints.entries()){
+  const lang=["zh-CN","en","zh-TW"][i%3];
+  await matrixPage.goto(url+"/?lang="+lang);
+  await matrixPage.selectOption("#theme",i%2?"dark":"light");
+  if(entry.mode==="special")await matrixPage.locator(".atlas-topic").nth(entry.topic).click();else{await matrixPage.locator('input[value="'+entry.mode+'"]').check();await matrixPage.locator(".start-test").click()}
+  await matrixPage.locator(".quiz-stage").waitFor();assert.equal(await matrixPage.locator(".question-number").textContent(),"1 / "+entry.count);
+  assert.equal(await matrixPage.locator(".answer").count(),8);
+  assert.ok(await matrixPage.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await matrixPage.locator(".answer").nth(i%8).click();
+  const saved=await matrixPage.evaluate(()=>JSON.parse(localStorage.getItem("ideoscope.v0.1.session")));assert.equal(saved.mode,entry.mode);assert.equal(saved.index,1);assert.equal(saved.questions.length,entry.count);assert.equal(Object.keys(saved.answers).length,1);
+  assert.equal(saved.answers[saved.questions[0].id],i%8===7?null:i%8-3);
+  assert.deepEqual(await matrixPage.evaluate(()=>history.state),{ideoscopeView:"quiz"});
+  assert.ok(await matrixPage.evaluate(()=>[...new URLSearchParams(location.search).keys()].every(k=>k==="lang")));
+  await matrixPage.locator(".brand").click();await matrixPage.reload();await matrixPage.locator(".resume-panel button").first().click();assert.equal(await matrixPage.locator(".question-number").textContent(),"2 / "+entry.count);
+  await matrixPage.selectOption("#locale",lang==="en"?"zh-CN":"en");
+  assert.deepEqual(await matrixPage.evaluate(()=>JSON.parse(localStorage.getItem("ideoscope.v0.1.session"))),saved);
+  await matrixPage.selectOption("#locale","en");assert.ok(!/\p{Script=Han}/u.test(await matrixPage.locator(".prompt").textContent()));assert.ok((await matrixPage.locator(".answer-label").allTextContents()).every(t=>!/\p{Script=Han}/u.test(t)));
+ }
+ // Test the same long questionnaire at representative breakpoints, with no response mutations.
+ const stable=await matrixPage.evaluate(()=>JSON.parse(localStorage.getItem("ideoscope.v0.1.session")));
+ for(const lang of ["zh-CN","zh-TW","en"])for(const theme of ["light","dark"]){
+  await matrixPage.selectOption("#locale",lang);await matrixPage.selectOption("#theme",theme);
+  for(const width of [320,390,768,1280]){
+   await matrixPage.setViewportSize({width,height:900});
+   assert.ok(await matrixPage.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"quiz overflow: "+lang+" "+theme+" "+width);
+   assert.equal(await matrixPage.locator(".answer:visible").count(),8);
+   assert.ok(await matrixPage.locator(".answer").evaluateAll(els=>els.every(e=>e.getBoundingClientRect().height>=40&&e.getBoundingClientRect().width>=40)));
+   if(width===390)await matrixPage.screenshot({path:path.join(root,"ui-checks/matrix-quiz-"+lang+"-"+theme+".png"),fullPage:false});
+   await matrixPage.locator(".brand").click();
+   assert.ok(await matrixPage.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"home overflow: "+lang+" "+theme+" "+width);
+   assert.equal(await matrixPage.locator(".mode-row:visible").count(),5);assert.equal(await matrixPage.locator(".atlas-topic:visible").count(),8);
+   if(width===390)await matrixPage.screenshot({path:path.join(root,"ui-checks/matrix-home-"+lang+"-"+theme+".png"),fullPage:false});
+   await matrixPage.locator(".resume-panel button").first().click();
+  }
+ }
+ assert.deepEqual(await matrixPage.evaluate(()=>JSON.parse(localStorage.getItem("ideoscope.v0.1.session"))),stable);assert.deepEqual(matrixErrors,[]);assert.deepEqual(unexpected,[]);
+ await matrix.close();console.log("Browser smoke passed; 13 entry points and 24 locale/theme/viewport combinations.");
+
 }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}

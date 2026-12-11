@@ -40,6 +40,7 @@ jobs:
           cp deploy/ideoscope-deploy.sh release/ideoscope-deploy.sh
           cp deploy/ideoscope-auto-update.sh release/ideoscope-auto-update.sh
           unzip -t release/ideoscope-site.zip
+          python3 scripts/verify-release.py release/ideoscope-site.zip release/ideoscope-site.zip.sha256
       - name: Publish immutable build
         env:
           GH_TOKEN: ${{ github.token }}

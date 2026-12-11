@@ -66,3 +66,6 @@ Use actual response states for question filters and availability. Keep the origi
 
 ## v0.57 measurement edition boundary
 Production delegates session restore, report scoring and archive operations to a version registry restricted to the approved bank. The offline suite demonstrates two independent editions with strict version dispatch, preserves old module snapshots and refuses cross-version comparisons. Browser rendering and other workflows still use v1; no visible experimental selector or candidate matching claims. Candidate activation is a separate release gate.
+
+## v0.59 release acceptance
+Browser smoke retains existing detailed workflows and adds all 13 entry points with actual initial answering and reload/resume; the layout matrix exercises three locales, light/dark themes and 320/390/768/1280px widths on home and quiz. Record any external or non-GET/HEAD request without allowing it, assert that private URLs/history state carry no answers, and verify exact session contents across language/theme switches. Capture selected screenshots; automated layout assertions are not a manual visual audit or a WCAG certification. The released ZIP must contain exactly the six expected files, match their checked-out bytes and match its published SHA-256. No new runtime dependency, data collection or experimental bank.

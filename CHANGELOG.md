@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.59.0 — 2026-12-11
+- Release acceptance: exercise all 13 test entry points in real Chromium sessions, including answering, pause/reload/resume, language switching and exact persisted-response checks. Add a 3-language × 2-theme × 4-viewport visual layout matrix, local-only request monitoring, private route-state checks, and six-file packaged-release checksum/content verification. Keep the approved v1 bank and scoring unchanged. Publish only after existing and new acceptance gates pass.
+
 ## v0.58.0 — 2026-12-11
 - Review all 40 draft bilingual items, revise 16 with new IDs and documented reasons, retain the original candidate revision, and annotate editorial overlap groups across both scoring directions. Inventory all existing reference profiles against the four changed constructs; block affected profiles and leave the remainder pending review. No candidate activation, no changed production scores, no empirical validation claims.
 
