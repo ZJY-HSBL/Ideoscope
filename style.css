@@ -307,3 +307,19 @@ body[data-view=results] .result-heading{display:grid;grid-template-columns:minma
  }
  @media(max-width:480px){.overview-grid{grid-template-columns:1fr}.overview-axis{font-size:12px}}
 }
+
+/* v0.48 share composition */
+@media screen{
+ .share-dialog{width:min(760px,calc(100% - 28px));padding:20px;border-radius:12px}
+ .share-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;align-items:start}
+ .share-settings h3{margin:10px 0 4px;font-size:14px}
+ .share-options{gap:0;margin:0 0 12px}
+ .share-options label{border-bottom:1px solid var(--line);padding:7px 0;min-height:44px}
+ .share-format{width:100%}
+ .share-preview-panel{background:var(--note);border:1px solid var(--line);padding:12px;border-radius:8px;min-width:0}
+ .share-preview canvas{width:min(100%,320px);height:auto;max-height:48vh;object-fit:contain;background:white}
+ .share-preview-size{font-size:12px;text-align:center;margin:8px 0 0;color:var(--muted)}
+ .share-dialog .actions{justify-content:flex-end;gap:8px}
+ .share-dialog .actions button{min-height:44px}
+ @media(max-width:560px){.share-dialog{padding:14px}.share-layout{grid-template-columns:1fr;gap:10px}.share-preview canvas{max-height:36vh}.share-settings h3{margin-top:5px}.share-options{margin-bottom:5px}.share-preview-panel{padding:8px}}
+}

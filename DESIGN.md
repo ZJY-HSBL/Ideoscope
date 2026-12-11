@@ -42,3 +42,6 @@ User screenshot showed an oversized promotional headline with awkward CJK wrappi
 
 ## v0.47 result report
 Use actual calculated agreement values for comparison bars; show coverage beside the values and retain methodological limitations. Use section navigation instead of decorative summaries or identity slogans, preserve the distinct missing and neutral states, and keep every dimension and comparison accessible. The report navigation uses buttons rather than URL fragments containing private data. Homepage mode layout uses an inner grid within the semantic fieldset for consistent browser layout. A browser test checks real rendered coordinates.
+
+## v0.48 share cards
+Use plain white report paper with a green brand rule, no promotional slogan, no decorative data. Only explicitly selected result sections are rendered. A neutral empty selection does not disclose test scope, scores or comparisons. Two canvas sizes use the same preview and PNG renderer. For long tied lists, show three names plus the number of additional names; the full report remains authoritative. The export is entirely local and the dialog resets all consent toggles on every opening.

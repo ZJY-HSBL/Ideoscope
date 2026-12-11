@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.48.0 — 2026-12-11
+- Redesign local share cards with a restrained brand header, real selected-result sections, square 1080×1080 and portrait 1080×1350 formats, responsive preview and dimensions. Hide unselected sections entirely; compute comparisons only when opted in, and show a neutral card when no result is selected. Preserve explicit opt-in defaults, complete report export, scoring and all records. Limit long co-leader lists to three names plus a visible additional count on the compact card; full report retains every name.
+
 ## v0.47.0 — 2026-12-11
 - Refine result reports with direct section navigation, consistent comparison panels, proportional agreement bars for existing alternatives, improved dimension plots and responsive layouts. No new aggregate score, identity claim, ranking or changes to matching/scoring. Preserve exports, local archives and all evidence.
 - Correct the homepage test selector using an explicit grid inside its fieldset, and verify the five desktop tiles using actual bounding boxes rather than CSS grid string serialization. Previous v0.46.1 browser release failed at the five-column assertion.
