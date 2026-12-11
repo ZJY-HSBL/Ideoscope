@@ -1,10 +1,32 @@
 export const SCALE=[-3,-2,-1,0,1,2,3];
 export function shuffled(list,random=Math.random){const copy=[...list];for(let i=copy.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]];}return copy;}
+/** Minimize within-cluster pair counts over same-direction subsets. Random tie order.
+ * Editorial hints only; all items remain eligible, including in full-bank mode. */
+export function diverseSubset(pool,count,clusters=[],already=[],random=Math.random){
+ if(!Number.isInteger(count)||count<0||count>pool.length)throw Error("Invalid subset size");
+ const ordered=shuffled(pool,random);
+ if(count===0)return [];
+ if(count===pool.length)return ordered;
+ const byId=new Map(clusters.flatMap((ids,i)=>ids.map(id=>[id,i]))),used=new Map();
+ for(const q of already){const c=byId.get(q.id);if(c!==undefined)used.set(c,(used.get(c)||0)+1)}
+ let best=null,bestCost=Infinity;
+ function search(start,chosen,cost){
+  if(chosen.length===count){if(cost<bestCost){best=[...chosen];bestCost=cost}return}
+  if(cost>=bestCost)return;
+  for(let i=start;i<=ordered.length-(count-chosen.length);i++){
+   const q=ordered[i],c=byId.get(q.id),n=c===undefined?0:(used.get(c)||0);
+   if(c!==undefined)used.set(c,n+1);
+   chosen.push(q);search(i+1,chosen,cost+n);chosen.pop();
+   if(c!==undefined){if(n)used.set(c,n);else used.delete(c)}
+  }
+ }
+ search(0,[],0);return best;
+}
 export function buildQuiz(dimensions,perAxis,random=Math.random){
  if(![1,2,4,6,10].includes(perAxis))throw Error("Invalid mode");
  const result=dimensions.flatMap(d=>{
    const left=shuffled(d.items.filter(q=>q.direction===-1),random),right=shuffled(d.items.filter(q=>q.direction===1),random);
-   const selected=perAxis===1?[random()<0.5?left[0]:right[0]]:[...left.slice(0,perAxis/2),...right.slice(0,perAxis/2)];
+   const selected=perAxis===1?[random()<0.5?left[0]:right[0]]:[...diverseSubset(left,perAxis/2,d.redundancyClusters??[],[],random),...diverseSubset(right,perAxis/2,d.redundancyClusters??[],[],random)];
    if(selected.length!==perAxis||selected.some(q=>!q))throw Error("Insufficient balanced items: "+d.id);
    return selected.map(q=>({...q,dimension:d.id,group:d.group}));
  });
@@ -34,8 +56,8 @@ export function followupQuestions(dimensions,s,random=Math.random,maxAxes=6){
  const candidates=score(scope,s.questions,s.answers).filter(d=>d.items.some(q=>!used.has(q.id))&&(d.answered<4||(d.dispersion!==null&&d.dispersion>=50))).sort((a,b)=>a.answered-b.answered||(b.dispersion??0)-(a.dispersion??0)||a.id.localeCompare(b.id));
  return shuffled(candidates.slice(0,maxAxes).flatMap(d=>{
   const prev=s.questions.filter(q=>q.dimension===d.id),left=prev.filter(q=>q.direction===-1).length,right=prev.length-left;
-  const pool=shuffled(d.items.filter(q=>!used.has(q.id)),random);
-  return (left<right?[-1]:right<left?[1]:[-1,1]).map(v=>pool.find(q=>q.direction===v)).filter(Boolean).map(q=>({...q,dimension:d.id,group:d.group}));
+  const pool=d.items.filter(q=>!used.has(q.id));
+  return (left<right?[-1]:right<left?[1]:[-1,1]).flatMap(v=>{const eligible=pool.filter(q=>q.direction===v);return eligible.length?diverseSubset(eligible,1,d.redundancyClusters??[],prev,random):[]}).map(q=>({...q,dimension:d.id,group:d.group}));
  }),random);
 }
 export function validSession(s,dimensions){

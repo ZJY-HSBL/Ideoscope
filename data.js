@@ -3313,6 +3313,569 @@ export const dimensions = [
     ]
   }
 ];
+// Editorial overlap groups: selection hints, not empirical item correlations.
+export const redundancyClusters = [
+  {
+    "axis": "d11",
+    "ids": [
+      "d11-2",
+      "d11-6",
+      "d11-10"
+    ],
+    "reason": "竞争性国企与私人所有（2为制造业，6、10涉及产权转换）"
+  },
+  {
+    "axis": "d16",
+    "ids": [
+      "d16-6",
+      "d16-10"
+    ],
+    "reason": "稳定宏观规则优先于主动需求调节"
+  },
+  {
+    "axis": "d21",
+    "ids": [
+      "d21-2",
+      "d21-4",
+      "d21-8"
+    ],
+    "reason": "专业机构或代表掌握专业决策"
+  },
+  {
+    "axis": "d22",
+    "ids": [
+      "d22-5",
+      "d22-7"
+    ],
+    "reason": "执行部门之外的财政监督"
+  },
+  {
+    "axis": "d23",
+    "ids": [
+      "d23-5",
+      "d23-7"
+    ],
+    "reason": "地方交通政策自主"
+  },
+  {
+    "axis": "d24",
+    "ids": [
+      "d24-4",
+      "d24-10"
+    ],
+    "reason": "非基本服务减少公共经营"
+  },
+  {
+    "axis": "d25",
+    "ids": [
+      "d25-2",
+      "d25-4",
+      "d25-6",
+      "d25-8",
+      "d25-10"
+    ],
+    "reason": "绩效相对于授权程序的优先性（同轴高度集中，暂不改题）"
+  },
+  {
+    "axis": "d26",
+    "ids": [
+      "d26-5",
+      "d26-7",
+      "d26-9"
+    ],
+    "reason": "竞争授权及续任"
+  },
+  {
+    "axis": "d26",
+    "ids": [
+      "d26-4",
+      "d26-10"
+    ],
+    "reason": "考核续任代替竞争选举"
+  },
+  {
+    "axis": "d31",
+    "ids": [
+      "d31-3",
+      "d31-5"
+    ],
+    "reason": "少数或不受欢迎观点的同等表达保障"
+  },
+  {
+    "axis": "d33",
+    "ids": [
+      "d33-3",
+      "d33-7"
+    ],
+    "reason": "涉及行政机关的独立裁判"
+  },
+  {
+    "axis": "d34",
+    "ids": [
+      "d34-2",
+      "d34-4",
+      "d34-8"
+    ],
+    "reason": "重复违法加重处罚"
+  },
+  {
+    "axis": "d35",
+    "ids": [
+      "d35-6",
+      "d35-8"
+    ],
+    "reason": "公共损失情境下简化听证"
+  },
+  {
+    "axis": "d36",
+    "ids": [
+      "d36-1",
+      "d36-9"
+    ],
+    "reason": "紧急权力自动失效"
+  },
+  {
+    "axis": "d42",
+    "ids": [
+      "d42-4",
+      "d42-10"
+    ],
+    "reason": "宗教团体的政策咨询席位"
+  },
+  {
+    "axis": "d43",
+    "ids": [
+      "d43-5",
+      "d43-7"
+    ],
+    "reason": "实际照护责任决定服务资格"
+  },
+  {
+    "axis": "d44",
+    "ids": [
+      "d44-1",
+      "d44-9"
+    ],
+    "reason": "纠正招聘性别障碍"
+  },
+  {
+    "axis": "d44",
+    "ids": [
+      "d44-6",
+      "d44-10"
+    ],
+    "reason": "性别比例不足以单独支持专项政策"
+  },
+  {
+    "axis": "d45",
+    "ids": [
+      "d45-4",
+      "d45-8"
+    ],
+    "reason": "统一核心课程进度"
+  },
+  {
+    "axis": "d45",
+    "ids": [
+      "d45-6",
+      "d45-10"
+    ],
+    "reason": "统一考试评价"
+  },
+  {
+    "axis": "d45",
+    "ids": [
+      "d45-5",
+      "d45-7"
+    ],
+    "reason": "共同基础要求以外的自主项目"
+  },
+  {
+    "axis": "d46",
+    "ids": [
+      "d46-2",
+      "d46-6"
+    ],
+    "reason": "公共机构统一文化规范"
+  },
+  {
+    "axis": "d46",
+    "ids": [
+      "d46-4",
+      "d46-8",
+      "d46-10"
+    ],
+    "reason": "公共服务的共同文化惯例"
+  },
+  {
+    "axis": "d46",
+    "ids": [
+      "d46-5",
+      "d46-9"
+    ],
+    "reason": "图书馆多样化资源"
+  },
+  {
+    "axis": "d52",
+    "ids": [
+      "d52-2",
+      "d52-8"
+    ],
+    "reason": "祖先与历史文化核心地位"
+  },
+  {
+    "axis": "d52",
+    "ids": [
+      "d52-4",
+      "d52-6",
+      "d52-10"
+    ],
+    "reason": "文化传统相对于法律身份"
+  },
+  {
+    "axis": "d52",
+    "ids": [
+      "d52-5",
+      "d52-9"
+    ],
+    "reason": "共同公共生活形成归属"
+  },
+  {
+    "axis": "d53",
+    "ids": [
+      "d53-5",
+      "d53-7",
+      "d53-9"
+    ],
+    "reason": "长期就业或居住者的定居途径"
+  },
+  {
+    "axis": "d53",
+    "ids": [
+      "d53-2",
+      "d53-4",
+      "d53-8",
+      "d53-10"
+    ],
+    "reason": "长期移民总量限制"
+  },
+  {
+    "axis": "d54",
+    "ids": [
+      "d54-4",
+      "d54-8"
+    ],
+    "reason": "长期定居者采用公共文化习惯"
+  },
+  {
+    "axis": "d54",
+    "ids": [
+      "d54-6",
+      "d54-10"
+    ],
+    "reason": "政策鼓励趋同的生活文化习惯"
+  },
+  {
+    "axis": "d54",
+    "ids": [
+      "d54-5",
+      "d54-7"
+    ],
+    "reason": "家庭语言保留"
+  },
+  {
+    "axis": "d56",
+    "ids": [
+      "d56-1",
+      "d56-7"
+    ],
+    "reason": "共同国家历史连续性"
+  },
+  {
+    "axis": "d56",
+    "ids": [
+      "d56-3",
+      "d56-9"
+    ],
+    "reason": "公共纪念的共同历史记忆"
+  },
+  {
+    "axis": "d56",
+    "ids": [
+      "d56-4",
+      "d56-8"
+    ],
+    "reason": "历史展览并列呈现解释"
+  },
+  {
+    "axis": "d56",
+    "ids": [
+      "d56-6",
+      "d56-10"
+    ],
+    "reason": "教材保留多个有据解释"
+  },
+  {
+    "axis": "d61",
+    "ids": [
+      "d61-2",
+      "d61-8"
+    ],
+    "reason": "多边谈判停滞时独立行动"
+  },
+  {
+    "axis": "d61",
+    "ids": [
+      "d61-6",
+      "d61-10"
+    ],
+    "reason": "外交行动不以多边认可为前提"
+  },
+  {
+    "axis": "d62",
+    "ids": [
+      "d62-4",
+      "d62-8"
+    ],
+    "reason": "无直接威胁时的海外力量投送"
+  },
+  {
+    "axis": "d63",
+    "ids": [
+      "d63-1",
+      "d63-5",
+      "d63-7"
+    ],
+    "reason": "常规外交不介入他国内政"
+  },
+  {
+    "axis": "d65",
+    "ids": [
+      "d65-3",
+      "d65-5"
+    ],
+    "reason": "人道救灾援助不以政治立场为条件"
+  },
+  {
+    "axis": "d65",
+    "ids": [
+      "d65-2",
+      "d65-4",
+      "d65-8"
+    ],
+    "reason": "援助国直接利益优先"
+  },
+  {
+    "axis": "d71",
+    "ids": [
+      "d71-2",
+      "d71-4",
+      "d71-8"
+    ],
+    "reason": "收入资产审查决定福利资格"
+  },
+  {
+    "axis": "d72",
+    "ids": [
+      "d72-5",
+      "d72-7"
+    ],
+    "reason": "慢性病基本公共医疗保障"
+  },
+  {
+    "axis": "d73",
+    "ids": [
+      "d73-5",
+      "d73-7"
+    ],
+    "reason": "扩大公共租赁住房以缓解不足"
+  },
+  {
+    "axis": "d74",
+    "ids": [
+      "d74-3",
+      "d74-9"
+    ],
+    "reason": "生态修复成本纳入项目"
+  },
+  {
+    "axis": "d74",
+    "ids": [
+      "d74-5",
+      "d74-7"
+    ],
+    "reason": "不可逆生态损害约束"
+  },
+  {
+    "axis": "d74",
+    "ids": [
+      "d74-6",
+      "d74-10"
+    ],
+    "reason": "困难地区阶段性增长优先"
+  },
+  {
+    "axis": "d74",
+    "ids": [
+      "d74-2",
+      "d74-8"
+    ],
+    "reason": "经济或就业压力下放宽非关键要求"
+  },
+  {
+    "axis": "d75",
+    "ids": [
+      "d75-5",
+      "d75-7",
+      "d75-9"
+    ],
+    "reason": "高影响技术部署前独立评估"
+  },
+  {
+    "axis": "d76",
+    "ids": [
+      "d76-6",
+      "d76-8",
+      "d76-10"
+    ],
+    "reason": "差异化经济激励引导生育"
+  },
+  {
+    "axis": "d76",
+    "ids": [
+      "d76-3",
+      "d76-9"
+    ],
+    "reason": "不同生育选择享有平等基本服务"
+  },
+  {
+    "axis": "d81",
+    "ids": [
+      "d81-2",
+      "d81-4",
+      "d81-8"
+    ],
+    "reason": "超出自身直接利益的共同责任"
+  },
+  {
+    "axis": "d81",
+    "ids": [
+      "d81-6",
+      "d81-10"
+    ],
+    "reason": "教育培养共同体责任"
+  },
+  {
+    "axis": "d82",
+    "ids": [
+      "d82-3",
+      "d82-9"
+    ],
+    "reason": "保留自主选择空间"
+  },
+  {
+    "axis": "d82",
+    "ids": [
+      "d82-5",
+      "d82-7"
+    ],
+    "reason": "合法财产与资源自主支配"
+  },
+  {
+    "axis": "d82",
+    "ids": [
+      "d82-6",
+      "d82-8"
+    ],
+    "reason": "机会差距与平等化干预"
+  },
+  {
+    "axis": "d83",
+    "ids": [
+      "d83-3",
+      "d83-5",
+      "d83-7"
+    ],
+    "reason": "一致透明的选拔规则"
+  },
+  {
+    "axis": "d83",
+    "ids": [
+      "d83-6",
+      "d83-10"
+    ],
+    "reason": "规则一致时纠正结果差异"
+  },
+  {
+    "axis": "d84",
+    "ids": [
+      "d84-3",
+      "d84-9"
+    ],
+    "reason": "保留仍有效的制度"
+  },
+  {
+    "axis": "d84",
+    "ids": [
+      "d84-5",
+      "d84-7"
+    ],
+    "reason": "试点式渐进改革"
+  },
+  {
+    "axis": "d84",
+    "ids": [
+      "d84-6",
+      "d84-8",
+      "d84-10"
+    ],
+    "reason": "局部改革无效后的整体替换"
+  },
+  {
+    "axis": "d85",
+    "ids": [
+      "d85-5",
+      "d85-7"
+    ],
+    "reason": "预计收益不足以突破伦理边界"
+  },
+  {
+    "axis": "d85",
+    "ids": [
+      "d85-3",
+      "d85-9"
+    ],
+    "reason": "不利情境下伦理边界仍有效"
+  },
+  {
+    "axis": "d85",
+    "ids": [
+      "d85-6",
+      "d85-10"
+    ],
+    "reason": "实际后果的伦理权重"
+  },
+  {
+    "axis": "d86",
+    "ids": [
+      "d86-1",
+      "d86-5",
+      "d86-7"
+    ],
+    "reason": "教育环境改变长期行为模式"
+  },
+  {
+    "axis": "d86",
+    "ids": [
+      "d86-6",
+      "d86-8",
+      "d86-10"
+    ],
+    "reason": "制度设计考虑稳定行为特征"
+  }
+];
+for(const d of dimensions){d.redundancyClusters=redundancyClusters.filter(c=>c.axis===d.id).map(c=>c.ids);}
+
 export const modes = [
   {
     "id": "quick",
@@ -5423,6 +5986,7 @@ Object.assign(english,{"档案":"Archive","测评档案":"Test archive","查看�
 Object.assign(english,{"从经济制度到个人自由，通过具体议题了解自己的政治价值观，而非只用左右翼定义自己。":"Explore your political values through specific policy questions, from economic systems to personal freedom, beyond a single left–right label.","主题":"Themes","维度":"Dimensions","题目":"Items","无需注册":"No account required","答题数据不上传":"Answers stay on this device","选择测试长度，所有模式均覆盖48个维度。":"Choose a length. All modes cover 48 dimensions.","推荐":"Recommended","阅读流派定义、来源与议题":"Definitions, sources and policy topics","查阅人物档案与思想观点":"Historical profiles and viewpoints","资料与记录":"Library and records"});
 Object.assign(english,{"已答":"Answered","未答":"Unanswered","无法判断":"Unsure","请选择与你的看法最接近的选项。":"Choose the option closest to your view.","回答选项":"Answer options","下一题 →":"Next →","上一组题号":"Previous question group","下一组题号":"Next question group","进度已保存在本机":"Progress saved on this device","进度尚未写入本机":"Progress not saved to this device","数字键 1–8 作答 · ← → 切换已答题":"Keys 1–8 to answer · ← → to review"});
 Object.assign(english,{"主题概览":"Topic overview","点击主题查看详细维度":"Select a topic for details","查看详细维度":"View dimension details","每条短线对应独立维度，左负右正，中央为0；— 表示无有效回答。主题内分数不合并。":"Each bar is an independent axis. Negative left, positive right, zero at center; — means no valid answer. Axes are not combined into a topic score.","个人价值观报告":"Personal values report","有效维度":"Available dimensions","更多导出":"More exports"});
+Object.assign(english,{"抽题优先覆盖不同政策情境，尽量减少同向近义陈述重复出现；完整题库仍包含全部题目。该规则基于编辑复核，不是统计区分度验证。":"Sampling prioritizes different policy contexts and reduces repeated same-direction statements. The complete bank retains all items. This editorial rule is not empirical discrimination validation."});
 export function translate(value,locale="zh-CN"){
  if(typeof value!=="string"||locale==="zh-CN")return value;
  if(locale==="zh-TW"&&Object.hasOwn(uiHant,value))return uiHant[value];

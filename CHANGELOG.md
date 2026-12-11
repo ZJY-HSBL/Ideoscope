@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.28.0 — 2026-12-11
+- Add 67 editorial overlap groups and minimize within-group repetition in balanced subsets and follow-up items. All 480 original items remain available; no changes to IDs, wording, scoring, legacy sessions or archive schema.
+- Document remaining semantic and construct concerns; add sampling, metadata and compatibility regression tests. No empirical psychometric claims.
+
 ## v0.27.0 — 2026-12-11
 - Fix quiz navigation toggle timing found by Chromium acceptance; wait for visible question chips in browser tests.
 - Reorganize result header, primary share/archive actions and secondary exports; add descriptive topic overview with independent signed axes and missing states.
