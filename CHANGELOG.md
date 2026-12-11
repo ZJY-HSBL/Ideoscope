@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.43.0 — 2026-12-11
+- Improve selected navigation, report reading order, mobile score summaries, readable narrow-screen axis plots and form-control boundaries in light, dark and system themes. No score, questionnaire, source or export changes.
+- Add Chromium checks of representative text and control-border contrast, 320/390px overflow, report order and theme appearance; capture mobile dark and English result screenshots. Automated checks do not constitute a full accessibility or manual visual audit.
+
 ## v0.42.0 — 2026-12-11
 - Support browser Back/Forward for public pages and explicitly opened reference dossiers, with URL language restoration and no score or answer serialization. Restore private view markers only for existing local sessions; do not store answers in browser history. Language changes, quiz progress and live catalog filters replace rather than append entries. Atlas sub-tabs and search filters are not separately restored.
 - Repair the obsolete share-shortcut assertion from v0.41.1; preserve the privacy preview and full report export regression checks. Add browser navigation checks.

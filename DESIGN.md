@@ -27,3 +27,6 @@ These public guidelines are read and applied as design references; no external e
 
 ## Prior issues addressed
 Remove the cream/serif newspaper styling, decorative section numbering and fragmented top-level cards. Make the actual test-length choice prominent, shorten the result's first screen by collapsing historical evidence, keep comparison scope explicit. Further visual review and accessibility testing may identify additional changes.
+
+## v0.43 interface refinement
+Use stronger control borders separate from decorative dividers, slightly darker secondary text on light surfaces, and visible current-page navigation. Report overview precedes the optional detailed thinker catalog; narrow phones display full-width axis plots with at least 12px labels and values, and all three report metrics remain visible. Browser checks cover representative theme token combinations (4.5:1 text, 3:1 control edges), narrow viewport overflow and screenshots; they do not establish site-wide WCAG compliance. No external fonts, libraries or deployment assets are added.
