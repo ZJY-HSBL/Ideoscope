@@ -6560,6 +6560,627 @@ export const people = [
       }
     ],
     "caveat": "能力进路是评价框架，不是固定政策组合或单一意识形态标签。"
+  },
+  {
+    "id": "gu-yanwu",
+    "name": "顾炎武",
+    "en": "Gu Yanwu",
+    "region": "中国传统思想",
+    "period": "明末清初",
+    "work": "《日知录》《郡县论》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2022/entries/qing-philosophy/"
+    },
+    "claims": [
+      {
+        "axis": "d23",
+        "summary": "讨论郡县制下地方治理与中央权力配置。"
+      },
+      {
+        "axis": "d84",
+        "summary": "以经世致用的研究回应现实制度问题。"
+      }
+    ],
+    "caveat": "明清鼎革背景下的经世思想不等于现代联邦主义。"
+  },
+  {
+    "id": "wang-fuzhi",
+    "name": "王夫之",
+    "en": "Wang Fuzhi",
+    "region": "中国传统思想",
+    "period": "明末清初",
+    "work": "《读通鉴论》《宋论》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2022/entries/qing-philosophy/"
+    },
+    "claims": [
+      {
+        "axis": "d84",
+        "summary": "从各时代具体条件理解制度的历史变化。"
+      },
+      {
+        "axis": "d41",
+        "summary": "批判不顾历史条件而机械复古的思路。"
+      }
+    ],
+    "caveat": "历史解释不能直接视为支持现代激进政治变革。"
+  },
+  {
+    "id": "chen-liang",
+    "name": "陈亮",
+    "en": "Chen Liang",
+    "region": "中国传统思想",
+    "period": "南宋",
+    "work": "《龙川文集》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2025/entries/chinese-social-political/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "经世论述关注政治功业和治理问题。"
+      },
+      {
+        "axis": "d84",
+        "summary": "通过对历史与现实的讨论反思制度安排。"
+      }
+    ],
+    "caveat": "义利之辨与现代绩效合法性指标不同。"
+  },
+  {
+    "id": "ye-shi",
+    "name": "叶适",
+    "en": "Ye Shi",
+    "region": "中国传统思想",
+    "period": "南宋",
+    "work": "《习学记言序目》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2025/entries/chinese-social-political/"
+    },
+    "claims": [
+      {
+        "axis": "d12",
+        "summary": "经世思想关注现实经济活动和制度安排。"
+      },
+      {
+        "axis": "d84",
+        "summary": "通过历史制度研究讨论治理与改革。"
+      }
+    ],
+    "caveat": "南宋经济思想不能直接等同现代市场自由主义。"
+  },
+  {
+    "id": "socrates",
+    "name": "苏格拉底",
+    "en": "Socrates",
+    "region": "古典地中海",
+    "period": "公元前5世纪",
+    "work": "柏拉图《申辩篇》《克里同篇》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/socrates/"
+    },
+    "claims": [
+      {
+        "axis": "d85",
+        "summary": "相关对话以正义和德性讨论个人行为的约束。"
+      },
+      {
+        "axis": "d35",
+        "summary": "《克里同篇》呈现法律义务与个人判断的张力。"
+      }
+    ],
+    "caveat": "苏格拉底未留下著作，柏拉图等人的记述并非完全一致。"
+  },
+  {
+    "id": "epicurus",
+    "name": "伊壁鸠鲁",
+    "en": "Epicurus",
+    "region": "古典地中海",
+    "period": "公元前4至3世纪",
+    "work": "《主要教义》《致美诺寇书》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epicurus/"
+    },
+    "claims": [
+      {
+        "axis": "d35",
+        "summary": "以相互不伤害的约定解释正义。"
+      },
+      {
+        "axis": "d81",
+        "summary": "重视友谊、免于恐惧和个人生活的安宁。"
+      }
+    ],
+    "caveat": "古代伦理论述并非现代社会契约制度的方案。"
+  },
+  {
+    "id": "seneca",
+    "name": "塞涅卡",
+    "en": "Seneca",
+    "region": "古典地中海",
+    "period": "公元1世纪",
+    "work": "《论仁慈》《道德书简》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2024/entries/seneca/"
+    },
+    "claims": [
+      {
+        "axis": "d34",
+        "summary": "《论仁慈》考察统治者克制惩罚的德性。"
+      },
+      {
+        "axis": "d85",
+        "summary": "斯多葛伦理重视德性和理性自我约束。"
+      }
+    ],
+    "caveat": "罗马帝制下的君主伦理不等于现代刑事司法政策。"
+  },
+  {
+    "id": "marcus-aurelius",
+    "name": "马可·奥勒留",
+    "en": "Marcus Aurelius",
+    "region": "古典地中海",
+    "period": "公元2世纪",
+    "work": "《沉思录》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/sum2025/entries/stoicism/"
+    },
+    "claims": [
+      {
+        "axis": "d81",
+        "summary": "从斯多葛思想讨论共同人性与社会角色责任。"
+      },
+      {
+        "axis": "d85",
+        "summary": "强调在个人生活和职责中践行德性。"
+      }
+    ],
+    "caveat": "个人伦理反省不等于全部执政实践。"
+  },
+  {
+    "id": "marsilius",
+    "name": "帕多瓦的马西利乌斯",
+    "en": "Marsilius of Padua",
+    "region": "古代晚期与中世纪欧洲",
+    "period": "14世纪",
+    "work": "《和平的保卫者》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/marsilius-padua/"
+    },
+    "claims": [
+      {
+        "axis": "d21",
+        "summary": "讨论公民共同体及立法权的制度基础。"
+      },
+      {
+        "axis": "d42",
+        "summary": "批判教会独立于世俗权威的强制权。"
+      }
+    ],
+    "caveat": "中世纪城市政治不同于现代普选和政教关系制度。"
+  },
+  {
+    "id": "bodin",
+    "name": "让·博丹",
+    "en": "Jean Bodin",
+    "region": "欧洲近现代",
+    "period": "16世纪",
+    "work": "《国家六论》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/bodin/"
+    },
+    "claims": [
+      {
+        "axis": "d22",
+        "summary": "以最高且持续的主权解释国家权威。"
+      },
+      {
+        "axis": "d55",
+        "summary": "讨论政治共同体主权及其法律基础。"
+      }
+    ],
+    "caveat": "主权论不等于现代行政权不受任何约束。"
+  },
+  {
+    "id": "pufendorf",
+    "name": "塞缪尔·普芬道夫",
+    "en": "Samuel Pufendorf",
+    "region": "欧洲近现代",
+    "period": "17世纪",
+    "work": "《自然法与万民法》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2024/entries/pufendorf-moral/"
+    },
+    "claims": [
+      {
+        "axis": "d35",
+        "summary": "以自然法和义务论解释政治秩序的规范基础。"
+      },
+      {
+        "axis": "d81",
+        "summary": "以社会性讨论人与人之间的道德义务。"
+      }
+    ],
+    "caveat": "自然法论证不直接对应现代程序制度的所有细节。"
+  },
+  {
+    "id": "condorcet",
+    "name": "孔多塞",
+    "en": "Marquis de Condorcet",
+    "region": "欧洲近现代",
+    "period": "18世纪",
+    "work": "《人类精神进步史表纲要》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/histfem-condorcet/"
+    },
+    "claims": [
+      {
+        "axis": "d44",
+        "summary": "论证女性获得公民权利的正当性。"
+      },
+      {
+        "axis": "d21",
+        "summary": "研究公共决策与集体判断的条件。"
+      }
+    ],
+    "caveat": "历史进步论和投票理论是不同层次的论证。"
+  },
+  {
+    "id": "humboldt",
+    "name": "威廉·冯·洪堡",
+    "en": "Wilhelm von Humboldt",
+    "region": "欧洲近现代",
+    "period": "18世纪末至19世纪初",
+    "work": "《论国家作用的界限》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wilhelm-humboldt/"
+    },
+    "claims": [
+      {
+        "axis": "d24",
+        "summary": "讨论国家活动范围与个体发展的关系。"
+      },
+      {
+        "axis": "d45",
+        "summary": "重视自主发展及教育中的学术自由。"
+      }
+    ],
+    "caveat": "教育改革与国家职能论具有普鲁士历史背景。"
+  },
+  {
+    "id": "dewey",
+    "name": "约翰·杜威",
+    "en": "John Dewey",
+    "region": "北美政治思想",
+    "period": "20世纪",
+    "work": "《民主主义与教育》《公众及其问题》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/dewey-political/"
+    },
+    "claims": [
+      {
+        "axis": "d21",
+        "summary": "将民主与公共沟通、共同解决社会问题联系起来。"
+      },
+      {
+        "axis": "d45",
+        "summary": "把教育与经验、探究和民主生活联系起来。"
+      }
+    ],
+    "caveat": "实用主义民主理论不是固定政策组合。"
+  },
+  {
+    "id": "nietzsche",
+    "name": "弗里德里希·尼采",
+    "en": "Friedrich Nietzsche",
+    "region": "欧洲近现代",
+    "period": "19世纪末",
+    "work": "《善恶的彼岸》《道德谱系》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/fall2024/entries/nietzsche-moral-political/"
+    },
+    "claims": [
+      {
+        "axis": "d83",
+        "summary": "质疑平等主义道德的价值前提。"
+      },
+      {
+        "axis": "d85",
+        "summary": "考察道德价值形成及其历史谱系。"
+      }
+    ],
+    "caveat": "是否存在系统的尼采政治哲学仍有争论，不由伦理批判推定政治制度。"
+  },
+  {
+    "id": "rothbard",
+    "name": "默里·罗斯巴德",
+    "en": "Murray Rothbard",
+    "region": "北美政治思想",
+    "period": "20世纪",
+    "work": "《为了新的自由》《自由的伦理》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/libertarianism/"
+    },
+    "claims": [
+      {
+        "axis": "d11",
+        "summary": "以自我所有和私人财产权论证自由意志主义。"
+      },
+      {
+        "axis": "d24",
+        "summary": "从无政府资本主义立场反对国家强制性职能。"
+      }
+    ],
+    "caveat": "该理论不代表全部自由意志主义。"
+  },
+  {
+    "id": "ostrom",
+    "name": "埃莉诺·奥斯特罗姆",
+    "en": "Elinor Ostrom",
+    "region": "北美政治思想",
+    "period": "20世纪后期至21世纪",
+    "work": "《公共事物的治理之道》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/game-ethics/"
+    },
+    "claims": [
+      {
+        "axis": "d23",
+        "summary": "研究资源使用者在地方制度中自组织的条件。"
+      },
+      {
+        "axis": "d12",
+        "summary": "考察公共池资源治理中规则、合作及其他制度选择。"
+      }
+    ],
+    "caveat": "经验研究不等于所有资源均应采取地方自治。"
+  },
+  {
+    "id": "kang-youwei",
+    "name": "康有为",
+    "en": "Kang Youwei",
+    "region": "中国近现代",
+    "period": "晚清至民国",
+    "work": "《大同书》《应诏统筹全局折》",
+    "source": {
+      "title": "Columbia University · Asia for Educators",
+      "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-kang-youwei-comprehensive.htm"
+    },
+    "claims": [
+      {
+        "axis": "d84",
+        "summary": "晚清奏议提出以制度改革回应国家危机。"
+      },
+      {
+        "axis": "d45",
+        "summary": "改革论述将教育和人才培养与治理联系起来。"
+      }
+    ],
+    "caveat": "晚清改革、后期政治活动和大同理想应分开讨论。"
+  },
+  {
+    "id": "hu-shi",
+    "name": "胡适",
+    "en": "Hu Shi",
+    "region": "中国近现代",
+    "period": "20世纪",
+    "work": "《中国哲学史大纲》《多研究些问题，少谈些主义》",
+    "source": {
+      "title": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/modern-chinese-philosophy/"
+    },
+    "claims": [
+      {
+        "axis": "d45",
+        "summary": "以实验主义和科学方法反思传统知识。"
+      },
+      {
+        "axis": "d84",
+        "summary": "强调具体问题的调查与经验检验。"
+      }
+    ],
+    "caveat": "方法论主张不能推出全部经济和政治立场。"
+  },
+  {
+    "id": "chen-duxiu",
+    "name": "陈独秀",
+    "en": "Chen Duxiu",
+    "region": "中国近现代",
+    "period": "20世纪前期",
+    "work": "《敬告青年》《新青年》相关论述",
+    "source": {
+      "title": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/modern-chinese-philosophy/"
+    },
+    "claims": [
+      {
+        "axis": "d41",
+        "summary": "新文化运动时期批判旧礼教和传统权威。"
+      },
+      {
+        "axis": "d21",
+        "summary": "讨论民主及社会政治转型问题。"
+      }
+    ],
+    "caveat": "新文化运动、马克思主义及后期思想需分期讨论。"
+  },
+  {
+    "id": "yan-fu",
+    "name": "严复",
+    "en": "Yan Fu",
+    "region": "中国近现代",
+    "period": "晚清至民国",
+    "work": "《天演论》（译述）《群己权界论》（译著）",
+    "source": {
+      "title": "Columbia University Press",
+      "url": "https://cup.columbia.edu/book/the-meaning-of-freedom/9789629962784/"
+    },
+    "claims": [
+      {
+        "axis": "d81",
+        "summary": "以翻译和阐释西方自由论讨论个人与群体的关系。"
+      },
+      {
+        "axis": "d41",
+        "summary": "在近代中国社会变迁背景下讨论传统与新思想。"
+      }
+    ],
+    "caveat": "翻译语境使其立场不能直接等同于原作者。"
+  },
+  {
+    "id": "mao-zedong",
+    "name": "毛泽东",
+    "en": "Mao Zedong",
+    "region": "中国近现代",
+    "period": "20世纪",
+    "work": "《新民主主义论》《论人民民主专政》",
+    "source": {
+      "title": "国务院新闻办公室英文资料",
+      "url": "https://english.scio.gov.cn/m/featured/chinakeywords/2022-07/13/content_78321970.htm"
+    },
+    "claims": [
+      {
+        "axis": "d84",
+        "summary": "新民主主义论述讨论中国革命与制度转型的阶段目标。"
+      },
+      {
+        "axis": "d22",
+        "summary": "相关政治论述讨论革命阶级联盟及民主集中制。"
+      }
+    ],
+    "caveat": "档案限定理论文本，不替代对执政实践、政治运动和严重历史后果的独立研究；来源为官方介绍。"
+  },
+  {
+    "id": "kautilya",
+    "name": "考底利耶",
+    "en": "Kautilya",
+    "region": "南亚思想",
+    "period": "约公元前4至3世纪",
+    "work": "《政事论》",
+    "source": {
+      "title": "Oxford University Press",
+      "url": "https://learninglink.oup.com/access/content/ramgotra-choat1e-resources/ramgotra-choat1e-key-thinker-kautilya"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "讨论国家治理、秩序和统治者责任。"
+      },
+      {
+        "axis": "d61",
+        "summary": "分析国家间关系、外交与政治利益。"
+      }
+    ],
+    "caveat": "文本形成及作者归属有争议，古印度王政不同于现代国家制度。"
+  },
+  {
+    "id": "diderot",
+    "name": "德尼·狄德罗",
+    "en": "Denis Diderot",
+    "region": "欧洲近现代",
+    "period": "18世纪",
+    "work": "《百科全书》相关条目、《布干维尔游记补遗》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/diderot/"
+    },
+    "claims": [
+      {
+        "axis": "d22",
+        "summary": "批判以天然等级秩序论证政治权威。"
+      },
+      {
+        "axis": "d12",
+        "summary": "探讨商业活动与社会政治变化的联系。"
+      }
+    ],
+    "caveat": "不同作品的论证语境并不完全相同。"
+  },
+  {
+    "id": "godwin",
+    "name": "威廉·戈德温",
+    "en": "William Godwin",
+    "region": "欧洲近现代",
+    "period": "18世纪末至19世纪初",
+    "work": "《政治正义论》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/godwin/"
+    },
+    "claims": [
+      {
+        "axis": "d24",
+        "summary": "批判强制性制度对个人判断和社会生活的限制。"
+      },
+      {
+        "axis": "d86",
+        "summary": "重视教育与社会环境对道德行为的影响。"
+      }
+    ],
+    "caveat": "早期无政府主义思想不等于现代各流派。"
+  },
+  {
+    "id": "thomas-more",
+    "name": "托马斯·莫尔",
+    "en": "Thomas More",
+    "region": "欧洲近现代",
+    "period": "16世纪",
+    "work": "《乌托邦》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/thomas-more/"
+    },
+    "claims": [
+      {
+        "axis": "d11",
+        "summary": "通过虚构共同体考察共有财产和社会制度。"
+      },
+      {
+        "axis": "d85",
+        "summary": "以对话和讽刺形式探讨政治正义。"
+      }
+    ],
+    "caveat": "虚构作品中的制度并非都可视为作者赞同的方案。"
+  },
+  {
+    "id": "goldman",
+    "name": "艾玛·戈德曼",
+    "en": "Emma Goldman",
+    "region": "北美政治思想",
+    "period": "19世纪末至20世纪前期",
+    "work": "《无政府主义及其他论文》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/feminism-ethics/"
+    },
+    "claims": [
+      {
+        "axis": "d24",
+        "summary": "从无政府主义立场批判国家及其他强制性权威。"
+      },
+      {
+        "axis": "d44",
+        "summary": "讨论女性自由和传统性别角色之间的冲突。"
+      }
+    ],
+    "caveat": "其无政府主义和女性解放论不能简化成现代单项政策。"
   }
 ];
 
@@ -6845,6 +7466,7 @@ Object.assign(english,{"文艺复兴与明代":"Renaissance and Ming period","�
 Object.assign(english,{"北美政治思想":"North American political thought","商鞅":"Shang Yang","王安石":"Wang Anshi","大卫·休谟":"David Hume","托马斯·潘恩":"Thomas Paine","托马斯·杰斐逊":"Thomas Jefferson","圣西门":"Henri de Saint-Simon","夏尔·傅立叶":"Charles Fourier","罗伯特·欧文":"Robert Owen","安东尼奥·葛兰西":"Antonio Gramsci","卡尔·施米特":"Carl Schmitt","迈克尔·奥克肖特":"Michael Oakeshott","阿马蒂亚·森":"Amartya Sen"});
 Object.assign(english,{"人物研究资料（非肖像来源）":"Biographical reference (not a portrait source)","历史图像参考":"Historical image reference"});
 Object.assign(english,{"全部人物文献对照":"All thinker literature comparisons","按人物阅读文献观点与自己的有效维度结果。三议题参考模型参与既有排名，限定方向模型仅逐项对照，其他档案不推断人物方向。":"Read documented views alongside your observed scores. Three-issue references are ranked under existing rules; limited directions are compared issue by issue; other dossiers make no inference about the thinker’s direction.","搜索对照人物":"Search comparison thinkers","人物参考类型":"Thinker reference type","选择对照人物":"Select thinker","三议题参考模型":"Three-issue reference","限定方向对照":"Limited directional reference","文献背景对照":"Literature context","不推定人物方向":"No direction inferred","限定方向对照（不参与排名）":"Limited reference (not ranked)","仅并列展示文献观点与相关维度的本人回答，不推定人物方向，不参与排序。":"Literature and personal scores are displayed side by side without inferring direction or ranking."});
+Object.assign(english,{"顾炎武":"Gu Yanwu","王夫之":"Wang Fuzhi","陈亮":"Chen Liang","叶适":"Ye Shi","苏格拉底":"Socrates","伊壁鸠鲁":"Epicurus","塞涅卡":"Seneca","马可·奥勒留":"Marcus Aurelius","帕多瓦的马西利乌斯":"Marsilius of Padua","让·博丹":"Jean Bodin","塞缪尔·普芬道夫":"Samuel Pufendorf","孔多塞":"Marquis de Condorcet","威廉·冯·洪堡":"Wilhelm von Humboldt","约翰·杜威":"John Dewey","弗里德里希·尼采":"Friedrich Nietzsche","默里·罗斯巴德":"Murray Rothbard","埃莉诺·奥斯特罗姆":"Elinor Ostrom","康有为":"Kang Youwei","胡适":"Hu Shi","陈独秀":"Chen Duxiu","严复":"Yan Fu","毛泽东":"Mao Zedong","考底利耶":"Kautilya","德尼·狄德罗":"Denis Diderot","威廉·戈德温":"William Godwin","托马斯·莫尔":"Thomas More","艾玛·戈德曼":"Emma Goldman"});
 export function translate(value,locale="zh-CN"){
  if(typeof value!=="string"||locale==="zh-CN")return value;
  if(locale==="zh-TW"&&Object.hasOwn(uiHant,value))return uiHant[value];
@@ -12975,6 +13597,1346 @@ Object.assign(portraitArt,{
     "ref": "https://commons.wikimedia.org/wiki/Category:Amartya_Sen",
     "referenceKind": "image-context",
     "note": "原创示意插画：高额、眼镜、学者外套。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  }
+});
+Object.assign(portraitArt,{
+  "gu-yanwu": {
+    "bg": "#a9b4a5",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4f5c53",
+    "lapel": "#777a70",
+    "hair": "#5a4c40",
+    "light": "#b7ad96",
+    "face": "21,12 39,12 44,23 42,36 36,44 26,43 19,35 17,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "14,19 16,8 23,5 40,5 49,10 48,19 42,20 20,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ],
+      [
+        "h",
+        "21,31 27,35 33,33 39,35 43,31 41,45 35,59 30,62 24,51"
+      ],
+      [
+        "l",
+        "27,41 31,44 32,57 29,53"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/spr2022/entries/qing-philosophy/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "wang-fuzhi": {
+    "bg": "#b4ac96",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#665444",
+    "lapel": "#777a70",
+    "hair": "#76756d",
+    "light": "#b7ad96",
+    "face": "22,13 40,13 45,23 43,36 36,44 27,43 20,35 18,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "14,19 16,8 23,5 40,5 49,10 48,19 42,20 20,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ],
+      [
+        "h",
+        "21,31 27,35 33,33 39,35 43,31 41,45 35,59 30,62 24,51"
+      ],
+      [
+        "l",
+        "27,41 31,44 32,57 29,53"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/spr2022/entries/qing-philosophy/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "chen-liang": {
+    "bg": "#a5afb4",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#424d59",
+    "lapel": "#777a70",
+    "hair": "#3e3834",
+    "light": "#b7ad96",
+    "face": "23,14 41,14 46,23 44,36 36,44 28,43 21,35 19,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "14,19 16,8 23,5 40,5 49,10 48,19 42,20 20,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ],
+      [
+        "h",
+        "21,33 27,36 32,34 38,36 43,32 42,45 36,52 30,54 24,48"
+      ],
+      [
+        "l",
+        "27,40 31,42 32,49 29,47"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/spr2025/entries/chinese-social-political/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "ye-shi": {
+    "bg": "#b4a6a0",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#575163",
+    "lapel": "#777a70",
+    "hair": "#9c9280",
+    "light": "#b7ad96",
+    "face": "21,15 39,15 44,23 42,36 36,44 29,43 19,35 17,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "14,19 16,8 23,5 40,5 49,10 48,19 42,20 20,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ],
+      [
+        "h",
+        "21,31 27,35 33,33 39,35 43,31 41,45 35,59 30,62 24,51"
+      ],
+      [
+        "l",
+        "27,41 31,44 32,57 29,53"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/spr2025/entries/chinese-social-political/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "socrates": {
+    "bg": "#aab2a9",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#696250",
+    "lapel": "#777a70",
+    "hair": "#625f58",
+    "light": "#b7ad96",
+    "face": "22,12 40,12 45,23 43,36 36,44 26,43 20,35 18,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "17,26 20,25 22,35 19,40 17,34"
+      ],
+      [
+        "h",
+        "43,25 46,27 46,36 42,39 42,30"
+      ],
+      [
+        "h",
+        "21,33 27,36 32,34 38,36 43,32 42,45 36,52 30,54 24,48"
+      ],
+      [
+        "l",
+        "27,40 31,42 32,49 29,47"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/socrates/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "epicurus": {
+    "bg": "#b9afa0",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#48565a",
+    "lapel": "#777a70",
+    "hair": "#5a4c40",
+    "light": "#b7ad96",
+    "face": "23,13 41,13 46,23 44,36 36,44 27,43 21,35 19,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "15,24 15,14 21,8 28,7 33,9 40,6 48,12 51,21 47,28 42,20 35,16 28,18 22,21 20,30"
+      ],
+      [
+        "l",
+        "21,12 27,9 31,13 24,16"
+      ],
+      [
+        "h",
+        "21,33 27,36 32,34 38,36 43,32 42,45 36,52 30,54 24,48"
+      ],
+      [
+        "l",
+        "27,40 31,42 32,49 29,47"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/epicurus/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "seneca": {
+    "bg": "#a6b5b3",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4f5c53",
+    "lapel": "#777a70",
+    "hair": "#76756d",
+    "light": "#b7ad96",
+    "face": "21,14 39,14 44,23 42,36 36,44 28,43 19,35 17,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "17,23 18,13 25,9 25,16 22,24 22,33 18,33"
+      ],
+      [
+        "h",
+        "39,10 46,13 49,22 46,33 42,33 42,24"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/spr2024/entries/seneca/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "marcus-aurelius": {
+    "bg": "#b6b5a4",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#665444",
+    "lapel": "#777a70",
+    "hair": "#3e3834",
+    "light": "#b7ad96",
+    "face": "22,15 40,15 45,23 43,36 36,44 29,43 20,35 18,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "15,24 15,14 21,8 28,7 33,9 40,6 48,12 51,21 47,28 42,20 35,16 28,18 22,21 20,30"
+      ],
+      [
+        "l",
+        "21,12 27,9 31,13 24,16"
+      ],
+      [
+        "h",
+        "21,33 27,36 32,34 38,36 43,32 42,45 36,52 30,54 24,48"
+      ],
+      [
+        "l",
+        "27,40 31,42 32,49 29,47"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/sum2025/entries/stoicism/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "marsilius": {
+    "bg": "#a8a5b3",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#424d59",
+    "lapel": "#777a70",
+    "hair": "#9c9280",
+    "light": "#b7ad96",
+    "face": "23,12 41,12 46,23 44,36 36,44 26,43 21,35 19,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "14,19 16,8 23,5 40,5 49,10 48,19 42,20 20,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/marsilius-padua/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "bodin": {
+    "bg": "#a9b4a5",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#575163",
+    "lapel": "#777a70",
+    "hair": "#625f58",
+    "light": "#b7ad96",
+    "face": "21,13 39,13 44,23 42,36 36,44 27,43 19,35 17,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "16,24 18,14 25,8 35,7 43,11 48,19 46,26 41,19 35,15 27,17 22,23"
+      ],
+      [
+        "l",
+        "23,13 30,9 39,12 36,15 29,14"
+      ],
+      [
+        "h",
+        "21,33 27,36 32,34 38,36 43,32 42,45 36,52 30,54 24,48"
+      ],
+      [
+        "l",
+        "27,40 31,42 32,49 29,47"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/bodin/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "pufendorf": {
+    "bg": "#b4ac96",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#696250",
+    "lapel": "#777a70",
+    "hair": "#5a4c40",
+    "light": "#b7ad96",
+    "face": "22,14 40,14 45,23 43,36 36,44 28,43 20,35 18,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "12,20 15,10 24,6 39,7 48,13 52,24 50,39 53,48 45,53 39,43 22,43 15,51 10,44 15,32 18,22 25,16 37,15 44,22 47,34 46,18 38,12 27,12 21,15"
+      ],
+      [
+        "h",
+        "23,34 30,32 33,33 36,32 42,34 40,37 33,36 26,37"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/spr2024/entries/pufendorf-moral/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "condorcet": {
+    "bg": "#a5afb4",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#48565a",
+    "lapel": "#777a70",
+    "hair": "#76756d",
+    "light": "#b7ad96",
+    "face": "23,15 41,15 46,23 44,36 36,44 29,43 21,35 19,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "12,20 15,10 24,6 39,7 48,13 52,24 50,39 53,48 45,53 39,43 22,43 15,51 10,44 15,32 18,22 25,16 37,15 44,22 47,34 46,18 38,12 27,12 21,15"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/histfem-condorcet/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "humboldt": {
+    "bg": "#b4a6a0",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4f5c53",
+    "lapel": "#777a70",
+    "hair": "#3e3834",
+    "light": "#b7ad96",
+    "face": "21,12 39,12 44,23 42,36 36,44 26,43 19,35 17,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "16,24 18,14 25,8 35,7 43,11 48,19 46,26 41,19 35,15 27,17 22,23"
+      ],
+      [
+        "l",
+        "23,13 30,9 39,12 36,15 29,14"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/wilhelm-humboldt/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "dewey": {
+    "bg": "#aab2a9",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#665444",
+    "lapel": "#777a70",
+    "hair": "#9c9280",
+    "light": "#b7ad96",
+    "face": "22,13 40,13 45,23 43,36 36,44 27,43 20,35 18,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "17,23 18,13 25,9 25,16 22,24 22,33 18,33"
+      ],
+      [
+        "h",
+        "39,10 46,13 49,22 46,33 42,33 42,24"
+      ],
+      [
+        "g",
+        "21,24 31,24 31,31 22,31"
+      ],
+      [
+        "g",
+        "34,24 44,24 43,31 34,31"
+      ],
+      [
+        "g",
+        "31,26 34,26"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/dewey-political/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "nietzsche": {
+    "bg": "#b9afa0",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#424d59",
+    "lapel": "#777a70",
+    "hair": "#625f58",
+    "light": "#b7ad96",
+    "face": "23,14 41,14 46,23 44,36 36,44 28,43 21,35 19,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "16,24 18,14 25,8 35,7 43,11 48,19 46,26 41,19 35,15 27,17 22,23"
+      ],
+      [
+        "l",
+        "23,13 30,9 39,12 36,15 29,14"
+      ],
+      [
+        "h",
+        "23,34 30,32 33,33 36,32 42,34 40,37 33,36 26,37"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/fall2024/entries/nietzsche-moral-political/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "rothbard": {
+    "bg": "#a6b5b3",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#575163",
+    "lapel": "#777a70",
+    "hair": "#5a4c40",
+    "light": "#b7ad96",
+    "face": "21,15 39,15 44,23 42,36 36,44 29,43 19,35 17,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "16,24 18,14 25,8 35,7 43,11 48,19 46,26 41,19 35,15 27,17 22,23"
+      ],
+      [
+        "l",
+        "23,13 30,9 39,12 36,15 29,14"
+      ],
+      [
+        "g",
+        "21,24 31,24 31,31 22,31"
+      ],
+      [
+        "g",
+        "34,24 44,24 43,31 34,31"
+      ],
+      [
+        "g",
+        "31,26 34,26"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/libertarianism/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "ostrom": {
+    "bg": "#b6b5a4",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#696250",
+    "lapel": "#777a70",
+    "hair": "#76756d",
+    "light": "#b7ad96",
+    "face": "22,12 40,12 45,23 43,36 36,44 26,43 20,35 18,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "12,22 15,11 23,5 39,5 48,11 51,23 49,42 43,47 40,38 43,25 39,18 30,16 24,20 22,32 19,43 13,39"
+      ],
+      [
+        "l",
+        "23,12 31,9 39,12 41,16 30,14 22,18"
+      ],
+      [
+        "g",
+        "21,24 31,24 31,31 22,31"
+      ],
+      [
+        "g",
+        "34,24 44,24 43,31 34,31"
+      ],
+      [
+        "g",
+        "31,26 34,26"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/game-ethics/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "kang-youwei": {
+    "bg": "#a8a5b3",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#48565a",
+    "lapel": "#777a70",
+    "hair": "#3e3834",
+    "light": "#b7ad96",
+    "face": "23,13 41,13 46,23 44,36 36,44 27,43 21,35 19,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "14,19 16,8 23,5 40,5 49,10 48,19 42,20 20,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ],
+      [
+        "h",
+        "21,31 27,35 33,33 39,35 43,31 41,45 35,59 30,62 24,51"
+      ],
+      [
+        "l",
+        "27,41 31,44 32,57 29,53"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-kang-youwei-comprehensive.htm",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "hu-shi": {
+    "bg": "#a9b4a5",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4f5c53",
+    "lapel": "#777a70",
+    "hair": "#9c9280",
+    "light": "#b7ad96",
+    "face": "21,14 39,14 44,23 42,36 36,44 28,43 19,35 17,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "16,24 18,14 25,8 35,7 43,11 48,19 46,26 41,19 35,15 27,17 22,23"
+      ],
+      [
+        "l",
+        "23,13 30,9 39,12 36,15 29,14"
+      ],
+      [
+        "g",
+        "21,24 31,24 31,31 22,31"
+      ],
+      [
+        "g",
+        "34,24 44,24 43,31 34,31"
+      ],
+      [
+        "g",
+        "31,26 34,26"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://iep.utm.edu/modern-chinese-philosophy/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "chen-duxiu": {
+    "bg": "#b4ac96",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#665444",
+    "lapel": "#777a70",
+    "hair": "#625f58",
+    "light": "#b7ad96",
+    "face": "22,15 40,15 45,23 43,36 36,44 29,43 20,35 18,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "17,23 18,13 25,9 25,16 22,24 22,33 18,33"
+      ],
+      [
+        "h",
+        "39,10 46,13 49,22 46,33 42,33 42,24"
+      ],
+      [
+        "h",
+        "23,34 30,32 33,33 36,32 42,34 40,37 33,36 26,37"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://iep.utm.edu/modern-chinese-philosophy/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "yan-fu": {
+    "bg": "#a5afb4",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#424d59",
+    "lapel": "#777a70",
+    "hair": "#5a4c40",
+    "light": "#b7ad96",
+    "face": "23,12 41,12 46,23 44,36 36,44 26,43 21,35 19,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "14,19 16,8 23,5 40,5 49,10 48,19 42,20 20,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ],
+      [
+        "h",
+        "23,34 30,32 33,33 36,32 42,34 40,37 33,36 26,37"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://cup.columbia.edu/book/the-meaning-of-freedom/9789629962784/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "mao-zedong": {
+    "bg": "#b4a6a0",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#575163",
+    "lapel": "#777a70",
+    "hair": "#76756d",
+    "light": "#b7ad96",
+    "face": "21,13 39,13 44,23 42,36 36,44 27,43 19,35 17,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "16,24 18,14 25,8 35,7 43,11 48,19 46,26 41,19 35,15 27,17 22,23"
+      ],
+      [
+        "l",
+        "23,13 30,9 39,12 36,15 29,14"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://english.scio.gov.cn/m/featured/chinakeywords/2022-07/13/content_78321970.htm",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "kautilya": {
+    "bg": "#aab2a9",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#696250",
+    "lapel": "#777a70",
+    "hair": "#3e3834",
+    "light": "#b7ad96",
+    "face": "22,14 40,14 45,23 43,36 36,44 28,43 20,35 18,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "13,22 14,12 21,7 37,5 47,9 51,17 48,23 40,19 28,20 19,24"
+      ],
+      [
+        "l",
+        "17,14 25,9 39,8 47,14 45,17 35,13 25,15 20,19"
+      ],
+      [
+        "h",
+        "21,33 27,36 32,34 38,36 43,32 42,45 36,52 30,54 24,48"
+      ],
+      [
+        "l",
+        "27,40 31,42 32,49 29,47"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://learninglink.oup.com/access/content/ramgotra-choat1e-resources/ramgotra-choat1e-key-thinker-kautilya",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "diderot": {
+    "bg": "#b9afa0",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#48565a",
+    "lapel": "#777a70",
+    "hair": "#9c9280",
+    "light": "#b7ad96",
+    "face": "23,15 41,15 46,23 44,36 36,44 29,43 21,35 19,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "12,20 15,10 24,6 39,7 48,13 52,24 50,39 53,48 45,53 39,43 22,43 15,51 10,44 15,32 18,22 25,16 37,15 44,22 47,34 46,18 38,12 27,12 21,15"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/diderot/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "godwin": {
+    "bg": "#a6b5b3",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4f5c53",
+    "lapel": "#777a70",
+    "hair": "#625f58",
+    "light": "#b7ad96",
+    "face": "21,12 39,12 44,23 42,36 36,44 26,43 19,35 17,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "16,24 18,14 25,8 35,7 43,11 48,19 46,26 41,19 35,15 27,17 22,23"
+      ],
+      [
+        "l",
+        "23,13 30,9 39,12 36,15 29,14"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/godwin/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "thomas-more": {
+    "bg": "#b6b5a4",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#665444",
+    "lapel": "#777a70",
+    "hair": "#5a4c40",
+    "light": "#b7ad96",
+    "face": "22,13 40,13 45,23 43,36 36,44 27,43 20,35 18,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "14,19 16,8 23,5 40,5 49,10 48,19 42,20 20,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ]
+    ],
+    "eyes": [
+      26,
+      27,
+      37,
+      28
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/thomas-more/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
+    "ancient": true
+  },
+  "goldman": {
+    "bg": "#a8a5b3",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#424d59",
+    "lapel": "#777a70",
+    "hair": "#76756d",
+    "light": "#b7ad96",
+    "face": "23,14 41,14 46,23 44,36 36,44 28,43 21,35 19,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "12,22 15,11 23,5 39,5 48,11 51,23 49,42 43,47 40,38 43,25 39,18 30,16 24,20 22,32 19,43 13,39"
+      ],
+      [
+        "l",
+        "23,12 31,9 39,12 41,16 30,14 22,18"
+      ],
+      [
+        "g",
+        "21,24 31,24 31,31 22,31"
+      ],
+      [
+        "g",
+        "34,24 44,24 43,31 34,31"
+      ],
+      [
+        "g",
+        "31,26 34,26"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/feminism-ethics/",
+    "referenceKind": "dossier-context",
+    "note": "原创人物示意插画；采用统一像素画风及时代服饰意象，未经历史肖像视觉比对，不保证真实容貌。链接为人物研究背景，不是肖像来源。",
     "ancient": true
   }
 });

@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.37.0 — 2026-12-11
+- Add 27 sourced educational dossiers, 54 original literature summaries, 27 explicitly interpretive avatars and timeline entries. All 100 dossiers are available in the knowledge index and result comparisons. Preserve ranked and limited model counts (24 and 8); 68 contextual entries have no inferred direction.
+- Update full-coverage browser and engine tests, source and portrait documentation.
+
 ## v0.36.0 — 2026-12-11
 - Cover all 73 historical dossiers in a searchable literature comparison panel, including specialist tests. Keep 24 ranked three-anchor references, add eight limited directional references, and expose 41 contextual dossiers without assigned positions.
 - Distinguish missing, neutral, opposing, aligned and descriptive evidence; add complete issue-level JSON export, tier filters and regression coverage. No rank, question or score changes.

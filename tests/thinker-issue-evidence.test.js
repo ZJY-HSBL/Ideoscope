@@ -4,7 +4,7 @@ import {people,dimensions,thinkerProfiles,limitedThinkerProfiles} from "../data.
 import {thinkerIssueEvidence,compareThinkers} from "../engine.js";
 test("all dossiers are indexed with explicit evidence tiers",()=>{
  const out=thinkerIssueEvidence([],people,thinkerProfiles,limitedThinkerProfiles);
- assert.equal(out.length,73);assert.deepEqual(Object.fromEntries(["ranked","limited","context"].map(t=>[t,out.filter(x=>x.tier===t).length])),{ranked:24,limited:8,context:41});
+ assert.equal(out.length,100);assert.deepEqual(Object.fromEntries(["ranked","limited","context"].map(t=>[t,out.filter(x=>x.tier===t).length])),{ranked:24,limited:8,context:68});
  const ids=new Set(dimensions.map(d=>d.id));for(const p of out){assert.ok(p.rows.length>=2);assert.ok(p.rows.every(r=>ids.has(r.axis)&&r.score===null&&r.status==="missing"));assert.ok(!Object.hasOwn(p,"agreement")&&!Object.hasOwn(p,"rank"));if(p.tier==="context")assert.ok(p.rows.every(r=>r.direction===null))}
  for(const p of limitedThinkerProfiles){assert.ok(p.anchors.length>=1&&p.anchors.length<=2);assert.ok(!thinkerProfiles.some(x=>x.id===p.id));assert.ok(p.source.url.startsWith("https://"));assert.equal(new Set(p.anchors.map(a=>a.axis)).size,p.anchors.length);assert.ok(p.anchors.every(a=>[-1,1].includes(a.direction)&&a.note&&ids.has(a.axis)))}
 });

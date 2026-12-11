@@ -97,3 +97,37 @@
 | 米哈伊尔·巴枯宁 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/anarchism/) | d24 |
 | 约翰·梅纳德·凯恩斯 | [IMF — What Is Keynesian Economics?](https://www.imf.org/external/pubs/ft/fandd/2014/09/basics.htm) | d16 |
 | 米尔顿·弗里德曼 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/capitalism/) | d11 / d12 |
+
+## v0.37.0
+
+100位人物、200条议题摘要；新增27位均纳入文献背景对照，不推定人物方向。通过公开检索定位研究资料入口，摘要为编辑概述，不表示已逐篇深入校勘；毛泽东条目使用注明性质的官方资料，文本观点不能替代历史实践研究。
+
+| 人物 | 来源 |
+|---|---|
+| 顾炎武 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/spr2022/entries/qing-philosophy/) |
+| 王夫之 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/spr2022/entries/qing-philosophy/) |
+| 陈亮 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/spr2025/entries/chinese-social-political/) |
+| 叶适 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/spr2025/entries/chinese-social-political/) |
+| 苏格拉底 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/socrates/) |
+| 伊壁鸠鲁 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/epicurus/) |
+| 塞涅卡 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/spr2024/entries/seneca/) |
+| 马可·奥勒留 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/sum2025/entries/stoicism/) |
+| 帕多瓦的马西利乌斯 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/marsilius-padua/) |
+| 让·博丹 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/bodin/) |
+| 塞缪尔·普芬道夫 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/spr2024/entries/pufendorf-moral/) |
+| 孔多塞 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/histfem-condorcet/) |
+| 威廉·冯·洪堡 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/wilhelm-humboldt/) |
+| 约翰·杜威 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/dewey-political/) |
+| 弗里德里希·尼采 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/fall2024/entries/nietzsche-moral-political/) |
+| 默里·罗斯巴德 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/libertarianism/) |
+| 埃莉诺·奥斯特罗姆 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/game-ethics/) |
+| 康有为 | [Columbia University · Asia for Educators](https://afe.easia.columbia.edu/main_pop/ps/ps_china-kang-youwei-comprehensive.htm) |
+| 胡适 | [Internet Encyclopedia of Philosophy](https://iep.utm.edu/modern-chinese-philosophy/) |
+| 陈独秀 | [Internet Encyclopedia of Philosophy](https://iep.utm.edu/modern-chinese-philosophy/) |
+| 严复 | [Columbia University Press](https://cup.columbia.edu/book/the-meaning-of-freedom/9789629962784/) |
+| 毛泽东 | [国务院新闻办公室英文资料](https://english.scio.gov.cn/m/featured/chinakeywords/2022-07/13/content_78321970.htm) |
+| 考底利耶 | [Oxford University Press](https://learninglink.oup.com/access/content/ramgotra-choat1e-resources/ramgotra-choat1e-key-thinker-kautilya) |
+| 德尼·狄德罗 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/diderot/) |
+| 威廉·戈德温 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/godwin/) |
+| 托马斯·莫尔 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/thomas-more/) |
+| 艾玛·戈德曼 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/feminism-ethics/) |

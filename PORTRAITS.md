@@ -46,3 +46,7 @@ v0.35.0：73位档案均有本地64×64原创像素插画。采用整数像素�
 | 卡尔·施米特 | 人物研究背景（非肖像来源） | https://plato.stanford.edu/entries/schmitt/ |
 | 迈克尔·奥克肖特 | 图像资料入口（未比对） | https://commons.wikimedia.org/wiki/Category:Michael_Oakeshott |
 | 阿马蒂亚·森 | 图像资料入口（未比对） | https://commons.wikimedia.org/wiki/Category:Amartya_Sen |
+
+## v0.37.0
+
+100位人物均有本地原创示意插画。新增27幅使用统一像素几何设计与时代意象，没有逐幅历史图像比对；所有新插画链接均为人物文献背景，不标作肖像来源。
