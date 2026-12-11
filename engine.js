@@ -247,3 +247,15 @@ export function thinkerIssueEvidence(results,people,rankedProfiles=[],limitedPro
 export function filterStatespeople(entries,{query="",region="",era="",axis="",localize=value=>value}={}){
  const q=query.trim().toLocaleLowerCase();return entries.filter(p=>(!region||p.region===region)&&(!era||p.era===era)&&(!axis||p.events.some(e=>e.axis===axis))&&(!q||[p.name,p.en,p.region,p.era,p.period,p.role,p.context,p.caveat,...p.events.map(e=>e.summary)].map(localize).join(" ").toLocaleLowerCase().includes(q))).sort((a,b)=>a.year-b.year||a.id.localeCompare(b.id));
 }
+
+// Public links never serialize sessions, answers, scores, archives or arbitrary user input.
+export function publicRoute(params,collections){
+ const language=params.get("lang"),locale=["zh-CN","zh-TW","en"].includes(language)?language:null;
+ const requested=params.get("view"),view=["home","library","figures","states","about","atlas"].includes(requested)?requested:"home";
+ const id=params.get("id"),entry=collections[view]?.find(x=>x.id===id);
+ return {locale,view,id:entry?.id??null};
+}
+export function publicQuery(route,collections){
+ const candidate=new URLSearchParams();candidate.set("lang",route.locale??"zh-CN");candidate.set("view",route.view??"home");if(route.id)candidate.set("id",route.id);
+ const safe=publicRoute(candidate,collections),out=new URLSearchParams();if(safe.locale&&safe.locale!=="zh-CN")out.set("lang",safe.locale);if(safe.view!=="home")out.set("view",safe.view);if(safe.id)out.set("id",safe.id);return out.toString();
+}

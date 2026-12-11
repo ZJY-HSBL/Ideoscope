@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.41.0 — 2026-12-11
+- Add language-aware, allowlisted public links for the homepage, traditions, thinkers, historical practice, methods and issue index. Open individual reference dossiers from direct URLs; never serialize answers or scores in URLs.
+- Improve static bilingual discovery metadata, JavaScript-disabled content and dynamic page titles. Keep canonical root and six-file deployment contract; sitemap, robots.txt and distinct server-rendered metadata remain pending.
+
 ## v0.40.1 — 2026-12-11
 - Fix bilingual browser acceptance for two simultaneously displayed historical dossiers. Search original, English and Traditional Chinese labels across references and results. Preserve selected dossier and both statesperson comparison selections when switching languages. Add localized JSON labels without changing canonical source fields or scores; localize skip link.
 
