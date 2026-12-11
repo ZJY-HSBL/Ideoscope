@@ -1,0 +1,451 @@
+{
+  "status": "editorial-draft-not-active",
+  "bank": "candidate-v2-r2",
+  "axes": [
+    {
+      "oldId": "d14",
+      "id": "d14-v2",
+      "group": "经济制度",
+      "name": "税负分配",
+      "en": "Distribution of tax burdens",
+      "left": "较强累进",
+      "leftEn": "More progressive",
+      "right": "较弱累进",
+      "rightEn": "Less progressive",
+      "construct": "固定财政收入或明确同等公共服务条件，测量税负在不同收入水平间的分配，而非税收总量。",
+      "items": [
+        {
+          "id": "d14-v2-1-r2",
+          "text": "在所得税收入总额不变时，应扩大高收入者与低收入者的平均所得税率差距。",
+          "en": "With total income tax revenue unchanged, the gap in average income tax rates between high- and low-income earners should widen.",
+          "direction": -1,
+          "source": "candidate-v0.58",
+          "replaces": "d14-v2-1",
+          "editorialReason": "原税收份额受收入分布影响，改为平均税率差距。"
+        },
+        {
+          "id": "d14-v2-2",
+          "text": "在所得税收入总额不变时，各收入等级适用的有效税率应尽量接近。",
+          "en": "With total income tax revenue unchanged, effective tax rates across income groups should be as similar as possible.",
+          "direction": 1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d14-v2-3-r2",
+          "text": "需要增加所得税收入时，高收入者平均税率增加的百分点应多于中等收入者。",
+          "en": "When more income tax revenue is needed, average tax rates for high-income earners should rise by more percentage points than those for middle-income earners.",
+          "direction": -1,
+          "source": "candidate-v0.58",
+          "replaces": "d14-v2-3",
+          "editorialReason": "明确平均税率及百分点。"
+        },
+        {
+          "id": "d14-v2-4-r2",
+          "text": "制定所得税减免规则时，应优先采用各收入等级相同的平均税率降幅（按百分点计算）。",
+          "en": "When designing income tax relief, priority should be given to equal percentage-point reductions in average tax rates across income groups.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d14-v2-4",
+          "editorialReason": "与增税情境区分；仍需验证对百分点的理解。"
+        },
+        {
+          "id": "d14-v2-5",
+          "text": "在维持所得税收入总额的前提下，应降低低收入劳动者的有效税率，并由较高收入者承担相应税负。",
+          "en": "With total income tax revenue maintained, effective rates for low-income workers should be reduced and the corresponding burden borne by higher-income earners.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d14-v2-6",
+          "text": "在所得税收入总额不变时，减少高低收入者有效税率之间的差距应成为税制改革目标。",
+          "en": "With total income tax revenue unchanged, narrowing the gap in effective tax rates between high- and low-income earners should be a goal of tax reform.",
+          "direction": 1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d14-v2-7-r2",
+          "text": "在家庭人数及其他纳税条件相同时，高收入家庭缴纳的所得税应占其家庭收入的更大比例。",
+          "en": "For households with the same size and other tax conditions, higher-income households should pay a larger proportion of household income in income tax.",
+          "direction": -1,
+          "source": "candidate-v0.58",
+          "replaces": "d14-v2-7",
+          "editorialReason": "澄清分母是家庭自身收入。"
+        },
+        {
+          "id": "d14-v2-8",
+          "text": "在公共服务水平不变的前提下，所得税应更多采用统一税率，而非随收入等级提高税率。",
+          "en": "With public service levels unchanged, income taxation should rely more on a uniform rate than on rates that increase by income bracket.",
+          "direction": 1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d14-v2-9",
+          "text": "在不改变财政收入总额的税制改革中，应扩大高收入与中等收入者之间的有效所得税率差距。",
+          "en": "In a tax reform that leaves total public revenue unchanged, the gap between effective income tax rates for high- and middle-income earners should widen.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d14-v2-10",
+          "text": "当政府需要减少所得税收入时，应优先缩小高收入与中等收入者之间的有效税率差距。",
+          "en": "When the government needs to reduce income tax revenue, it should prioritize narrowing the gap in effective tax rates between high- and middle-income earners.",
+          "direction": 1,
+          "source": "candidate-v0.52"
+        }
+      ],
+      "editorialOverlapGroups": [
+        [
+          "d14-v2-1-r2",
+          "d14-v2-6",
+          "d14-v2-9"
+        ],
+        [
+          "d14-v2-3-r2",
+          "d14-v2-4-r2",
+          "d14-v2-10"
+        ],
+        [
+          "d14-v2-5",
+          "d14-v2-7-r2",
+          "d14-v2-8"
+        ]
+      ]
+    },
+    {
+      "oldId": "d21",
+      "id": "d21-v2",
+      "group": "政治制度",
+      "name": "公共决策授权",
+      "en": "Public decision authority",
+      "left": "直接决策",
+      "leftEn": "Direct decision-making",
+      "right": "代表决策",
+      "rightEn": "Representative decision-making",
+      "construct": "在信息公开且专业意见均可获得的条件下，比较居民直接作出最终决定与经授权代表作出最终决定。",
+      "items": [
+        {
+          "id": "d21-v2-1",
+          "text": "地方公共预算的重大分配方案，应由居民直接表决决定。",
+          "en": "Major local budget allocations should be decided by a direct vote of residents.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d21-v2-2-r2",
+          "text": "制定地方公共交通的年度投资计划时，居民可公开表达意见，最终决定应由经授权的代表机构作出。",
+          "en": "When setting an annual local public transport investment plan, residents may express views publicly, but the final decision should be made by an authorized representative body.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d21-v2-2",
+          "editorialReason": "将咨询与最终决策区分，避免与预算题直接互为反面。"
+        },
+        {
+          "id": "d21-v2-3",
+          "text": "在专业评估结果公开后，重大公共设施选址应交由受影响居民直接表决。",
+          "en": "Once professional assessments have been published, the location of major public facilities should be decided by a direct vote of affected residents.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d21-v2-4",
+          "text": "在专业评估结果公开后，公共交通线路的重大调整应由经授权的代表机构最终决定。",
+          "en": "Once professional assessments have been published, major public transport route changes should be decided by an authorized representative body.",
+          "direction": 1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d21-v2-5",
+          "text": "对达到规定签名门槛的地方政策议案，应允许居民通过直接表决作出最终决定。",
+          "en": "Residents should be able to make a final decision by direct vote on local policy proposals that meet a specified signature threshold.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d21-v2-6-r2",
+          "text": "居民提出符合规定的地方公共服务调整议案后，最终表决应由经授权的代表机构进行。",
+          "en": "After residents submit a qualifying proposal to change local public services, the final vote should be held by the authorized representative body.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d21-v2-6",
+          "editorialReason": "去除即使语气，明确表决主体；与议案题仍有情境重叠。"
+        },
+        {
+          "id": "d21-v2-7",
+          "text": "地方公共空间使用规则发生重大调整时，应由居民直接表决确定。",
+          "en": "Major changes to rules for the use of local public spaces should be decided by a direct vote of residents.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d21-v2-8",
+          "text": "地方公共设施开放规则发生重大调整时，最终决定应由经授权的代表机构作出。",
+          "en": "Final decisions on major changes to access rules for local public facilities should be made by an authorized representative body.",
+          "direction": 1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d21-v2-9",
+          "text": "当公共政策存在多种可行方案且信息已公开时，居民直接表决应优先于代表机构最终表决。",
+          "en": "When several feasible public policy options exist and information is public, direct voting by residents should take precedence over a final vote by representatives.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d21-v2-10-r2",
+          "text": "对于已公开征询居民意见的地方发展规划，最终表决权应由经授权的代表机构行使。",
+          "en": "For local development plans on which residents have been publicly consulted, final voting authority should rest with an authorized representative body.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d21-v2-10",
+          "editorialReason": "以具体规划代替笼统政策镜像命题。"
+        }
+      ],
+      "editorialOverlapGroups": [
+        [
+          "d21-v2-1",
+          "d21-v2-2-r2"
+        ],
+        [
+          "d21-v2-3",
+          "d21-v2-4"
+        ],
+        [
+          "d21-v2-5",
+          "d21-v2-6-r2"
+        ],
+        [
+          "d21-v2-7",
+          "d21-v2-8"
+        ],
+        [
+          "d21-v2-9",
+          "d21-v2-10-r2"
+        ]
+      ]
+    },
+    {
+      "oldId": "d25",
+      "id": "d25-v2",
+      "group": "政治制度",
+      "name": "政治正当性评价",
+      "en": "Evaluation of political legitimacy",
+      "left": "程序权重较高",
+      "leftEn": "Greater weight on procedure",
+      "right": "绩效权重较高",
+      "rightEn": "Greater weight on performance",
+      "construct": "仅比较正当性评价中授权程序与治理绩效的相对权重，不询问是否可以无视法律。",
+      "items": [
+        {
+          "id": "d25-v2-1",
+          "text": "评价公共权力的正当性时，授权程序的权重应高于治理绩效。",
+          "en": "When evaluating the legitimacy of public authority, authorization procedures should carry more weight than governance performance.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d25-v2-2-r2",
+          "text": "判断一个治理机构是否具有正当性时，应更重视其持续提供公共服务的成效，而非授权过程。",
+          "en": "When judging the legitimacy of a governing body, greater weight should be given to its sustained public service outcomes than to its authorization process.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d25-v2-2",
+          "editorialReason": "具体化治理绩效；保留程序绩效相对权重。"
+        },
+        {
+          "id": "d25-v2-3",
+          "text": "当两个行政机构的授权程序质量与公共服务成效各有优势时，评价正当性应更重视授权程序。",
+          "en": "When two administrative bodies have respective strengths in authorization procedures and public service outcomes, legitimacy assessments should give greater weight to authorization procedures.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d25-v2-4",
+          "text": "当两个地方政府的授权程序质量与公共服务成效各有优势时，评价正当性应更重视公共服务成效。",
+          "en": "When two local governments have respective strengths in authorization procedures and public service outcomes, legitimacy assessments should give greater weight to public service outcomes.",
+          "direction": 1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d25-v2-5-r2",
+          "text": "评价新设公共机构的正当性时，应更重视其设立和授权过程，而非初期工作成果。",
+          "en": "When evaluating the legitimacy of a newly established public institution, greater weight should be given to its establishment and authorization process than to its initial performance.",
+          "direction": -1,
+          "source": "candidate-v0.58",
+          "replaces": "d25-v2-5",
+          "editorialReason": "避免难以解释的同等程度改进。"
+        },
+        {
+          "id": "d25-v2-6-r2",
+          "text": "评价已运行多年的公共机构的正当性时，应更重视其工作成果，而非获得授权的过程。",
+          "en": "When evaluating the legitimacy of a public institution that has operated for many years, greater weight should be given to its performance than to its authorization process.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d25-v2-6",
+          "editorialReason": "以机构生命周期情境代替镜像抽象比较；需复核期限因素。"
+        },
+        {
+          "id": "d25-v2-7",
+          "text": "评价公共领导者任职的正当性时，获得授权的程序应比任职期间的工作成效占更大权重。",
+          "en": "When evaluating the legitimacy of a public leader's tenure, the authorization process should carry more weight than performance in office.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d25-v2-8",
+          "text": "评价行政机构继续行使权力的正当性时，长期工作成效应比其授权程序占更大权重。",
+          "en": "When evaluating the legitimacy of an administrative body's continued exercise of authority, long-term performance should carry more weight than its authorization procedures.",
+          "direction": 1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d25-v2-9-r2",
+          "text": "两个公共机构依法获得授权，但授权程序质量和服务成效各有优势时，应优先依据程序质量评价正当性。",
+          "en": "When two public bodies are lawfully authorized but have different strengths in procedural quality and service outcomes, procedural quality should take priority in evaluating legitimacy.",
+          "direction": -1,
+          "source": "candidate-v0.58",
+          "replaces": "d25-v2-9",
+          "editorialReason": "明确双方均依法授权；仍与机构对照题近似。"
+        },
+        {
+          "id": "d25-v2-10-r2",
+          "text": "评价公共机构续任或延续授权的正当性时，应更重视已取得的治理成效，而非重新授权的程序质量。",
+          "en": "When evaluating the legitimacy of renewing a public body's authorization, greater weight should be given to its governance outcomes than to the quality of the reauthorization process.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d25-v2-10",
+          "editorialReason": "去除变化幅度的抽象判断。"
+        }
+      ],
+      "editorialOverlapGroups": [
+        [
+          "d25-v2-1",
+          "d25-v2-2-r2"
+        ],
+        [
+          "d25-v2-3",
+          "d25-v2-4",
+          "d25-v2-9-r2"
+        ],
+        [
+          "d25-v2-5-r2",
+          "d25-v2-6-r2",
+          "d25-v2-8",
+          "d25-v2-10-r2"
+        ]
+      ]
+    },
+    {
+      "oldId": "d82",
+      "id": "d82-v2",
+      "group": "政治哲学",
+      "name": "经济自由与机会平等",
+      "en": "Economic freedom and equality of opportunity",
+      "left": "经济选择优先",
+      "leftEn": "Economic choice first",
+      "right": "机会平等优先",
+      "rightEn": "Equal opportunity first",
+      "construct": "仅衡量合法经济选择与实际机会差距之间存在明确权衡时的政策优先级；不涉及基本人身权利。",
+      "items": [
+        {
+          "id": "d82-v2-1",
+          "text": "当限制合法经济选择可以缩小教育机会差距时，应优先保留个人经济选择空间。",
+          "en": "When restricting lawful economic choices could narrow gaps in educational opportunity, preserving individual economic choice should take priority.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d82-v2-2",
+          "text": "当限制合法经济选择可以缩小就业机会差距时，应优先缩小机会差距。",
+          "en": "When restricting lawful economic choices could narrow gaps in employment opportunity, reducing the opportunity gap should take priority.",
+          "direction": 1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d82-v2-3",
+          "text": "当缩小职业培训机会差距需要限制企业自主选择培训对象时，应优先保留企业的选择权。",
+          "en": "When narrowing gaps in vocational training opportunities requires limiting employers' choice of trainees, preserving that choice should take priority.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d82-v2-4-r2",
+          "text": "若统一职业培训报名条件能缩小不同收入群体的培训机会差距，但会限制培训机构的招生自主权，应优先缩小机会差距。",
+          "en": "If uniform vocational training admission conditions could narrow opportunity gaps between income groups but limit providers' admission autonomy, narrowing the gap should take priority.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d82-v2-4",
+          "editorialReason": "区分用人单位选择与培训机构招生情境。"
+        },
+        {
+          "id": "d82-v2-5",
+          "text": "当促进不同收入家庭获得相近的教育机会需要限制合法教育支出选择时，应优先保留家庭的选择权。",
+          "en": "When promoting comparable educational opportunities for households of different incomes requires restricting lawful educational spending choices, preserving household choice should take priority.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d82-v2-6-r2",
+          "text": "若限制学校自主设置收费项目能缩小不同收入家庭的入学机会差距，应优先缩小入学机会差距。",
+          "en": "If restricting schools' discretion to set fees could narrow gaps in school access between income groups, narrowing the access gap should take priority.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d82-v2-6",
+          "editorialReason": "将抽象支出限制具体化。"
+        },
+        {
+          "id": "d82-v2-7",
+          "text": "当减少创业机会差距需要限制部分合法投资选择时，应优先保留投资者的自主选择权。",
+          "en": "When reducing gaps in entrepreneurial opportunity requires restricting some lawful investment choices, preserving investors' freedom of choice should take priority.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d82-v2-8-r2",
+          "text": "若限制商业平台自主设置入驻费用能缩小小型经营者的经营机会差距，应优先缩小机会差距。",
+          "en": "If restricting commercial platforms' discretion to set entry fees could narrow gaps in business opportunities for small operators, narrowing the gap should take priority.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d82-v2-8",
+          "editorialReason": "换成具体市场准入权衡。"
+        },
+        {
+          "id": "d82-v2-9",
+          "text": "当扩大个人经济选择范围会增加不同收入群体的就业机会差距时，应优先扩大选择范围。",
+          "en": "When expanding individual economic choice would widen employment opportunity gaps between income groups, expanding choice should take priority.",
+          "direction": -1,
+          "source": "candidate-v0.52"
+        },
+        {
+          "id": "d82-v2-10-r2",
+          "text": "若限制企业自主设置实习申请条件能缩小不同收入群体的实习机会差距，应优先缩小机会差距。",
+          "en": "If restricting employers' discretion to set internship application conditions could narrow internship opportunity gaps between income groups, narrowing the gap should take priority.",
+          "direction": 1,
+          "source": "candidate-v0.58",
+          "replaces": "d82-v2-10",
+          "editorialReason": "替换镜像就业命题。"
+        }
+      ],
+      "editorialOverlapGroups": [
+        [
+          "d82-v2-1",
+          "d82-v2-5",
+          "d82-v2-6-r2"
+        ],
+        [
+          "d82-v2-2",
+          "d82-v2-9",
+          "d82-v2-10-r2"
+        ],
+        [
+          "d82-v2-3",
+          "d82-v2-4-r2"
+        ],
+        [
+          "d82-v2-7",
+          "d82-v2-8-r2"
+        ]
+      ]
+    }
+  ],
+  "parent": "candidate-v2"
+}

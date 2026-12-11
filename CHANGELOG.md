@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.58.0 — 2026-12-11
+- Review all 40 draft bilingual items, revise 16 with new IDs and documented reasons, retain the original candidate revision, and annotate editorial overlap groups across both scoring directions. Inventory all existing reference profiles against the four changed constructs; block affected profiles and leave the remainder pending review. No candidate activation, no changed production scores, no empirical validation claims.
+
 ## v0.57.0 — 2026-12-11
 - Preserve the complete v1 data and scoring modules as immutable-version research snapshots; introduce an edition registry that dispatches validation, scoring, archive reads and comparisons by bank/scoring identifiers. Production registers only the approved v1 edition. Offline tests build a complete 48-axis candidate edition by replacing the four draft axes, exercise both editions and reject cross-version comparisons, unknown versions and mislabeled sessions. No candidate activation, reference-profile remapping or multi-edition browser UI yet.
 

@@ -1,0 +1,637 @@
+{
+  "bank": "candidate-v2-r2",
+  "status": "not-approved",
+  "policy": "No profile is authorized for candidate output; changed constructs require fresh source review. Unaffected anchors are not automatic approval.",
+  "counts": {
+    "ideologyProfiles": {
+      "total": 24,
+      "blocked": 13
+    },
+    "thinkerProfiles": {
+      "total": 24,
+      "blocked": 10
+    },
+    "issueProfiles": {
+      "total": 8,
+      "blocked": 2
+    },
+    "limitedThinkerProfiles": {
+      "total": 8,
+      "blocked": 3
+    }
+  },
+  "profiles": [
+    {
+      "kind": "ideologyProfiles",
+      "id": "classical-liberalism",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d82",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "social-liberalism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "libertarianism",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d14",
+          "direction": 1,
+          "core": false
+        },
+        {
+          "axis": "d82",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "republicanism",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": true
+        },
+        {
+          "axis": "d25",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "market-socialism",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        },
+        {
+          "axis": "d82",
+          "direction": 1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "democratic-socialism",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": true
+        },
+        {
+          "axis": "d82",
+          "direction": 1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "social-democracy",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d14",
+          "direction": -1,
+          "core": false
+        },
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "socialism",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d82",
+          "direction": 1,
+          "core": true
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "conservatism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "communitarianism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "nationalism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "liberal-nationalism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "political-cosmopolitanism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "social-anarchism",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "left-libertarianism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "worker-self-management",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": true
+        },
+        {
+          "axis": "d82",
+          "direction": 1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "traditionalist-conservatism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "multiculturalism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "civic-nationalism",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d25",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "national-conservatism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "one-nation-conservatism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "democratic-planning",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": true
+        },
+        {
+          "axis": "d82",
+          "direction": 1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "green-politics",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": true
+        }
+      ]
+    },
+    {
+      "kind": "ideologyProfiles",
+      "id": "egalitarian-liberal-feminism",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": true
+        }
+      ]
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "confucius",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "hanfei",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "locke",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d25",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "rousseau",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        },
+        {
+          "axis": "d25",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "mill",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "marx",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "rawls",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "hayek",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "nozick",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "burke",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "sun-yat-sen",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        },
+        {
+          "axis": "d25",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "mozi",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "hobbes",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "wollstonecraft",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "arendt",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "montesquieu",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "tocqueville",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "bentham",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        },
+        {
+          "axis": "d25",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "gandhi",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "smith",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "spinoza",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "paine",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d25",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "popper",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "thinkerProfiles",
+      "id": "habermas",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        },
+        {
+          "axis": "d25",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "issueProfiles",
+      "id": "participatory-democracy",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "issueProfiles",
+      "id": "deliberative-democracy",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        },
+        {
+          "axis": "d25",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "issueProfiles",
+      "id": "minimal-state",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "issueProfiles",
+      "id": "individualist-anarchism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "issueProfiles",
+      "id": "burkean-conservatism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "issueProfiles",
+      "id": "pacifism",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "issueProfiles",
+      "id": "confucian-political-thought",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "issueProfiles",
+      "id": "fa-tradition",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "limitedThinkerProfiles",
+      "id": "xunzi",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "limitedThinkerProfiles",
+      "id": "plato",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": 1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "limitedThinkerProfiles",
+      "id": "engels",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "limitedThinkerProfiles",
+      "id": "gramsci",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "limitedThinkerProfiles",
+      "id": "luxemburg",
+      "status": "blocked-changed-construct",
+      "affectedAnchors": [
+        {
+          "axis": "d21",
+          "direction": -1,
+          "core": false
+        }
+      ]
+    },
+    {
+      "kind": "limitedThinkerProfiles",
+      "id": "bakunin",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "limitedThinkerProfiles",
+      "id": "keynes",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    },
+    {
+      "kind": "limitedThinkerProfiles",
+      "id": "friedman",
+      "status": "pending-edition-review",
+      "affectedAnchors": []
+    }
+  ]
+}
