@@ -217,3 +217,12 @@ export function modelEvidence(results,profile){
  const corePassed=rows.every(row=>!row.core||row.status==="aligned");
  return {id:profile.id,rows,counts,coverage,total:rows.length,corePassed,passes:coverage>=6&&corePassed&&value>=20};
 }
+
+/** Educational cross-index: shared editorial issue references, not intellectual descent. */
+export function buildKnowledgeIndex(ideologies,people,ideologyProfiles=[],issueProfiles=[],thinkerProfiles=[]){
+ const models=new Map([...ideologyProfiles,...issueProfiles].map(p=>[p.id,p])),thinkers=new Map(thinkerProfiles.map(p=>[p.id,p]));
+ const traditions=ideologies.map(e=>({id:e.id,axes:[...new Set([...e.topics,...(models.get(e.id)?.anchors??[]).map(a=>a.axis)])]}));
+ const figures=people.map(p=>({id:p.id,axes:[...new Set([...p.claims.map(c=>c.axis),...(thinkers.get(p.id)?.anchors??[]).map(a=>a.axis)])]}));
+ const related=(entry,pool)=>pool.filter(x=>x.id!==entry.id).map(x=>({id:x.id,shared:entry.axes.filter(a=>x.axes.includes(a))})).filter(x=>x.shared.length).sort((a,b)=>b.shared.length-a.shared.length||a.id.localeCompare(b.id));
+ return {traditions:traditions.map(e=>({...e,related:related(e,traditions),figures:related(e,figures)})),figures:figures.map(e=>({...e,traditions:related(e,traditions)}))};
+}

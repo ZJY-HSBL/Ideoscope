@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.30.0 — 2026-12-11
+- Add independent knowledge index, broad historical-period browse, two-tradition comparison and reciprocal dossier links. Derive links exclusively from existing editorial issue references; no claimed genealogy or user identity inference.
+- Add index regression and browser navigation coverage; retain all existing dossiers, quiz and result features.
+
 ## v0.29.0 — 2026-12-11
 - Audit all 276 general-model pairs; add candidate anchor contrast, overlap warnings and explicit evidence-state counts. No new political identity inference, no changes to rank or thresholds.
 - Distinguish unspecified from opposition, explain core gating and add engine/browser regressions.
