@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.44.0 — 2026-12-11
+- Add reproducible bilingual item screening, normalized translation duplicate detection, lexical modality/negation flags, editorial wording flags and per-axis directional coverage. Review 80 items across eight previously identified high-risk constructs; correct four English translations for scope or wording fidelity. Keep Chinese source items, item IDs, directions, scoring, sampling and session format unchanged. Earlier English responses remain stored and cannot be retrospectively corrected; cross-language equivalence is unverified.
+
 ## v0.43.0 — 2026-12-11
 - Improve selected navigation, report reading order, mobile score summaries, readable narrow-screen axis plots and form-control boundaries in light, dark and system themes. No score, questionnaire, source or export changes.
 - Add Chromium checks of representative text and control-border contrast, 320/390px overflow, report order and theme appearance; capture mobile dark and English result screenshots. Automated checks do not constitute a full accessibility or manual visual audit.
