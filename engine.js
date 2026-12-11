@@ -57,7 +57,7 @@ export function expandSpecialSession(dimensions,s,random=Math.random){
  const scope=sessionScope(dimensions,s),baseLength=scope.length*4,base=s.questions.slice(0,baseLength),supplements=s.questions.slice(baseLength);
  if(!scope.every(d=>[-1,1].every(direction=>base.filter(q=>q.dimension===d.id&&q.direction===direction).length===2)))return null;
  const added=buildQuiz(dimensions.filter(d=>d.group!==s.group),4,random);
- const result={...measurementVersion(),mode:"deep",baseLength:dimensions.length*4,questions:[...base,...added,...supplements],answers:{...s.answers},index:base.length};
+ const result={...measurementVersion(),...(s.attemptId?{attemptId:s.attemptId}:{}),mode:"deep",baseLength:dimensions.length*4,questions:[...base,...added,...supplements],answers:{...s.answers},index:base.length};
  return validSession(result,dimensions)?result:null;
 }
 export function followupQuestions(dimensions,s,random=Math.random,maxAxes=6){
@@ -72,7 +72,7 @@ export function followupQuestions(dimensions,s,random=Math.random,maxAxes=6){
 }
 export function validSession(s,dimensions){
  if(!s||!["quick","standard","deep","full","exhaustive","special"].includes(s.mode)||!Array.isArray(s.questions)||!s.answers||typeof s.answers!=="object"||Array.isArray(s.answers))return false;
- if(!compatibleMeasurement(s))return false;
+ if(!compatibleMeasurement(s)||!validAttemptId(s))return false;
  if(s.mode==="special"&&!dimensions.some(d=>d.group===s.group))return false;
  const scope=sessionScope(dimensions,s),counts={quick:[1],standard:[2],deep:[3,4],full:[6],exhaustive:[10],special:[4]},base=s.baseLength??s.questions.length;
  if(!Number.isInteger(base)||!counts[s.mode].includes(base/scope.length)||base>s.questions.length||s.questions.length>scope.reduce((n,d)=>n+d.items.length,0))return false;
@@ -164,13 +164,15 @@ export function measurementVersion(){return {bank:HISTORY_BANK,scoring:SCORING_V
 export function compatibleMeasurement(record){
  return (!Object.hasOwn(record,"bank")||record.bank===HISTORY_BANK)&&(!Object.hasOwn(record,"scoring")||record.scoring===SCORING_VERSION);
 }
+function validAttemptId(record){return !Object.hasOwn(record,"attemptId")||(typeof record.attemptId==="string"&&/^[a-zA-Z0-9_-]{16,100}$/.test(record.attemptId))}
 export function makeHistoryRecord(dimensions,s,id,createdAt){
  if(!validSession(s,dimensions)||s.index!==s.questions.length||typeof id!=="string"||!id||!Number.isFinite(createdAt))throw Error("Invalid completed test");
  const axes=score(sessionScope(dimensions,s),s.questions,s.answers).map(({id,score,asked,answered})=>({id,score,asked,answered}));
- return {id,createdAt,...measurementVersion(),mode:s.mode,group:s.mode==="special"?s.group:null,baseLength:s.baseLength??s.questions.length,axes};
+ return {id,createdAt,...measurementVersion(),...(s.attemptId?{attemptId:s.attemptId}:{}),mode:s.mode,group:s.mode==="special"?s.group:null,baseLength:s.baseLength??s.questions.length,axes};
 }
 export function validHistoryRecord(record,dimensions){
  if(!record||typeof record.id!=="string"||!record.id||record.id.length>100||!Number.isSafeInteger(record.createdAt)||record.createdAt<0||record.createdAt>8640000000000000||record.bank!==HISTORY_BANK||!compatibleMeasurement(record)||!["quick","standard","deep","full","exhaustive","special"].includes(record.mode)||!Array.isArray(record.axes))return false;
+ if(!validAttemptId(record)||Object.hasOwn(record,"updatedAt")&&(!Number.isSafeInteger(record.updatedAt)||record.updatedAt<record.createdAt||record.updatedAt>8640000000000000))return false;
  if(record.mode!=="special"&&record.group!==null)return false;
  const scope=sessionScope(dimensions,record),counts={quick:[1],standard:[2],deep:[3,4],full:[6],exhaustive:[10],special:[4]};
  if(!scope.length||record.axes.length!==scope.length||!counts[record.mode].includes(record.baseLength/scope.length))return false;
@@ -183,6 +185,22 @@ export function readHistory(raw,dimensions){
  const parsed=JSON.parse(raw);
  if(parsed?.schema!==1||!Array.isArray(parsed.records)||parsed.records.length>HISTORY_LIMIT||!parsed.records.every(r=>validHistoryRecord(r,dimensions))||new Set(parsed.records.map(r=>r.id)).size!==parsed.records.length)throw Error("Invalid history");
  return parsed.records;
+}
+/** An attempt can have one specialist and one general report. Never infer identity from scores. */
+export function upsertHistory(records,record,dimensions){
+ if(!Array.isArray(records)||!records.every(r=>validHistoryRecord(r,dimensions))||!validHistoryRecord(record,dimensions))throw Error("Invalid history");
+ const index=record.attemptId?records.findIndex(r=>r.attemptId===record.attemptId&&r.bank===record.bank&&(r.scoring??SCORING_VERSION)===(record.scoring??SCORING_VERSION)&&r.mode===record.mode&&r.group===record.group&&r.baseLength===record.baseLength):-1;
+ if(index>=0){
+  const previous=records[index],byId=new Map(previous.axes.map(a=>[a.id,a]));
+  const same=record.axes.every(a=>{const b=byId.get(a.id);return b&&a.score===b.score&&a.asked===b.asked&&a.answered===b.answered});
+  if(same)return {status:"unchanged",records,id:previous.id};
+  const updated={...record,id:previous.id,createdAt:previous.createdAt,updatedAt:Math.max(previous.updatedAt??previous.createdAt,record.createdAt)};
+  if(!validHistoryRecord(updated,dimensions))throw Error("Invalid updated history");
+  return {status:"updated",records:records.map((r,i)=>i===index?updated:r),id:previous.id};
+ }
+ if(records.length>=HISTORY_LIMIT)return {status:"full",records};
+ if(records.some(r=>r.id===record.id))throw Error("Duplicate archive ID");
+ return {status:"created",records:[record,...records],id:record.id};
 }
 export function compareHistory(previous,current,dimensions){
  if(!validHistoryRecord(previous,dimensions)||!validHistoryRecord(current,dimensions)||previous.id===current.id||previous.bank!==current.bank||previous.mode!==current.mode||previous.group!==current.group||previous.baseLength!==current.baseLength)return null;

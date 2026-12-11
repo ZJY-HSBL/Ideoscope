@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.55.0 — 2026-12-11
+- Add local random attempt IDs and idempotent archive saving. Re-saving the same attempt and report scope does not create a duplicate; changes to its score summary update the existing record while keeping its first-save time. A distinct attempt with identical scores is retained, and a specialist-to-general continuation may retain both scopes. Legacy unidentified archive entries are never silently merged. Add local JSON archive export and first-save/last-update labels. No new server storage or scoring changes.
+
 ## v0.54.0 — 2026-12-11
 - Add descriptive history comparison counts, changed-score/coverage/missing filters, per-axis answer coverage before and after, and chronological single-axis observations of comparable archived tests. Keep the existing bank/mode/scope/base-length restrictions. No interpolation, trend forecast, significance claims or cross-mode comparison; no new stored personal data. Add regression tests for compatible cohorts, missingness and coverage.
 

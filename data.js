@@ -17520,3 +17520,6 @@ Object.assign(uiHant,{"查看综合测试选项":"查看綜合測試選項","继
 
 Object.assign(english,{"对比筛选":"Comparison filter","分数有变化":"Score changed","回答覆盖有差异":"Response coverage differs","任一记录无有效回答":"Missing in either record","可比较维度":"Comparable dimensions","单维度历史记录":"Dimension history","选择历史维度":"Select historical dimension","仅展示同一测评范围与基础题量的实际记录，不插值，不预测趋势。":"Actual records with the same test scope and base length only. No interpolation or forecast."});
 Object.assign(uiHant,{"对比筛选":"對比篩選","分数有变化":"分數有變化","回答覆盖有差异":"回答覆蓋有差異","任一记录无有效回答":"任一記錄無有效回答","可比较维度":"可比較維度","单维度历史记录":"單維度歷史記錄","选择历史维度":"選擇歷史維度","仅展示同一测评范围与基础题量的实际记录，不插值，不预测趋势。":"僅展示同一測評範圍與基礎題量的實際記錄，不插值，不預測趨勢。"});
+
+Object.assign(english,{"本次测评已保存，无需重复保存。":"This test is already archived. No duplicate was saved.","已更新本次测评档案。":"Updated this test's archive.","导出测评档案":"Export archive","首次保存":"First saved","最后更新":"Last updated"});
+Object.assign(uiHant,{"本次测评已保存，无需重复保存。":"本次測評已儲存，無需重複儲存。","已更新本次测评档案。":"已更新本次測評檔案。","导出测评档案":"匯出測評檔案","首次保存":"首次儲存","最后更新":"最後更新"});
