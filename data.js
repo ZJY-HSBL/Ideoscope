@@ -5710,6 +5710,398 @@ export const people = [
     ],
     "caveat": "经济理论不足以推断全部政治、文化和外交立场。"
   }
+,
+  {
+    "id": "laozi",
+    "name": "老子",
+    "en": "Laozi",
+    "region": "先秦中国",
+    "period": "先秦",
+    "work": "《道德经》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/laozi/"
+    },
+    "claims": [
+      {
+        "axis": "d24",
+        "summary": "以无为、少干预作为治理的思想资源，警惕统治者过度作为。"
+      },
+      {
+        "axis": "d62",
+        "summary": "文本对以武力求取政治利益持批判态度。"
+      }
+    ],
+    "caveat": "作者身份与成书年代存在争议；无为不能直接换算为现代小政府理论。"
+  },
+  {
+    "id": "zhuangzi",
+    "name": "庄子",
+    "en": "Zhuangzi",
+    "region": "先秦中国",
+    "period": "战国时期",
+    "work": "《庄子》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/zhuangzi/"
+    },
+    "claims": [
+      {
+        "axis": "d81",
+        "summary": "关注个人摆脱僵化社会评价而获得精神自由。"
+      },
+      {
+        "axis": "d45",
+        "summary": "通过寓言质疑将单一知识标准强加于不同生活经验。"
+      }
+    ],
+    "caveat": "不同篇章存在作者与时代差异；不将其解释为现代制度纲领。"
+  },
+  {
+    "id": "huang-zongxi",
+    "name": "黄宗羲",
+    "en": "Huang Zongxi",
+    "region": "中国传统思想",
+    "period": "明末清初",
+    "work": "《明夷待访录》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2017/entries/chinese-social-political/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "批评君主将天下公共利益视为私人利益的政治安排。"
+      },
+      {
+        "axis": "d22",
+        "summary": "主张以公共的法与学校议论等机制约束君主独断。"
+      }
+    ],
+    "caveat": "其思想形成于传统君主政治语境，不能等同现代宪政。"
+  },
+  {
+    "id": "cicero",
+    "name": "西塞罗",
+    "en": "Cicero",
+    "region": "古典地中海",
+    "period": "公元前1世纪",
+    "work": "《论共和国》《论法律》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/cicero/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "将正义和共同利益作为共和国的重要依据。"
+      },
+      {
+        "axis": "d35",
+        "summary": "以理性和自然法讨论法律的正当基础。"
+      }
+    ],
+    "caveat": "罗马共和国的公民资格及制度背景不同于现代普选制度。"
+  },
+  {
+    "id": "augustine",
+    "name": "奥古斯丁",
+    "en": "Augustine of Hippo",
+    "region": "古代晚期与中世纪欧洲",
+    "period": "4—5世纪",
+    "work": "《上帝之城》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/augustine/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "区分世俗政体的相对秩序与终极正义。"
+      },
+      {
+        "axis": "d42",
+        "summary": "讨论信仰共同体与现世政治秩序之间的区别。"
+      }
+    ],
+    "caveat": "神学意义上的两城并非现代教会与国家的直接二分。"
+  },
+  {
+    "id": "aquinas",
+    "name": "托马斯·阿奎那",
+    "en": "Thomas Aquinas",
+    "region": "古代晚期与中世纪欧洲",
+    "period": "13世纪",
+    "work": "《神学大全》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aquinas-moral-political/"
+    },
+    "claims": [
+      {
+        "axis": "d35",
+        "summary": "以理性、公共善和正当颁布解释法律的性质。"
+      },
+      {
+        "axis": "d25",
+        "summary": "以共同善讨论政治权威和政治共同体的目的。"
+      }
+    ],
+    "caveat": "自然法与神学体系不能直接等同现代成文宪法。"
+  },
+  {
+    "id": "al-farabi",
+    "name": "法拉比",
+    "en": "Al-Farabi",
+    "region": "伊斯兰思想",
+    "period": "10世纪",
+    "work": "《理想城邦》《政治制度》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/al-farabi-soc-rel/"
+    },
+    "claims": [
+      {
+        "axis": "d21",
+        "summary": "讨论具备哲学知识和德性的治理者在理想共同体中的作用。"
+      },
+      {
+        "axis": "d42",
+        "summary": "论述宗教如何在共同体内传达伦理与政治目标。"
+      }
+    ],
+    "caveat": "理想城邦的哲学与宗教背景不同于现代代议制。"
+  },
+  {
+    "id": "ibn-khaldun",
+    "name": "伊本·赫勒敦",
+    "en": "Ibn Khaldun",
+    "region": "伊斯兰思想",
+    "period": "14世纪",
+    "work": "《历史绪论》",
+    "source": {
+      "title": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/understanding-collapse/introducing-collapse/58BEF759BB7D095A3AE6B1C2B5E4E1B9"
+    },
+    "claims": [
+      {
+        "axis": "d81",
+        "summary": "以群体凝聚力解释集体行动及政权形成。"
+      },
+      {
+        "axis": "d84",
+        "summary": "分析王朝建立后凝聚力逐渐削弱与制度衰落的关系。"
+      }
+    ],
+    "caveat": "其历史解释不等于对现代政策端点的规范性赞同。"
+  },
+  {
+    "id": "kant",
+    "name": "伊曼努尔·康德",
+    "en": "Immanuel Kant",
+    "region": "欧洲近现代",
+    "period": "18世纪",
+    "work": "《永久和平论》《道德形而上学》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2025/entries/kant-social-political/"
+    },
+    "claims": [
+      {
+        "axis": "d35",
+        "summary": "从自由与公共法的关系讨论正当政治秩序。"
+      },
+      {
+        "axis": "d61",
+        "summary": "提出共和政体与国家间和平联合的设想。"
+      }
+    ],
+    "caveat": "共和概念及世界公民法不能直接等同现代国际组织。"
+  },
+  {
+    "id": "hegel",
+    "name": "格奥尔格·黑格尔",
+    "en": "Georg Wilhelm Friedrich Hegel",
+    "region": "欧洲近现代",
+    "period": "19世纪初",
+    "work": "《法哲学原理》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hegel-social-political/"
+    },
+    "claims": [
+      {
+        "axis": "d81",
+        "summary": "将家庭、市民社会和国家视为伦理生活的不同制度环节。"
+      },
+      {
+        "axis": "d13",
+        "summary": "分析市民社会中的贫困问题及其对社会成员地位的影响。"
+      }
+    ],
+    "caveat": "不能从其国家理论直接推导现代威权或福利政策标签。"
+  },
+  {
+    "id": "proudhon",
+    "name": "皮埃尔-约瑟夫·蒲鲁东",
+    "en": "Pierre-Joseph Proudhon",
+    "region": "欧洲近现代",
+    "period": "19世纪",
+    "work": "《什么是所有权？》《联邦原则》",
+    "source": {
+      "title": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/constitutionalising-anarchy/war-pacification-and-decentralised-federalism/953CEB403A4B16BEE530039D19616CBD"
+    },
+    "claims": [
+      {
+        "axis": "d23",
+        "summary": "以联邦契约及地方自治讨论对中央权力的限制。"
+      },
+      {
+        "axis": "d81",
+        "summary": "强调共同体之间互惠和自主的结合。"
+      }
+    ],
+    "caveat": "互助主义并不等同所有无政府主义或现代市场自由主义。"
+  },
+  {
+    "id": "bakunin",
+    "name": "米哈伊尔·巴枯宁",
+    "en": "Mikhail Bakunin",
+    "region": "欧洲近现代",
+    "period": "19世纪",
+    "work": "《国家制度和无政府状态》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
+    },
+    "claims": [
+      {
+        "axis": "d22",
+        "summary": "从社会无政府主义立场批判集中化国家权威。"
+      },
+      {
+        "axis": "d84",
+        "summary": "讨论以社会自主组织代替强制性政治制度。"
+      }
+    ],
+    "caveat": "其革命语境与现代渐进政策问卷并不等价。"
+  },
+  {
+    "id": "kropotkin",
+    "name": "彼得·克鲁泡特金",
+    "en": "Peter Kropotkin",
+    "region": "欧洲近现代",
+    "period": "19世纪末至20世纪初",
+    "work": "《互助论》《面包与自由》",
+    "source": {
+      "title": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/kropotkin-the-conquest-of-bread-and-other-writings/anarchism-from-the-encyclopaedia-britannica/C7FECC438F7387DEB7C97335D2652A4D"
+    },
+    "claims": [
+      {
+        "axis": "d81",
+        "summary": "从无政府共产主义立场强调自愿协作和自由联合。"
+      },
+      {
+        "axis": "d24",
+        "summary": "讨论以社会自组织替代国家强制管理。"
+      }
+    ],
+    "caveat": "互助论及无政府共产主义不能简化成一般政府规模主张。"
+  },
+  {
+    "id": "luxemburg",
+    "name": "罗莎·卢森堡",
+    "en": "Rosa Luxemburg",
+    "region": "20世纪思想",
+    "period": "19世纪末至20世纪初",
+    "work": "《社会改良还是革命？》《群众罢工》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/luxemburg/"
+    },
+    "claims": [
+      {
+        "axis": "d84",
+        "summary": "讨论改良与社会主义革命之间的目标及手段关系。"
+      },
+      {
+        "axis": "d21",
+        "summary": "强调群众自主政治行动在社会主义运动中的意义。"
+      }
+    ],
+    "caveat": "对革命组织与民主的论述具有具体历史语境。"
+  },
+  {
+    "id": "weber",
+    "name": "马克斯·韦伯",
+    "en": "Max Weber",
+    "region": "20世纪思想",
+    "period": "19世纪末至20世纪初",
+    "work": "《经济与社会》《以政治为业》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/legitimacy/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "区分传统、魅力和法理型统治正当性信念。"
+      },
+      {
+        "axis": "d26",
+        "summary": "分析不同权威类型如何形成被统治者对命令的服从。"
+      }
+    ],
+    "caveat": "这些是社会学解释类型，并非作者对所有类型的规范性支持。"
+  },
+  {
+    "id": "friedman",
+    "name": "米尔顿·弗里德曼",
+    "en": "Milton Friedman",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《资本主义与自由》《美国货币史》",
+    "source": {
+      "title": "Federal Reserve Bank of Richmond",
+      "url": "https://www.richmondfed.org/publications/research/econ_focus/2024/q3_economic_history"
+    },
+    "claims": [
+      {
+        "axis": "d12",
+        "summary": "强调竞争性市场对经济活动协调与个人自由的作用。"
+      },
+      {
+        "axis": "d16",
+        "summary": "强调货币政策对宏观经济波动的影响。"
+      }
+    ],
+    "caveat": "货币主义并非主张在所有经济情形下都不采取公共政策。"
+  },
+  {
+    "id": "beauvoir",
+    "name": "西蒙娜·德·波伏瓦",
+    "en": "Simone de Beauvoir",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《第二性》《模糊性的道德》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/beauvoir/"
+    },
+    "claims": [
+      {
+        "axis": "d44",
+        "summary": "分析性别化社会处境对女性自由与主体性的限制。"
+      },
+      {
+        "axis": "d81",
+        "summary": "讨论个人自由与承认他人自由之间的伦理关系。"
+      }
+    ],
+    "caveat": "存在主义女性主义不能简化为某项具体性别政策。"
+  }
 ];
 
 export const locales=["zh-CN","zh-TW","en"];
@@ -5989,6 +6381,7 @@ Object.assign(english,{"主题概览":"Topic overview","点击主题查看详细
 Object.assign(english,{"抽题优先覆盖不同政策情境，尽量减少同向近义陈述重复出现；完整题库仍包含全部题目。该规则基于编辑复核，不是统计区分度验证。":"Sampling prioritizes different policy contexts and reduces repeated same-direction statements. The complete bank retains all items. This editorial rule is not empirical discrimination validation."});
 Object.assign(english,{"候选流派逐议题对照":"Compare candidate models","选择对照流派":"Select comparison model","比较的是模型已声明的议题方向；未设定方向不等于反对。":"Only stated model directions are compared. An unspecified direction is not opposition.","同向议题":"Shared","反向议题":"Opposing","仅前者设定":"First only","仅后者设定":"Second only","这两个参考模型高度重叠；分数接近不表示存在两个独立的身份结论。":"These reference models overlap substantially; similar scores do not establish two distinct identity conclusions.","议题":"Issue","你的回答":"Your response","未设定":"Unspecified","核心":"Core","没有反向议题的模型可能主要在关注议题范围上有差异；不能据此证明实际流派完全一致。":"Models without opposed anchors may differ mainly in scope. This does not establish that the actual traditions are identical.","核心议题必须达到同向阈值；缺失、中间倾向或反向均不通过。未答议题不增加匹配分。":"Core anchors must meet the alignment threshold; missing, neutral and opposed responses do not qualify. Unanswered anchors add no alignment."});
 Object.assign(english,{"思想索引":"Thought index","按共同议题、历史时期或流派资料浏览。共同议题不表示思想传承、认同或影响关系。":"Browse by shared issue, historical period or reference entry. Shared issues do not imply intellectual descent, agreement or influence.","议题索引":"Issue index","历史时期":"Historical periods","流派比较":"Compare traditions","相关思想流派":"Related traditions","相关历史人物":"Related thinkers","暂无共同议题索引。":"No shared issue index entries.","共同议题为编辑索引，不代表思想传承或历史影响。":"Shared issues are editorial cross-references, not historical influence or descent.","比较此流派":"Compare this tradition","依据现有人物档案中的宽泛活动时期编排，组内不按出生年份精确排序。":"Grouped by broad periods in existing dossiers, not exact birth order.","选择前者流派":"Select first tradition","选择后者流派":"Select second tradition","请选择两个不同流派。":"Choose two different traditions.","共同议题":"Shared issues","仅前者索引":"First-only topics","仅后者索引":"Second-only topics","参考模型方向对照":"Reference model directions","未设定方向不等于反对。":"Unspecified does not mean opposed."});
+Object.assign(english,{"自定义分享":"Customize sharing","自定义分享卡片":"Customize share card","默认隐藏所有政治观点。图片在本地生成，保存后请自行决定是否公开。":"Political views are hidden by default. The image is generated locally; choose whether to publish it.","公开意识形态参考结果":"Include ideology reference","公开历史人物对照":"Include historical thinker comparison","公开主要维度得分":"Include main dimension scores","意识形态结果未公开":"Ideology result withheld","人物对照结果未公开":"Thinker comparison withheld","维度结果未公开":"Dimension results withheld","分享卡片预览":"Share card preview","古代晚期至中世纪":"Late antiquity and medieval period","伊斯兰思想":"Islamic thought","中国传统思想":"Chinese intellectual traditions","古代晚期与中世纪欧洲":"Late antique and medieval Europe","老子":"Laozi","庄子":"Zhuangzi","黄宗羲":"Huang Zongxi","西塞罗":"Cicero","奥古斯丁":"Augustine of Hippo","托马斯·阿奎那":"Thomas Aquinas","法拉比":"Al-Farabi","伊本·赫勒敦":"Ibn Khaldun","伊曼努尔·康德":"Immanuel Kant","格奥尔格·黑格尔":"Georg Wilhelm Friedrich Hegel","皮埃尔-约瑟夫·蒲鲁东":"Pierre-Joseph Proudhon","米哈伊尔·巴枯宁":"Mikhail Bakunin","彼得·克鲁泡特金":"Peter Kropotkin","罗莎·卢森堡":"Rosa Luxemburg","马克斯·韦伯":"Max Weber","米尔顿·弗里德曼":"Milton Friedman","西蒙娜·德·波伏瓦":"Simone de Beauvoir"});
 export function translate(value,locale="zh-CN"){
  if(typeof value!=="string"||locale==="zh-CN")return value;
  if(locale==="zh-TW"&&Object.hasOwn(uiHant,value))return uiHant[value];

@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.31.0 — 2026-12-11
+- Add 17 sourced educational thinker dossiers (53 total) and period-index coverage; preserve existing 20 comparison models and 36 original illustrations. New dossiers use explicit placeholder art pending sourced portrait work.
+- Add local configurable sharing preview with political fields off by default, preserving original export. No upload, public result URL or third-party service.
+
 ## v0.30.0 — 2026-12-11
 - Add independent knowledge index, broad historical-period browse, two-tradition comparison and reciprocal dossier links. Derive links exclusively from existing editorial issue references; no claimed genealogy or user identity inference.
 - Add index regression and browser navigation coverage; retain all existing dossiers, quiz and result features.
