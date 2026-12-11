@@ -257,5 +257,5 @@ export function publicRoute(params,collections){
 }
 export function publicQuery(route,collections){
  const candidate=new URLSearchParams();candidate.set("lang",route.locale??"zh-CN");candidate.set("view",route.view??"home");if(route.id)candidate.set("id",route.id);
- const safe=publicRoute(candidate,collections),out=new URLSearchParams();if(safe.locale&&safe.locale!=="zh-CN")out.set("lang",safe.locale);if(safe.view!=="home")out.set("view",safe.view);if(safe.id)out.set("id",safe.id);return out.toString();
+ const safe=publicRoute(candidate,collections),out=new URLSearchParams();if(safe.locale)out.set("lang",safe.locale);if(safe.view!=="home")out.set("view",safe.view);if(safe.id)out.set("id",safe.id);return out.toString();
 }
