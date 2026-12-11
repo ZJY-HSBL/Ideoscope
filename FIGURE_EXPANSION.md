@@ -82,3 +82,18 @@
 - habermas: https://plato.stanford.edu/entries/habermas/；《在事实与规范之间》中的协商民主与公共领域；d21, d25, d31
 
 仅用于已声明议题的方向性参考，不代表完整思想或经过独立试测的身份模型。原排序阈值保留；新增候选可能影响报告的并列和排名。原始轴分及问卷不变。
+
+## v0.36.0 完整人物文献对照
+
+73位全部可在结果页查询其文献观点及本人的相关轴分。24个既有三议题模型继续按原门槛参与排序；新增8个一至二议题方向模型不参与排序；41个仅显示文献背景及本人轴分，不推断方向。无有效回答显示缺失。专项目仅显示已覆盖轴的结果。全部均非经过统计验证的人物身份模型。
+
+| 新增限定模型 | 文献 | 议题 |
+|---|---|---|
+| 荀子 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/xunzi/) | d86 / d41 |
+| 柏拉图 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/ancient-political/) | d21 |
+| 弗里德里希·恩格斯 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/engels/) | d11 / d84 |
+| 安东尼奥·葛兰西 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/gramsci/) | d15 / d21 |
+| 罗莎·卢森堡 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/luxemburg/) | d84 / d21 |
+| 米哈伊尔·巴枯宁 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/anarchism/) | d24 |
+| 约翰·梅纳德·凯恩斯 | [IMF — What Is Keynesian Economics?](https://www.imf.org/external/pubs/ft/fandd/2014/09/basics.htm) | d16 |
+| 米尔顿·弗里德曼 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/capitalism/) | d11 / d12 |

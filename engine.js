@@ -226,3 +226,19 @@ export function buildKnowledgeIndex(ideologies,people,ideologyProfiles=[],issueP
  const related=(entry,pool)=>pool.filter(x=>x.id!==entry.id).map(x=>({id:x.id,shared:entry.axes.filter(a=>x.axes.includes(a))})).filter(x=>x.shared.length).sort((a,b)=>b.shared.length-a.shared.length||a.id.localeCompare(b.id));
  return {traditions:traditions.map(e=>({...e,related:related(e,traditions),figures:related(e,figures)})),figures:figures.map(e=>({...e,traditions:related(e,traditions)}))};
 }
+
+/** Full catalog view. Context claims have no directional interpretation unless explicitly anchored.
+ * Missing or out-of-scope scores never become neutral answers. No ranking or aggregate score. */
+export function thinkerIssueEvidence(results,people,rankedProfiles=[],limitedProfiles=[]){
+ const scores=new Map(results.filter(d=>Number.isFinite(d.score)&&d.score>=-100&&d.score<=100).map(d=>[d.id,d.score]));
+ const ranked=new Map(rankedProfiles.map(p=>[p.id,p])),limited=new Map(limitedProfiles.map(p=>[p.id,p]));
+ return people.map(p=>{
+  const profile=ranked.get(p.id)??limited.get(p.id),tier=ranked.has(p.id)?"ranked":limited.has(p.id)?"limited":"context";
+  const anchors=new Map((profile?.anchors??[]).map(a=>[a.axis,a])),claims=new Map(p.claims.map(c=>[c.axis,c.summary]));
+  const rows=[...new Set([...claims.keys(),...anchors.keys()])].map(axis=>{
+   const score=scores.get(axis)??null,anchor=anchors.get(axis),direction=anchor?.direction??null,alignment=direction===null||score===null?null:score*direction;
+   return {axis,score,direction,claim:claims.get(axis)??null,note:anchor?.note??null,status:score===null?"missing":direction===null?"context":alignment>=25?"aligned":alignment<=-25?"opposed":"neutral"};
+  });
+  return {id:p.id,tier,scope:profile?.scope??null,source:profile?.source??p.source,observed:rows.filter(row=>row.score!==null).length,total:rows.length,rows};
+ });
+}

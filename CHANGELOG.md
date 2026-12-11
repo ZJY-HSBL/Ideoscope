@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.36.0 — 2026-12-11
+- Cover all 73 historical dossiers in a searchable literature comparison panel, including specialist tests. Keep 24 ranked three-anchor references, add eight limited directional references, and expose 41 contextual dossiers without assigned positions.
+- Distinguish missing, neutral, opposing, aligned and descriptive evidence; add complete issue-level JSON export, tier filters and regression coverage. No rank, question or score changes.
+
 ## v0.35.0 — 2026-12-11
 - Complete 73/73 illustrated thinker avatars with 21 new original interpretive designs; label contextual references separately from visual references. Correct malformed portrait documentation links. No changes to questionnaire or matching models.
 - Test full portrait coverage, unique local assets and reference metadata.

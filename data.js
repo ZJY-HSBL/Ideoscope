@@ -6844,6 +6844,7 @@ Object.assign(english,{"自定义分享":"Customize sharing","自定义分享卡
 Object.assign(english,{"文艺复兴与明代":"Renaissance and Ming period","朱熹":"Zhu Xi","王阳明":"Wang Yangming","胡果·格劳秀斯":"Hugo Grotius","巴鲁赫·斯宾诺莎":"Baruch Spinoza","以赛亚·伯林":"Isaiah Berlin","卡尔·波普尔":"Karl Popper","米歇尔·福柯":"Michel Foucault","尤尔根·哈贝马斯":"Jürgen Habermas"});
 Object.assign(english,{"北美政治思想":"North American political thought","商鞅":"Shang Yang","王安石":"Wang Anshi","大卫·休谟":"David Hume","托马斯·潘恩":"Thomas Paine","托马斯·杰斐逊":"Thomas Jefferson","圣西门":"Henri de Saint-Simon","夏尔·傅立叶":"Charles Fourier","罗伯特·欧文":"Robert Owen","安东尼奥·葛兰西":"Antonio Gramsci","卡尔·施米特":"Carl Schmitt","迈克尔·奥克肖特":"Michael Oakeshott","阿马蒂亚·森":"Amartya Sen"});
 Object.assign(english,{"人物研究资料（非肖像来源）":"Biographical reference (not a portrait source)","历史图像参考":"Historical image reference"});
+Object.assign(english,{"全部人物文献对照":"All thinker literature comparisons","按人物阅读文献观点与自己的有效维度结果。三议题参考模型参与既有排名，限定方向模型仅逐项对照，其他档案不推断人物方向。":"Read documented views alongside your observed scores. Three-issue references are ranked under existing rules; limited directions are compared issue by issue; other dossiers make no inference about the thinker’s direction.","搜索对照人物":"Search comparison thinkers","人物参考类型":"Thinker reference type","选择对照人物":"Select thinker","三议题参考模型":"Three-issue reference","限定方向对照":"Limited directional reference","文献背景对照":"Literature context","不推定人物方向":"No direction inferred","限定方向对照（不参与排名）":"Limited reference (not ranked)","仅并列展示文献观点与相关维度的本人回答，不推定人物方向，不参与排序。":"Literature and personal scores are displayed side by side without inferring direction or ranking."});
 export function translate(value,locale="zh-CN"){
  if(typeof value!=="string"||locale==="zh-CN")return value;
  if(locale==="zh-TW"&&Object.hasOwn(uiHant,value))return uiHant[value];
@@ -13211,3 +13212,152 @@ export const issueProfiles = [
   }
 ];
 Object.assign(english,{"议题思想对照":"Issue-level reference comparisons","仅展示文献涉及的议题，不参与综合排名。":"Only the documented issues are compared; excluded from the overall ranking.","展开议题对照":"Expand issue comparisons","综合参考模型":"General reference model","议题参考模型":"Issue reference model","仅资料档案":"Reference dossier only","全部模型类型":"All model types","模型类型":"Model type","文献方向":"Documented direction","同向":"Aligned direction","反向":"Opposite direction","中间倾向":"Intermediate","资料不足":"Insufficient data","参考范围":"Reference scope","模型对照议题":"Model reference issues","核心议题":"Core issue","非核心议题":"Supporting issue","查看思想资料":"View tradition details"});Object.assign(uiHant,{"议题思想对照":"議題思想對照","仅展示文献涉及的议题，不参与综合排名。":"僅展示文獻涉及的議題，不參與綜合排名。","展开议题对照":"展開議題對照","综合参考模型":"綜合參考模型","议题参考模型":"議題參考模型","仅资料档案":"僅資料檔案","全部模型类型":"全部模型類型","模型类型":"模型類型","文献方向":"文獻方向","同向":"同向","反向":"反向","中间倾向":"中間傾向","资料不足":"資料不足","参考范围":"參考範圍","模型对照议题":"模型對照議題","核心议题":"核心議題","非核心议题":"非核心議題","查看思想资料":"查看思想資料"});
+
+// One/two-anchor literature references are not eligible for three-anchor rankings.
+export const limitedThinkerProfiles = [
+  {
+    "id": "xunzi",
+    "scope": "《荀子》的礼与道德教化",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/xunzi/"
+    },
+    "anchors": [
+      {
+        "axis": "d86",
+        "direction": -1,
+        "note": "通过师法、学习与有意识的努力塑造行为；并非否认人具有先天倾向。"
+      },
+      {
+        "axis": "d41",
+        "direction": -1,
+        "note": "礼义传统被视为组织社会秩序的重要规范；不等于支持任何现存习俗。"
+      }
+    ]
+  },
+  {
+    "id": "plato",
+    "scope": "《理想国》的哲人治理",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ancient-political/"
+    },
+    "anchors": [
+      {
+        "axis": "d21",
+        "direction": 1,
+        "note": "理想城邦的正式政治职责由哲人统治者及护卫者承担；这里仅近似对应政治决策的知识与专业资格，而非现代授权制度。"
+      }
+    ]
+  },
+  {
+    "id": "engels",
+    "scope": "《反杜林论》及《社会主义从空想到科学的发展》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/engels/"
+    },
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": -1,
+        "note": "讨论生产资料社会占有以克服资本主义生产关系；社会所有不必然等于现代国家所有。"
+      },
+      {
+        "axis": "d84",
+        "direction": 1,
+        "note": "以生产方式与社会关系的结构性转变讨论社会主义；不对具体现代改革手段给出推断。"
+      }
+    ]
+  },
+  {
+    "id": "gramsci",
+    "scope": "1919—1920年工厂委员会论述",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/gramsci/"
+    },
+    "anchors": [
+      {
+        "axis": "d15",
+        "direction": -1,
+        "note": "重视工厂委员会及劳动者参与生产组织的能力。"
+      },
+      {
+        "axis": "d21",
+        "direction": -1,
+        "note": "工厂委员会构想包含由基层参与形成的民主组织；不等于其所有时期的国家制度主张。"
+      }
+    ]
+  },
+  {
+    "id": "luxemburg",
+    "scope": "《群众罢工》与改良、革命之争",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/luxemburg/"
+    },
+    "anchors": [
+      {
+        "axis": "d84",
+        "direction": 1,
+        "note": "将社会主义的结构性变革视为目标，不将议会改良本身当作终点。"
+      },
+      {
+        "axis": "d21",
+        "direction": -1,
+        "note": "强调群众自主政治行动及基层组织能力；并非主张所有政策由直接投票决定。"
+      }
+    ]
+  },
+  {
+    "id": "bakunin",
+    "scope": "社会无政府主义对国家权威的批判",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
+    },
+    "anchors": [
+      {
+        "axis": "d24",
+        "direction": 1,
+        "note": "批判国家强制权威，主张以自由联合组织社会；并非主张减少一切共同公共服务。"
+      }
+    ]
+  },
+  {
+    "id": "keynes",
+    "scope": "凯恩斯主义的宏观经济稳定政策",
+    "source": {
+      "title": "IMF — What Is Keynesian Economics?",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/2014/09/basics.htm"
+    },
+    "anchors": [
+      {
+        "axis": "d16",
+        "direction": -1,
+        "note": "有效需求不足时可借助财政等政策稳定经济与就业；并非在所有经济阶段支持扩张。"
+      }
+    ]
+  },
+  {
+    "id": "friedman",
+    "scope": "《资本主义与自由》的财产及市场交换论述",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/capitalism/"
+    },
+    "anchors": [
+      {
+        "axis": "d11",
+        "direction": 1,
+        "note": "将私人财产与合作性市场交换视为竞争资本主义的基础；不代表所有公共资产必须私有化。"
+      },
+      {
+        "axis": "d12",
+        "direction": 1,
+        "note": "强调市场交换在协调经济活动中的作用；不等同否认公共规则与货币政策。"
+      }
+    ]
+  }
+];
