@@ -30,3 +30,6 @@ Remove the cream/serif newspaper styling, decorative section numbering and fragm
 
 ## v0.43 interface refinement
 Use stronger control borders separate from decorative dividers, slightly darker secondary text on light surfaces, and visible current-page navigation. Report overview precedes the optional detailed thinker catalog; narrow phones display full-width axis plots with at least 12px labels and values, and all three report metrics remain visible. Browser checks cover representative theme token combinations (4.5:1 text, 3:1 control edges), narrow viewport overflow and screenshots; they do not establish site-wide WCAG compliance. No external fonts, libraries or deployment assets are added.
+
+## v0.45 product entry
+A deep-green brand panel contrasts with the test selector. The radial diagram shows eight theme spokes and six dots per spoke, representing the structure of the questionnaire only, never a synthetic user result. A live selected-mode summary and mobile jump button make the starting action clearer. Topic cards and a two-by-two reference directory have real labels rather than decorative icons; no external artwork or font downloads. Keep previous functionality, theme controls, and explicit local storage/measurement caveats. Visual inspection on real devices remains necessary.

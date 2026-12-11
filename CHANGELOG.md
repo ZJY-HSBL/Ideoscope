@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.45.0 — 2026-12-11
+- Redesign the home entry with a branded dark-green editorial panel, a schematic eight-theme/48-dimension diagram (not a result), a prominent test selector, live selected-mode summary, mobile jump control and compact topic cards. Preserve all five test lengths, eight specialist tests, existing local records, bilingual references and privacy controls.
+- Add bilingual labels and browser checks of topic-map geometry, selected-mode updates, mobile navigation and English display. Defer the planned versioned construct revision in favor of the product UI request; no bank or scoring changes.
+
 ## v0.44.0 — 2026-12-11
 - Add reproducible bilingual item screening, normalized translation duplicate detection, lexical modality/negation flags, editorial wording flags and per-axis directional coverage. Review 80 items across eight previously identified high-risk constructs; correct four English translations for scope or wording fidelity. Keep Chinese source items, item IDs, directions, scoring, sampling and session format unchanged. Earlier English responses remain stored and cannot be retrospectively corrected; cross-language equivalence is unverified.
 
