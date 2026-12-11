@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.42.0 — 2026-12-11
+- Support browser Back/Forward for public pages and explicitly opened reference dossiers, with URL language restoration and no score or answer serialization. Restore private view markers only for existing local sessions; do not store answers in browser history. Language changes, quiz progress and live catalog filters replace rather than append entries. Atlas sub-tabs and search filters are not separately restored.
+- Repair the obsolete share-shortcut assertion from v0.41.1; preserve the privacy preview and full report export regression checks. Add browser navigation checks.
+
 ## v0.41.1 — 2026-12-11
 - Require a local share preview before every share-card download; remove the unreviewed full-disclosure shortcut. Default all political fields off and omit the specialist topic unless axis disclosure is enabled. Keep full personal report exports and scoring unchanged.
 - Extend browser regression coverage for default disclosure, explicit opt-in, PNG download, cancellation and reopening with reset options.
