@@ -54,3 +54,6 @@ Run npm test (including lifecycle tests), browser acceptance and release packagi
 
 ## v0.53 specialist continuation
 A real measurement workflow rather than an extra catalog feature. A completed 24-item specialist test covers the same four base items per axis as the 192-item deep general test. Carry over those base items and optional answered supplements, add 168 unused items from the other seven themes, preserve the base-length invariant and do not ask previously answered supplemental items again on the first pass. The continuation panel reports exact reused, added and total question counts. Explicit confirmation explains that the standalone report is replaced unless manually archived or backed up. No automatic archival, no inferred responses, no changes to scoring or active bank.
+
+## v0.54 history comparisons
+The archive summarizes actual score differences and response coverage separately; categories can overlap. Single-axis observations use a common signed scale and retain missing points without interpolation. The selected archive is marked, same-day entries have deterministic ordering, and incompatible mode/scope/base-length/bank/scoring records are excluded. Archive timestamps are save times, not independently verified test dates; repeated saves can appear separately. No inference of a true attitude change. All records remain on the device.

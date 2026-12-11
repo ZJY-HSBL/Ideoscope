@@ -193,6 +193,28 @@ export function compareHistory(previous,current,dimensions){
  });
 }
 
+/** Descriptive comparison only; a changed response count is not a confidence estimate. */
+export function historyComparisonSummary(previous,current,dimensions){
+ const rows=compareHistory(previous,current,dimensions);if(!rows)return null;
+ const old=new Map(previous.axes.map(a=>[a.id,a])),now=new Map(current.axes.map(a=>[a.id,a]));
+ const counts={comparable:0,changed:0,unchanged:0,missing:0,coverageChanged:0};
+ const axes=rows.map(row=>{const a=old.get(row.id),b=now.get(row.id),coverageChanged=a.asked!==b.asked||a.answered!==b.answered;
+  if(coverageChanged)counts.coverageChanged++;
+  if(row.delta===null)counts.missing++;else{counts.comparable++;if(row.delta===0)counts.unchanged++;else counts.changed++}
+  return {...row,previousAsked:a.asked,currentAsked:b.asked,coverageChanged};
+ });
+ return {counts,axes};
+}
+/** History points have no interpolated scores. Only the selected comparable cohort is included. */
+export function historyAxisSeries(records,current,axisId,dimensions){
+ if(!validHistoryRecord(current,dimensions)||!current.axes.some(a=>a.id===axisId))return [];
+ const cohort=new Map([[current.id,current]]);
+ for(const r of records)if(compareHistory(r,current,dimensions)!==null)cohort.set(r.id,r);
+ return [...cohort.values()].sort((a,b)=>a.createdAt-b.createdAt||a.id.localeCompare(b.id)).map(r=>{
+  const a=r.axes.find(a=>a.id===axisId);return {id:r.id,createdAt:r.createdAt,score:a.score,asked:a.asked,answered:a.answered,selected:r.id===current.id};
+ });
+}
+
 /** Navigation counts include explicit unsure responses, but valid answers do not. */
 export function quizProgress(session){
  const total=session.questions.length;

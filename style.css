@@ -363,3 +363,26 @@ body[data-view=results] .result-heading{display:grid;grid-template-columns:minma
  @media(max-width:660px){.report-expand{grid-template-columns:1fr;gap:10px}.report-expand>.primary{width:100%}.report-expand>p{justify-self:start}.report-expand-counts{gap:8px}}
 }
 @media print{.report-expand{display:none!important}}
+
+/* v0.54: historical comparison and actual per-axis observations. */
+@media screen{
+ .history-compare-summary:not(:empty){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:12px 0;border-block:1px solid var(--line);margin:12px 0}
+ .history-compare-summary>div{display:grid;gap:3px;min-width:0}
+ .history-compare-summary strong{font-size:23px;font-variant-numeric:tabular-nums;line-height:1.2}
+ .history-compare-summary span{font-size:12px;overflow-wrap:anywhere}
+ .history-change-filter{margin:0 0 10px;max-width:100%}
+ .history-trend{border:1px solid var(--line);padding:12px;border-radius:8px;margin:10px 0 18px}
+ .history-trend summary{cursor:pointer;font-weight:650;min-height:32px}
+ .history-trend select{max-width:100%;width:100%}
+ .history-trend-rows{display:grid;gap:8px;margin:10px 0 0}
+ .history-trend-row{border-top:1px solid var(--line);padding:8px 4px;min-width:0}
+ .history-trend-row.is-selected{border-left:3px solid var(--accent);padding-left:8px}
+ .history-trend-meta{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;font-size:12px;font-variant-numeric:tabular-nums}
+ .history-score-track{position:relative;height:10px;background:var(--track);border:1px solid var(--line);border-radius:4px;margin:7px 6px 0}
+ .history-score-track:before{content:"";position:absolute;left:50%;height:100%;border-left:1px solid var(--muted)}
+ .history-score-dot{position:absolute;top:50%;width:12px;height:12px;transform:translate(-50%,-50%);border-radius:50%;background:var(--accent);border:1px solid var(--paper)}
+ .history-score-track.is-missing{background:none;border-style:dashed}
+ .history-score-track.is-missing:before{display:none}
+ .history-coverage-label{font-size:11px;color:var(--muted)}
+ @media(max-width:660px){.history-compare-summary:not(:empty){grid-template-columns:repeat(2,minmax(0,1fr))}.history-values{max-width:44%}.history-trend-meta{gap:6px}}
+}
