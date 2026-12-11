@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.40.0 — 2026-12-11
+- Complete English reference dossier bodies, historical practice records, model evidence, portrait notes and key methodology/privacy copy. Preserve Chinese originals and scoring. Add full catalog translation coverage tests and cross-language browser checks.
+
 ## v0.39.0 — 2026-12-11
 - Add English translations for all 480 existing survey items; preserve Chinese source text, IDs, directions, response scale, scoring and local session format. English questionnaire coverage is complete; reference text localization and cross-language measurement validation remain pending.
 - Add English bank and language-switch regression coverage.
