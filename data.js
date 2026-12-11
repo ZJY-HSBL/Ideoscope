@@ -5709,8 +5709,7 @@ export const people = [
       }
     ],
     "caveat": "经济理论不足以推断全部政治、文化和外交立场。"
-  }
-,
+  },
   {
     "id": "laozi",
     "name": "老子",
@@ -5995,8 +5994,8 @@ export const people = [
     "period": "19世纪末至20世纪初",
     "work": "《互助论》《面包与自由》",
     "source": {
-      "title": "Cambridge University Press",
-      "url": "https://www.cambridge.org/core/books/abs/kropotkin-the-conquest-of-bread-and-other-writings/anarchism-from-the-encyclopaedia-britannica/C7FECC438F7387DEB7C97335D2652A4D"
+      "title": "International Review of Social History",
+      "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/kropotkins-theory-of-mutual-aid-in-historical-context/430D54DF385BC68B7A26843E854C7BE4"
     },
     "claims": [
       {
@@ -6064,8 +6063,8 @@ export const people = [
     "period": "20世纪",
     "work": "《资本主义与自由》《美国货币史》",
     "source": {
-      "title": "Federal Reserve Bank of Richmond",
-      "url": "https://www.richmondfed.org/publications/research/econ_focus/2024/q3_economic_history"
+      "title": "Hoover Institution",
+      "url": "https://www.hoover.org/profiles/milton-friedman"
     },
     "claims": [
       {
@@ -6101,6 +6100,190 @@ export const people = [
       }
     ],
     "caveat": "存在主义女性主义不能简化为某项具体性别政策。"
+  },
+  {
+    "id": "zhu-xi",
+    "name": "朱熹",
+    "en": "Zhu Xi",
+    "region": "中国传统思想",
+    "period": "南宋",
+    "work": "《四书章句集注》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/sum2024/entries/zhu-xi/"
+    },
+    "claims": [
+      {
+        "axis": "d41",
+        "summary": "重建儒学传统的价值体系，并将其用于理解社会伦理秩序。"
+      },
+      {
+        "axis": "d45",
+        "summary": "强调经典研习及道德修养在成德过程中的意义。"
+      }
+    ],
+    "caveat": "理学的修养论不是现代教育或文化政策的直接方案。"
+  },
+  {
+    "id": "wang-yangming",
+    "name": "王阳明",
+    "en": "Wang Yangming",
+    "region": "中国传统思想",
+    "period": "明代",
+    "work": "《传习录》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wang-yangming/"
+    },
+    "claims": [
+      {
+        "axis": "d45",
+        "summary": "强调道德认识需要通过实际行为得到落实。"
+      },
+      {
+        "axis": "d86",
+        "summary": "以良知与克服私欲讨论人的道德修养。"
+      }
+    ],
+    "caveat": "心学的知行关系不能直接换算成现代人性或教育量表。"
+  },
+  {
+    "id": "grotius",
+    "name": "胡果·格劳秀斯",
+    "en": "Hugo Grotius",
+    "region": "欧洲近现代",
+    "period": "17世纪",
+    "work": "《战争与和平法》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/grotius/"
+    },
+    "claims": [
+      {
+        "axis": "d35",
+        "summary": "以自然法讨论政治义务和行为的规范基础。"
+      },
+      {
+        "axis": "d61",
+        "summary": "讨论战争与和平中跨越国家界限的法律规则。"
+      }
+    ],
+    "caveat": "自然法与早期国际法论证不等于现代国际机构授权方案。"
+  },
+  {
+    "id": "spinoza",
+    "name": "巴鲁赫·斯宾诺莎",
+    "en": "Baruch Spinoza",
+    "region": "欧洲近现代",
+    "period": "17世纪",
+    "work": "《神学政治论》《政治论》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/spinoza-political/"
+    },
+    "claims": [
+      {
+        "axis": "d31",
+        "summary": "为思想自由和表达自由的政治意义提供论证。"
+      },
+      {
+        "axis": "d21",
+        "summary": "从自然权利与共同政治力量出发讨论民主治理。"
+      }
+    ],
+    "caveat": "其自然权利概念与现代个人权利理论存在区别。"
+  },
+  {
+    "id": "berlin",
+    "name": "以赛亚·伯林",
+    "en": "Isaiah Berlin",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《两种自由概念》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/berlin/"
+    },
+    "claims": [
+      {
+        "axis": "d82",
+        "summary": "区分免受干预的自由与自主支配自身的自由。"
+      },
+      {
+        "axis": "d46",
+        "summary": "价值多元论承认不同价值之间可能存在无法完全消除的冲突。"
+      }
+    ],
+    "caveat": "价值多元论不等于对任何文化政策或政治制度的认可。"
+  },
+  {
+    "id": "popper",
+    "name": "卡尔·波普尔",
+    "en": "Karl Popper",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《开放社会及其敌人》《历史决定论的贫困》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/popper/"
+    },
+    "claims": [
+      {
+        "axis": "d84",
+        "summary": "强调可以逐步修正和检验的社会改革，反对不可检验的历史预言。"
+      },
+      {
+        "axis": "d26",
+        "summary": "重视制度能否以非暴力方式更换不称职的统治者。"
+      }
+    ],
+    "caveat": "其制度主张不能解释为对所有现行政治制度的赞同。"
+  },
+  {
+    "id": "foucault",
+    "name": "米歇尔·福柯",
+    "en": "Michel Foucault",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《规训与惩罚》《性史》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/foucault/"
+    },
+    "claims": [
+      {
+        "axis": "d32",
+        "summary": "分析监视与规训如何在学校、监狱等制度中形成权力关系。"
+      },
+      {
+        "axis": "d34",
+        "summary": "考察现代惩罚制度及其与知识、权力的历史联系。"
+      }
+    ],
+    "caveat": "历史分析并非对现代监控或刑罚政策给出简单的赞成反对答案。"
+  },
+  {
+    "id": "habermas",
+    "name": "尤尔根·哈贝马斯",
+    "en": "Jürgen Habermas",
+    "region": "20世纪思想",
+    "period": "20世纪后期至21世纪",
+    "work": "《交往行为理论》《在事实与规范之间》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/habermas/"
+    },
+    "claims": [
+      {
+        "axis": "d21",
+        "summary": "讨论公众沟通与制度化民主决策之间的联系。"
+      },
+      {
+        "axis": "d25",
+        "summary": "通过话语理论解释现代民主法律秩序的正当性。"
+      }
+    ],
+    "caveat": "协商民主理论不等于无条件支持任何直接表决或专家治理安排。"
   }
 ];
 
@@ -6382,6 +6565,7 @@ Object.assign(english,{"抽题优先覆盖不同政策情境，尽量减少同�
 Object.assign(english,{"候选流派逐议题对照":"Compare candidate models","选择对照流派":"Select comparison model","比较的是模型已声明的议题方向；未设定方向不等于反对。":"Only stated model directions are compared. An unspecified direction is not opposition.","同向议题":"Shared","反向议题":"Opposing","仅前者设定":"First only","仅后者设定":"Second only","这两个参考模型高度重叠；分数接近不表示存在两个独立的身份结论。":"These reference models overlap substantially; similar scores do not establish two distinct identity conclusions.","议题":"Issue","你的回答":"Your response","未设定":"Unspecified","核心":"Core","没有反向议题的模型可能主要在关注议题范围上有差异；不能据此证明实际流派完全一致。":"Models without opposed anchors may differ mainly in scope. This does not establish that the actual traditions are identical.","核心议题必须达到同向阈值；缺失、中间倾向或反向均不通过。未答议题不增加匹配分。":"Core anchors must meet the alignment threshold; missing, neutral and opposed responses do not qualify. Unanswered anchors add no alignment."});
 Object.assign(english,{"思想索引":"Thought index","按共同议题、历史时期或流派资料浏览。共同议题不表示思想传承、认同或影响关系。":"Browse by shared issue, historical period or reference entry. Shared issues do not imply intellectual descent, agreement or influence.","议题索引":"Issue index","历史时期":"Historical periods","流派比较":"Compare traditions","相关思想流派":"Related traditions","相关历史人物":"Related thinkers","暂无共同议题索引。":"No shared issue index entries.","共同议题为编辑索引，不代表思想传承或历史影响。":"Shared issues are editorial cross-references, not historical influence or descent.","比较此流派":"Compare this tradition","依据现有人物档案中的宽泛活动时期编排，组内不按出生年份精确排序。":"Grouped by broad periods in existing dossiers, not exact birth order.","选择前者流派":"Select first tradition","选择后者流派":"Select second tradition","请选择两个不同流派。":"Choose two different traditions.","共同议题":"Shared issues","仅前者索引":"First-only topics","仅后者索引":"Second-only topics","参考模型方向对照":"Reference model directions","未设定方向不等于反对。":"Unspecified does not mean opposed."});
 Object.assign(english,{"自定义分享":"Customize sharing","自定义分享卡片":"Customize share card","默认隐藏所有政治观点。图片在本地生成，保存后请自行决定是否公开。":"Political views are hidden by default. The image is generated locally; choose whether to publish it.","公开意识形态参考结果":"Include ideology reference","公开历史人物对照":"Include historical thinker comparison","公开主要维度得分":"Include main dimension scores","意识形态结果未公开":"Ideology result withheld","人物对照结果未公开":"Thinker comparison withheld","维度结果未公开":"Dimension results withheld","分享卡片预览":"Share card preview","古代晚期至中世纪":"Late antiquity and medieval period","伊斯兰思想":"Islamic thought","中国传统思想":"Chinese intellectual traditions","古代晚期与中世纪欧洲":"Late antique and medieval Europe","老子":"Laozi","庄子":"Zhuangzi","黄宗羲":"Huang Zongxi","西塞罗":"Cicero","奥古斯丁":"Augustine of Hippo","托马斯·阿奎那":"Thomas Aquinas","法拉比":"Al-Farabi","伊本·赫勒敦":"Ibn Khaldun","伊曼努尔·康德":"Immanuel Kant","格奥尔格·黑格尔":"Georg Wilhelm Friedrich Hegel","皮埃尔-约瑟夫·蒲鲁东":"Pierre-Joseph Proudhon","米哈伊尔·巴枯宁":"Mikhail Bakunin","彼得·克鲁泡特金":"Peter Kropotkin","罗莎·卢森堡":"Rosa Luxemburg","马克斯·韦伯":"Max Weber","米尔顿·弗里德曼":"Milton Friedman","西蒙娜·德·波伏瓦":"Simone de Beauvoir"});
+Object.assign(english,{"文艺复兴与明代":"Renaissance and Ming period","朱熹":"Zhu Xi","王阳明":"Wang Yangming","胡果·格劳秀斯":"Hugo Grotius","巴鲁赫·斯宾诺莎":"Baruch Spinoza","以赛亚·伯林":"Isaiah Berlin","卡尔·波普尔":"Karl Popper","米歇尔·福柯":"Michel Foucault","尤尔根·哈贝马斯":"Jürgen Habermas"});
 export function translate(value,locale="zh-CN"){
  if(typeof value!=="string"||locale==="zh-CN")return value;
  if(locale==="zh-TW"&&Object.hasOwn(uiHant,value))return uiHant[value];
@@ -10267,6 +10451,464 @@ const portraitArt = {
     "note": "侧分后梳头发、短髭、西装和领结。"
   }
 };
+Object.assign(portraitArt,{
+  "kant": {
+    "bg": "#adaca0",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4d544c",
+    "lapel": "#778078",
+    "hair": "#726e62",
+    "light": "#b4afa1",
+    "face": "21,15 41,15 44,23 41,36 34,44 26,42 20,34 18,24",
+    "back": [
+      [
+        "h",
+        "13,20 18,11 27,7 41,9 48,16 50,30 44,43 20,43 14,35"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "18,22 19,14 25,10 35,11 42,12 47,20 42,21 38,17 28,17 23,20"
+      ],
+      [
+        "l",
+        "15,24 20,21 21,30 18,35 15,30"
+      ],
+      [
+        "l",
+        "43,22 48,23 46,34 42,36"
+      ],
+      [
+        "w",
+        "25,43 33,49 40,42 39,56 32,61 24,51"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      36,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_portrait_c1790.jpg",
+    "note": "独立像素插画设计；18世纪假发式发型、高额、深色外衣和领巾。 参考页已定位，尚未经人工图像比对。",
+    "ancient": true
+  },
+  "hegel": {
+    "bg": "#a9b1b4",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#484346",
+    "lapel": "#778078",
+    "hair": "#80776e",
+    "light": "#b8b0a0",
+    "face": "22,13 41,13 45,23 43,37 36,44 27,43 21,35 19,23",
+    "back": [
+      [
+        "h",
+        "14,20 18,11 25,7 38,7 46,13 50,26 46,40 21,39 15,31"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "18,21 20,14 25,10 34,9 41,13 46,19 42,23 38,17 30,15 24,17"
+      ],
+      [
+        "l",
+        "23,12 30,9 38,11 39,14 30,13"
+      ],
+      [
+        "w",
+        "24,44 32,48 40,43 43,51 33,60 24,51"
+      ],
+      [
+        "t",
+        "28,49 37,49 38,54 32,59 27,54"
+      ]
+    ],
+    "eyes": [
+      26,
+      26,
+      37,
+      26
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/File:Hegel_portrait_by_Schlesinger_1831.jpg",
+    "note": "独立像素插画设计；灰发、清晰额线、深色高领外套。 参考页已定位，尚未经人工图像比对。",
+    "ancient": true
+  },
+  "proudhon": {
+    "bg": "#b5aa91",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#55483c",
+    "lapel": "#778078",
+    "hair": "#766c5c",
+    "light": "#b9a98f",
+    "face": "21,14 42,14 45,24 42,37 35,44 26,43 19,34 19,24",
+    "back": [
+      [
+        "h",
+        "15,20 19,10 27,7 40,8 48,15 49,30 44,40 20,40 16,31"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "18,22 21,14 27,10 39,11 45,17 44,25 39,17 30,16 23,19"
+      ],
+      [
+        "h",
+        "20,35 26,37 32,34 39,36 44,34 43,44 36,52 28,51 22,45"
+      ],
+      [
+        "g",
+        "22,24 31,24 32,30 24,32 22,28"
+      ],
+      [
+        "g",
+        "34,24 43,24 43,29 36,32 34,28"
+      ],
+      [
+        "g",
+        "31,26 34,27"
+      ],
+      [
+        "w",
+        "25,45 32,51 39,45 40,51 32,60 25,51"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/File:Pierre-Joseph_Proudhon.jpg",
+    "note": "独立像素插画设计；19世纪眼镜、胡须和学者服饰的艺术化设计。 参考页已定位，尚未经人工图像比对。",
+    "ancient": true
+  },
+  "bakunin": {
+    "bg": "#9ca99f",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#454e45",
+    "lapel": "#778078",
+    "hair": "#544a40",
+    "light": "#897966",
+    "face": "20,16 43,15 47,25 44,37 36,45 25,43 18,34 17,25",
+    "back": [
+      [
+        "h",
+        "8,20 12,10 20,5 30,8 41,5 50,10 55,21 51,33 55,42 46,49 18,49 9,40"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "16,24 17,16 22,10 30,12 38,10 46,16 48,26 42,21 35,17 26,17 21,24"
+      ],
+      [
+        "h",
+        "18,31 25,34 31,31 39,33 46,30 48,40 43,49 35,58 25,55 18,46"
+      ],
+      [
+        "l",
+        "20,36 25,38 27,47 23,45"
+      ],
+      [
+        "l",
+        "34,37 39,39 43,35 40,47 35,53"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      26
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/File:Mikhail_Bakunin.jpg",
+    "note": "独立像素插画设计；蓬松头发与宽大的全须，深色外套。 参考页已定位，尚未经人工图像比对。",
+    "ancient": true
+  },
+  "kropotkin": {
+    "bg": "#a5b2b2",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4d565d",
+    "lapel": "#778078",
+    "hair": "#8b897d",
+    "light": "#c3c1b1",
+    "face": "21,11 40,11 45,22 43,36 36,45 27,45 20,35 18,24",
+    "back": [
+      [
+        "h",
+        "15,22 17,15 23,9 40,9 47,17 49,29 45,43 20,44 15,35"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,20 20,13 24,12 22,25 21,34 18,31"
+      ],
+      [
+        "h",
+        "40,12 45,15 48,22 46,35 42,35 42,23"
+      ],
+      [
+        "h",
+        "20,31 26,34 32,32 39,34 44,31 45,42 41,52 33,60 24,54 20,44"
+      ],
+      [
+        "l",
+        "24,38 29,40 31,54 27,50"
+      ],
+      [
+        "l",
+        "35,39 40,37 39,49 34,56"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/File:Portrait_of_P.N._Kropotkin.jpg",
+    "note": "独立像素插画设计；高额、灰白鬓发与长须。 参考页已定位，尚未经人工图像比对。",
+    "ancient": true
+  },
+  "luxemburg": {
+    "bg": "#b2a5a2",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4d454b",
+    "lapel": "#778078",
+    "hair": "#443a37",
+    "light": "#786761",
+    "face": "22,16 41,16 45,25 42,37 36,44 27,43 20,35 19,25",
+    "back": [
+      [
+        "h",
+        "13,22 15,11 22,6 36,6 47,10 52,21 49,39 43,47 19,46 12,37"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "18,24 19,16 24,11 32,11 42,9 47,18 45,25 40,19 31,17 24,20 22,32"
+      ],
+      [
+        "l",
+        "23,12 31,9 39,10 41,13 29,14"
+      ],
+      [
+        "w",
+        "25,44 33,47 39,43 40,51 33,58 25,51"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/File:Rosaluxemburg.jpg",
+    "note": "独立像素插画设计；深色盘发和高领服装；非照片复刻。 参考页已定位，尚未经人工图像比对。",
+    "ancient": true
+  },
+  "weber": {
+    "bg": "#abb4af",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#41474c",
+    "lapel": "#778078",
+    "hair": "#5c5349",
+    "light": "#928471",
+    "face": "21,12 41,12 45,23 43,37 36,45 27,44 21,35 18,24",
+    "back": [
+      [
+        "h",
+        "15,20 20,11 28,7 40,8 47,15 49,26 45,39 21,39 16,32"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "18,22 20,13 27,9 36,10 42,12 46,20 42,23 39,16 30,14 24,17"
+      ],
+      [
+        "h",
+        "21,32 27,34 32,31 38,33 43,31 44,41 39,49 32,52 25,47 21,40"
+      ],
+      [
+        "l",
+        "26,39 30,41 31,48 27,45"
+      ],
+      [
+        "w",
+        "25,45 32,49 40,44 41,52 32,62 23,52"
+      ],
+      [
+        "t",
+        "30,50 35,50 35,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      26
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg",
+    "note": "独立像素插画设计；短发、浓须与20世纪初正装。 参考页已定位，尚未经人工图像比对。",
+    "ancient": true
+  },
+  "friedman": {
+    "bg": "#b4b5a5",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#43505d",
+    "lapel": "#778078",
+    "hair": "#8c897f",
+    "light": "#c8c7b9",
+    "face": "21,11 41,11 45,21 43,36 36,45 27,44 21,35 18,23",
+    "back": [
+      [
+        "h",
+        "16,21 20,11 25,9 40,9 46,15 48,24 44,38 20,38 16,31"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "18,23 20,14 24,11 25,16 21,25 21,33 18,31"
+      ],
+      [
+        "h",
+        "40,11 45,14 47,22 45,33 42,33 42,23"
+      ],
+      [
+        "g",
+        "21,24 31,24 31,31 22,31"
+      ],
+      [
+        "g",
+        "34,24 44,24 43,31 34,31"
+      ],
+      [
+        "g",
+        "31,26 34,26"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,63 23,51"
+      ],
+      [
+        "t",
+        "29,50 35,49 37,55 32,62 29,56"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/File:Portrait_of_Milton_Friedman.jpg",
+    "note": "独立像素插画设计；高额、眼镜、灰色鬓发与西装。 参考页已定位，尚未经人工图像比对。",
+    "ancient": true
+  }
+});
 function drawPixelPortrait(a){
  const palette={h:a.hair,l:a.light,w:"#e8e2cb",g:"#353b3d",t:"#625651",c:a.coat};
  const pixels=Array.from({length:64},()=>Array(64).fill(a.bg));

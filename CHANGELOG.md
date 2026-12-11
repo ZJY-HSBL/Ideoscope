@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.32.0 — 2026-12-11
+- Fix share dialog dismissal race; expand to 61 thinker dossiers with SEP sources and 44 original illustrated avatars (new art marked as interpretation pending visual verification). Keep 20 comparison models. Refine Friedman and Kropotkin reference links.
+
 ## v0.31.0 — 2026-12-11
 - Add 17 sourced educational thinker dossiers (53 total) and period-index coverage; preserve existing 20 comparison models and 36 original illustrations. New dossiers use explicit placeholder art pending sourced portrait work.
 - Add local configurable sharing preview with political fields off by default, preserving original export. No upload, public result URL or third-party service.
