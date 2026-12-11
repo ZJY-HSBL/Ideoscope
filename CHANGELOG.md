@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.57.0 — 2026-12-11
+- Preserve the complete v1 data and scoring modules as immutable-version research snapshots; introduce an edition registry that dispatches validation, scoring, archive reads and comparisons by bank/scoring identifiers. Production registers only the approved v1 edition. Offline tests build a complete 48-axis candidate edition by replacing the four draft axes, exercise both editions and reject cross-version comparisons, unknown versions and mislabeled sessions. No candidate activation, reference-profile remapping or multi-edition browser UI yet.
+
 ## v0.56.0 — 2026-12-11
 - Add question-map filtering for valid answers, unsure and unanswered items, direct question-number navigation with sequential-answer guards, and a shortcut from reviewed items to the first unanswered question. Preserve the actual question order, answers, scoring and existing 40-item pagination. Guard keyboard shortcuts during IME composition. Add navigation state and browser regression tests.
 

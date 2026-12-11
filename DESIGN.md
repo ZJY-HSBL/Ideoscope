@@ -63,3 +63,6 @@ Use a random per-attempt ID, not a hash of political responses. Preserve it duri
 
 ## v0.56 questionnaire navigation
 Use actual response states for question filters and availability. Keep the original displayed question numbers after filtering. Direct jump cannot skip uncompleted questions. Provide a separate jump back to the first unanswered question while reviewing old answers. All controls are keyboard accessible, localized and have 44px targets. No mandatory timers, auto-generated personality commentary or scoring changes.
+
+## v0.57 measurement edition boundary
+Production delegates session restore, report scoring and archive operations to a version registry restricted to the approved bank. The offline suite demonstrates two independent editions with strict version dispatch, preserves old module snapshots and refuses cross-version comparisons. Browser rendering and other workflows still use v1; no visible experimental selector or candidate matching claims. Candidate activation is a separate release gate.

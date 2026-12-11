@@ -70,9 +70,9 @@ export function followupQuestions(dimensions,s,random=Math.random,maxAxes=6){
   return (left<right?[-1]:right<left?[1]:[-1,1]).flatMap(v=>{const eligible=pool.filter(q=>q.direction===v);return eligible.length?diverseSubset(eligible,1,d.redundancyClusters??[],prev,random):[]}).map(q=>({...q,dimension:d.id,group:d.group}));
  }),random);
 }
-export function validSession(s,dimensions){
+export function validSession(s,dimensions,version=measurementVersion()){
  if(!s||!["quick","standard","deep","full","exhaustive","special"].includes(s.mode)||!Array.isArray(s.questions)||!s.answers||typeof s.answers!=="object"||Array.isArray(s.answers))return false;
- if(!compatibleMeasurement(s)||!validAttemptId(s))return false;
+ if(!compatibleMeasurement(s,version)||!validAttemptId(s))return false;
  if(s.mode==="special"&&!dimensions.some(d=>d.group===s.group))return false;
  const scope=sessionScope(dimensions,s),counts={quick:[1],standard:[2],deep:[3,4],full:[6],exhaustive:[10],special:[4]},base=s.baseLength??s.questions.length;
  if(!Number.isInteger(base)||!counts[s.mode].includes(base/scope.length)||base>s.questions.length||s.questions.length>scope.reduce((n,d)=>n+d.items.length,0))return false;
@@ -161,17 +161,17 @@ export function bankFingerprint(dimensions){
  return hash.toString(16).padStart(8,"0");
 }
 export function measurementVersion(){return {bank:HISTORY_BANK,scoring:SCORING_VERSION}}
-export function compatibleMeasurement(record){
- return (!Object.hasOwn(record,"bank")||record.bank===HISTORY_BANK)&&(!Object.hasOwn(record,"scoring")||record.scoring===SCORING_VERSION);
+export function compatibleMeasurement(record,version=measurementVersion()){
+ return (!Object.hasOwn(record,"bank")||record.bank===version.bank)&&(!Object.hasOwn(record,"scoring")||record.scoring===version.scoring);
 }
 function validAttemptId(record){return !Object.hasOwn(record,"attemptId")||(typeof record.attemptId==="string"&&/^[a-zA-Z0-9_-]{16,100}$/.test(record.attemptId))}
-export function makeHistoryRecord(dimensions,s,id,createdAt){
- if(!validSession(s,dimensions)||s.index!==s.questions.length||typeof id!=="string"||!id||!Number.isFinite(createdAt))throw Error("Invalid completed test");
+export function makeHistoryRecord(dimensions,s,id,createdAt,version=measurementVersion()){
+ if(!validSession(s,dimensions,version)||s.index!==s.questions.length||typeof id!=="string"||!id||!Number.isFinite(createdAt))throw Error("Invalid completed test");
  const axes=score(sessionScope(dimensions,s),s.questions,s.answers).map(({id,score,asked,answered})=>({id,score,asked,answered}));
- return {id,createdAt,...measurementVersion(),...(s.attemptId?{attemptId:s.attemptId}:{}),mode:s.mode,group:s.mode==="special"?s.group:null,baseLength:s.baseLength??s.questions.length,axes};
+ return {id,createdAt,...version,...(s.attemptId?{attemptId:s.attemptId}:{}),mode:s.mode,group:s.mode==="special"?s.group:null,baseLength:s.baseLength??s.questions.length,axes};
 }
-export function validHistoryRecord(record,dimensions){
- if(!record||typeof record.id!=="string"||!record.id||record.id.length>100||!Number.isSafeInteger(record.createdAt)||record.createdAt<0||record.createdAt>8640000000000000||record.bank!==HISTORY_BANK||!compatibleMeasurement(record)||!["quick","standard","deep","full","exhaustive","special"].includes(record.mode)||!Array.isArray(record.axes))return false;
+export function validHistoryRecord(record,dimensions,version=measurementVersion()){
+ if(!record||typeof record.id!=="string"||!record.id||record.id.length>100||!Number.isSafeInteger(record.createdAt)||record.createdAt<0||record.createdAt>8640000000000000||record.bank!==version.bank||!compatibleMeasurement(record,version)||!["quick","standard","deep","full","exhaustive","special"].includes(record.mode)||!Array.isArray(record.axes))return false;
  if(!validAttemptId(record)||Object.hasOwn(record,"updatedAt")&&(!Number.isSafeInteger(record.updatedAt)||record.updatedAt<record.createdAt||record.updatedAt>8640000000000000))return false;
  if(record.mode!=="special"&&record.group!==null)return false;
  const scope=sessionScope(dimensions,record),counts={quick:[1],standard:[2],deep:[3,4],full:[6],exhaustive:[10],special:[4]};
@@ -202,8 +202,8 @@ export function upsertHistory(records,record,dimensions){
  if(records.some(r=>r.id===record.id))throw Error("Duplicate archive ID");
  return {status:"created",records:[record,...records],id:record.id};
 }
-export function compareHistory(previous,current,dimensions){
- if(!validHistoryRecord(previous,dimensions)||!validHistoryRecord(current,dimensions)||previous.id===current.id||previous.bank!==current.bank||previous.mode!==current.mode||previous.group!==current.group||previous.baseLength!==current.baseLength)return null;
+export function compareHistory(previous,current,dimensions,version=measurementVersion()){
+ if(!validHistoryRecord(previous,dimensions,version)||!validHistoryRecord(current,dimensions,version)||previous.id===current.id||previous.bank!==current.bank||previous.mode!==current.mode||previous.group!==current.group||previous.baseLength!==current.baseLength)return null;
  const old=new Map(previous.axes.map(a=>[a.id,a])),now=new Map(current.axes.map(a=>[a.id,a]));
  return sessionScope(dimensions,current).map(d=>{
   const a=old.get(d.id),b=now.get(d.id);
@@ -327,4 +327,41 @@ export function publicRoute(params,collections){
 export function publicQuery(route,collections){
  const candidate=new URLSearchParams();candidate.set("lang",route.locale??"zh-CN");candidate.set("view",route.view??"home");if(route.id)candidate.set("id",route.id);
  const safe=publicRoute(candidate,collections),out=new URLSearchParams();if(safe.locale)out.set("lang",safe.locale);if(safe.view!=="home")out.set("view",safe.view);if(safe.id)out.set("id",safe.id);return out.toString();
+}
+
+/** Version dispatch keeps each questionnaire's own axis definitions, items and scoring.
+ * Only register approved editions in production. Unknown IDs never fall back. */
+export function createMeasurementEdition(dimensions,version){
+ if(!Array.isArray(dimensions)||!dimensions.length||typeof version?.bank!=="string"||!version.bank||version.scoring!==SCORING_VERSION)throw Error("Unsupported measurement edition");
+ const meta=Object.freeze({bank:version.bank,scoring:version.scoring});
+ return Object.freeze({version:meta,
+  validSession:s=>validSession(s,dimensions,meta),
+  validRecord:r=>validHistoryRecord(r,dimensions,meta),
+  scoreSession:s=>score(sessionScope(dimensions,s),s.questions,s.answers),
+  archive:(s,id,at)=>makeHistoryRecord(dimensions,s,id,at,meta),
+  compare:(a,b)=>compareHistory(a,b,dimensions,meta)});
+}
+export function createMeasurementRegistry(editions,{legacyBank=HISTORY_BANK,activeBank=HISTORY_BANK}={}){
+ const byBank=new Map();
+ for(const edition of editions){const id=edition.version.bank;if(byBank.has(id))throw Error("Duplicate measurement edition");byBank.set(id,edition)}
+ if(!byBank.has(legacyBank)||!byBank.has(activeBank))throw Error("Missing measurement edition");
+ function resolve(record){
+  if(!record||typeof record!=="object")return null;
+  const bank=Object.hasOwn(record,"bank")?record.bank:legacyBank,edition=byBank.get(bank);
+  if(!edition)return null;
+  if(Object.hasOwn(record,"scoring"))return record.scoring===edition.version.scoring?edition:null;
+  return bank===legacyBank?edition:null;
+ }
+ function validateSession(s){const edition=resolve(s);return Boolean(edition&&edition.validSession(s))}
+ function validateRecord(r){const edition=resolve(r);return Boolean(edition&&edition.validRecord(r))}
+ function scoreSession(s){const edition=resolve(s);return edition&&edition.validSession(s)?edition.scoreSession(s):null}
+ function archive(s,id,at){const edition=resolve(s);return edition&&edition.validSession(s)&&s.index===s.questions.length?edition.archive(s,id,at):null}
+ function compare(a,b){const first=resolve(a),second=resolve(b);return first&&first===second&&first.validRecord(a)&&second.validRecord(b)?first.compare(a,b):null}
+ function readArchive(raw){
+  if(raw===null)return [];
+  const parsed=JSON.parse(raw);
+  if(parsed?.schema!==1||!Array.isArray(parsed.records)||parsed.records.length>HISTORY_LIMIT||!parsed.records.every(validateRecord)||new Set(parsed.records.map(r=>r.id)).size!==parsed.records.length)throw Error("Invalid history");
+  return parsed.records;
+ }
+ return Object.freeze({active:byBank.get(activeBank).version,resolve,validateSession,validateRecord,scoreSession,archive,compare,readArchive});
 }
