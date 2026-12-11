@@ -17492,3 +17492,5 @@ Object.assign(english,{
   "米哈伊尔·戈尔巴乔夫": "Mikhail Gorbachev",
   "纳尔逊·曼德拉": "Nelson Mandela"
 });
+
+Object.assign(english,{"跳至主要内容":"Skip to main content"});

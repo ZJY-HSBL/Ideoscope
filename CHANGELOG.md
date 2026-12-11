@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.40.1 — 2026-12-11
+- Fix bilingual browser acceptance for two simultaneously displayed historical dossiers. Search original, English and Traditional Chinese labels across references and results. Preserve selected dossier and both statesperson comparison selections when switching languages. Add localized JSON labels without changing canonical source fields or scores; localize skip link.
+
 ## v0.40.0 — 2026-12-11
 - Complete English reference dossier bodies, historical practice records, model evidence, portrait notes and key methodology/privacy copy. Preserve Chinese originals and scoring. Add full catalog translation coverage tests and cross-language browser checks.
 
