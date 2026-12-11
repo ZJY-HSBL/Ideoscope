@@ -242,3 +242,8 @@ export function thinkerIssueEvidence(results,people,rankedProfiles=[],limitedPro
   return {id:p.id,tier,scope:profile?.scope??null,source:profile?.source??p.source,observed:rows.filter(row=>row.score!==null).length,total:rows.length,rows};
  });
 }
+
+/** Filter documented historical practice; no user score or inferred stance. */
+export function filterStatespeople(entries,{query="",region="",era="",axis=""}={}){
+ const q=query.trim().toLocaleLowerCase();return entries.filter(p=>(!region||p.region===region)&&(!era||p.era===era)&&(!axis||p.events.some(e=>e.axis===axis))&&(!q||[p.name,p.en,p.region,p.era,p.period,p.role,p.context,...p.events.map(e=>e.summary)].join(" ").toLocaleLowerCase().includes(q))).sort((a,b)=>a.year-b.year||a.id.localeCompare(b.id));
+}

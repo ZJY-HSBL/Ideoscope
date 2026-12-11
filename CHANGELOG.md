@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.38.0 — 2026-12-11
+- Add independent historical practice archive with 17 statespeople, 34 documented events, source links, search/region/era/issue filters and side-by-side comparison. Link Wang Anshi's separate theory and practice dossiers. No scoring, portraits or inferred ideology in the practice archive.
+- Add data and browser regressions; preserve existing 100-thinker catalog and quiz.
+
 ## v0.37.0 — 2026-12-11
 - Add 27 sourced educational dossiers, 54 original literature summaries, 27 explicitly interpretive avatars and timeline entries. All 100 dossiers are available in the knowledge index and result comparisons. Preserve ranked and limited model counts (24 and 8); 68 contextual entries have no inferred direction.
 - Update full-coverage browser and engine tests, source and portrait documentation.

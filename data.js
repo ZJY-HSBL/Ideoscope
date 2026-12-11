@@ -7467,6 +7467,7 @@ Object.assign(english,{"北美政治思想":"North American political thought","
 Object.assign(english,{"人物研究资料（非肖像来源）":"Biographical reference (not a portrait source)","历史图像参考":"Historical image reference"});
 Object.assign(english,{"全部人物文献对照":"All thinker literature comparisons","按人物阅读文献观点与自己的有效维度结果。三议题参考模型参与既有排名，限定方向模型仅逐项对照，其他档案不推断人物方向。":"Read documented views alongside your observed scores. Three-issue references are ranked under existing rules; limited directions are compared issue by issue; other dossiers make no inference about the thinker’s direction.","搜索对照人物":"Search comparison thinkers","人物参考类型":"Thinker reference type","选择对照人物":"Select thinker","三议题参考模型":"Three-issue reference","限定方向对照":"Limited directional reference","文献背景对照":"Literature context","不推定人物方向":"No direction inferred","限定方向对照（不参与排名）":"Limited reference (not ranked)","仅并列展示文献观点与相关维度的本人回答，不推定人物方向，不参与排序。":"Literature and personal scores are displayed side by side without inferring direction or ranking."});
 Object.assign(english,{"顾炎武":"Gu Yanwu","王夫之":"Wang Fuzhi","陈亮":"Chen Liang","叶适":"Ye Shi","苏格拉底":"Socrates","伊壁鸠鲁":"Epicurus","塞涅卡":"Seneca","马可·奥勒留":"Marcus Aurelius","帕多瓦的马西利乌斯":"Marsilius of Padua","让·博丹":"Jean Bodin","塞缪尔·普芬道夫":"Samuel Pufendorf","孔多塞":"Marquis de Condorcet","威廉·冯·洪堡":"Wilhelm von Humboldt","约翰·杜威":"John Dewey","弗里德里希·尼采":"Friedrich Nietzsche","默里·罗斯巴德":"Murray Rothbard","埃莉诺·奥斯特罗姆":"Elinor Ostrom","康有为":"Kang Youwei","胡适":"Hu Shi","陈独秀":"Chen Duxiu","严复":"Yan Fu","毛泽东":"Mao Zedong","考底利耶":"Kautilya","德尼·狄德罗":"Denis Diderot","威廉·戈德温":"William Godwin","托马斯·莫尔":"Thomas More","艾玛·戈德曼":"Emma Goldman"});
+Object.assign(english,{"历史政治人物":"Historical statespeople","浏览历史制度实践与争议":"Explore policies and historical controversies","独立的施政记录图鉴：按历史背景、制度实践及争议阅读，不推定政治人格或参与测评排名。":"Independent historical practice archive: read historical context, institutions and controversies. No inferred personality or ranking.","浏览档案":"Browse dossiers","施政比较":"Compare political practice","思想家图鉴":"Thinker catalog","历史背景":"Historical context","制度实践":"Institutional practice","历史限制与争议":"Historical limitations and controversies","参考资料":"References","查看思想文献档案":"View intellectual dossier","议题标签仅用于索引历史实践，不代表现代问卷答案。":"Issue tags index historical practice, not modern questionnaire answers.","选择第一位政治人物":"Select first statesperson","选择第二位政治人物":"Select second statesperson","请选择两位不同人物。":"Choose two different people.","搜索历史政治人物":"Search historical statespeople","政治人物地区":"Region of statesperson","政治人物时期":"Historical era","全部地区":"All regions","全部时期":"All eras","查看历史施政档案":"View historical practice dossier","东亚":"East Asia","南亚":"South Asia","欧洲":"Europe","北美":"North America","西亚":"West Asia","非洲":"Africa","中古":"Medieval","早期近代":"Early modern","近代":"Modern history","现代":"Contemporary history"});
 export function translate(value,locale="zh-CN"){
  if(typeof value!=="string"||locale==="zh-CN")return value;
  if(locale==="zh-TW"&&Object.hasOwn(uiHant,value))return uiHant[value];
@@ -15323,3 +15324,583 @@ export const limitedThinkerProfiles = [
     ]
   }
 ];
+
+// Historical practice is independent of the thinker ranking and questionnaire.
+export const statespeople = [
+  {
+    "id": "qin-shihuang",
+    "name": "秦始皇",
+    "en": "Qin Shi Huang",
+    "region": "东亚",
+    "era": "古代",
+    "year": -221,
+    "period": "前221—前210年",
+    "role": "秦朝皇帝",
+    "context": "秦统一六国后建立帝国行政体系。",
+    "caveat": "统一制度便利跨地区行政与经济活动；严苛徭役和刑罚也造成沉重社会负担。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d23",
+        "date": "前221年后",
+        "summary": "推广郡县行政及中央任官。"
+      },
+      {
+        "axis": "d12",
+        "date": "前221年后",
+        "summary": "统一度量衡、货币及文字规范。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "American Journal of Archaeology",
+        "url": "https://ajaonline.org/online-museum-review/369/"
+      }
+    ]
+  },
+  {
+    "id": "pericles",
+    "name": "伯里克利",
+    "en": "Pericles",
+    "region": "欧洲",
+    "era": "古代",
+    "year": -460,
+    "period": "约前460—前429年",
+    "role": "雅典政治家",
+    "context": "古典雅典的公民政治与海上同盟。",
+    "caveat": "雅典民主仅限具有公民资格者，排除妇女、奴隶和外邦居民；同盟中的雅典支配亦须考察。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d21",
+        "date": "前5世纪",
+        "summary": "推动公民参与公共事务。"
+      },
+      {
+        "axis": "d55",
+        "date": "前5世纪",
+        "summary": "雅典在提洛同盟中的权力扩张。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Encyclopaedia Iranica",
+        "url": "https://www.iranicaonline.org/articles/pericles/"
+      }
+    ]
+  },
+  {
+    "id": "ashoka",
+    "name": "阿育王",
+    "en": "Ashoka",
+    "region": "南亚",
+    "era": "古代",
+    "year": -268,
+    "period": "约前268—前232年",
+    "role": "孔雀王朝君主",
+    "context": "孔雀王朝统治印度次大陆大部。",
+    "caveat": "石刻反映统治者公开宣示的规范；其在各地的实施效果不能仅凭诏令判断。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d42",
+        "date": "前3世纪",
+        "summary": "诏令倡导宗教群体相互尊重。"
+      },
+      {
+        "axis": "d72",
+        "date": "前3世纪",
+        "summary": "诏令记载为人和动物安排医疗。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Museum, New Delhi",
+        "url": "https://nationalmuseumindia.gov.in/en/collections/index/21"
+      },
+      {
+        "title": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Edicts_of_Ashoka/"
+      }
+    ]
+  },
+  {
+    "id": "tang-taizong",
+    "name": "唐太宗",
+    "en": "Emperor Taizong of Tang",
+    "region": "东亚",
+    "era": "中古",
+    "year": 626,
+    "period": "626—649年",
+    "role": "唐朝皇帝",
+    "context": "唐初政权巩固及行政建设。",
+    "caveat": "贞观治理与君主世袭制度并存；史料中的理想治理论述不等于所有政策的实际效果。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d22",
+        "date": "贞观年间",
+        "summary": "重视臣下谏议与官员任用。"
+      },
+      {
+        "axis": "d62",
+        "date": "贞观年间",
+        "summary": "维持军备并进行对外军事活动。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Columbia University · Asia for Educators",
+        "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-taizong-effective.htm"
+      },
+      {
+        "title": "Columbia University · Military forces",
+        "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-taizong-military.htm"
+      }
+    ]
+  },
+  {
+    "id": "wang-anshi-practice",
+    "name": "王安石",
+    "en": "Wang Anshi",
+    "region": "东亚",
+    "era": "中古",
+    "year": 1069,
+    "period": "1069—1076年（主要执政阶段）",
+    "role": "北宋宰相、改革家",
+    "context": "宋神宗时期的新法改革。",
+    "caveat": "青苗法旨在缓解农户借贷困难并增加财政能力，但实际执行、摊派及利息问题存在争论。",
+    "thinkerId": "wang-anshi",
+    "events": [
+      {
+        "axis": "d12",
+        "date": "1069年起",
+        "summary": "推行青苗法，由官府向农户提供季节性贷款。"
+      },
+      {
+        "axis": "d84",
+        "date": "熙宁年间",
+        "summary": "实施财政、行政及其他制度改革。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Columbia University · 王安石青苗法奏议",
+        "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-wang-anshi-crop-loans.htm"
+      }
+    ]
+  },
+  {
+    "id": "akbar",
+    "name": "阿克巴",
+    "en": "Akbar",
+    "region": "南亚",
+    "era": "早期近代",
+    "year": 1556,
+    "period": "1556—1605年",
+    "role": "莫卧儿帝国皇帝",
+    "context": "莫卧儿帝国扩张与行政整合。",
+    "caveat": "宗教宽容措施与君主集中权力并存，不能等同现代政教分离或平等公民制度。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d22",
+        "date": "16世纪后期",
+        "summary": "强化帝国行政与贵族任职体系。"
+      },
+      {
+        "axis": "d42",
+        "date": "16世纪后期",
+        "summary": "与不同宗教群体展开交流并调整宗教政策。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Encyclopaedia Iranica",
+        "url": "https://www.iranicaonline.org/articles/akbar-i-mughal-india/"
+      }
+    ]
+  },
+  {
+    "id": "washington",
+    "name": "乔治·华盛顿",
+    "en": "George Washington",
+    "region": "北美",
+    "era": "近代",
+    "year": 1789,
+    "period": "1789—1797年",
+    "role": "美国总统",
+    "context": "美国联邦政府建立初期。",
+    "caveat": "卸任先例有助于限制个人长期掌权；其本人拥有奴隶，并签署1793年逃奴法。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d26",
+        "date": "1797年",
+        "summary": "在两届任期后卸任，形成总统任期先例。"
+      },
+      {
+        "axis": "d52",
+        "date": "1793年",
+        "summary": "签署逃奴法，维护奴隶制下的追索制度。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mount Vernon · Presidential precedents",
+        "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/presidential-precedents"
+      },
+      {
+        "title": "Mount Vernon · Slavery and presidency",
+        "url": "https://www.mountvernon.org/george-washington/slavery/slavery-and-washingtons-presidency"
+      }
+    ]
+  },
+  {
+    "id": "napoleon",
+    "name": "拿破仑·波拿巴",
+    "en": "Napoleon Bonaparte",
+    "region": "欧洲",
+    "era": "近代",
+    "year": 1799,
+    "period": "1799—1814年、1815年",
+    "role": "法国第一执政、皇帝",
+    "context": "法国革命后的制度重建与帝国扩张。",
+    "caveat": "民法制度统一与帝制、战争和殖民地奴隶制恢复并存，不能将法律改革视为全面自由平等。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d35",
+        "date": "1804年",
+        "summary": "颁布法国民法典，统一重要民事法律规则。"
+      },
+      {
+        "axis": "d52",
+        "date": "1802年",
+        "summary": "恢复法国部分殖民地的奴隶制。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cornell Law School · Napoleonic Code",
+        "url": "https://www.law.cornell.edu/wex/napoleonic_code"
+      },
+      {
+        "title": "The Napoleon Series · Slavery documents",
+        "url": "https://www.napoleon-series.org/research/government/legislation/c_slavery2.html"
+      }
+    ]
+  },
+  {
+    "id": "lincoln",
+    "name": "亚伯拉罕·林肯",
+    "en": "Abraham Lincoln",
+    "region": "北美",
+    "era": "近代",
+    "year": 1861,
+    "period": "1861—1865年",
+    "role": "美国总统",
+    "context": "美国内战及联邦存续危机。",
+    "caveat": "解放宣言适用于当时叛乱地区，并非立即解除全美奴隶制；全国废奴由第十三修正案确立。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d52",
+        "date": "1863年",
+        "summary": "发布解放宣言，宣布叛乱地区被奴役者获得自由。"
+      },
+      {
+        "axis": "d55",
+        "date": "1861—1865年",
+        "summary": "以维持联邦统一为战争期间的核心政治任务。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "U.S. National Archives · Emancipation Proclamation",
+        "url": "https://www.archives.gov/milestone-documents/emancipation-proclamation"
+      }
+    ]
+  },
+  {
+    "id": "bismarck",
+    "name": "奥托·冯·俾斯麦",
+    "en": "Otto von Bismarck",
+    "region": "欧洲",
+    "era": "近代",
+    "year": 1871,
+    "period": "1871—1890年（帝国宰相）",
+    "role": "德意志帝国宰相",
+    "context": "德国统一后的国家制度建设与工业化。",
+    "caveat": "工人保险与压制社会主义组织并行，不能把社会保险直接等同于社会主义政治立场。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d71",
+        "date": "1883—1889年",
+        "summary": "建立疾病、工伤及养老残疾保险制度。"
+      },
+      {
+        "axis": "d31",
+        "date": "1878年",
+        "summary": "反社会党人法限制相关组织、会议及出版活动。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "German History in Documents and Images",
+        "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/anti-socialist-law-october-21-1878"
+      },
+      {
+        "title": "Otto-von-Bismarck-Stiftung",
+        "url": "https://www.bismarck-biografie.de/en/politik/bismarcks-sozialgesetzgebung-1881-1890"
+      }
+    ]
+  },
+  {
+    "id": "ataturk",
+    "name": "穆斯塔法·凯末尔·阿塔图尔克",
+    "en": "Mustafa Kemal Atatürk",
+    "region": "西亚",
+    "era": "现代",
+    "year": 1923,
+    "period": "1923—1938年",
+    "role": "土耳其总统",
+    "context": "奥斯曼帝国解体后建立共和国。",
+    "caveat": "现代化改革伴随强势国家权力及一党执政，不能把共和制度形式等同现代多党竞争。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d42",
+        "date": "1920年代—1930年代",
+        "summary": "推动世俗化、法律与宗教制度改革。"
+      },
+      {
+        "axis": "d45",
+        "date": "1920年代—1930年代",
+        "summary": "推行教育与文字改革。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Routledge Encyclopedia of Modernism",
+        "url": "https://www.rem.routledge.com/articles/ataturk-mustafa-kemal-1881-1938"
+      }
+    ]
+  },
+  {
+    "id": "fdr",
+    "name": "富兰克林·罗斯福",
+    "en": "Franklin D. Roosevelt",
+    "region": "北美",
+    "era": "现代",
+    "year": 1933,
+    "period": "1933—1945年",
+    "role": "美国总统",
+    "context": "经济大萧条与第二次世界大战。",
+    "caveat": "新政扩大联邦经济与社会职能，同时1942年行政命令导致日裔美国人遭强制迁移与拘禁。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d16",
+        "date": "1933年起",
+        "summary": "推行新政，通过公共项目及监管应对经济危机。"
+      },
+      {
+        "axis": "d36",
+        "date": "1942年",
+        "summary": "签署9066号行政命令，引发强制迁移和拘禁。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FDR Presidential Library",
+        "url": "https://www.fdrlibrary.org/fdr-biography"
+      },
+      {
+        "title": "U.S. National Archives · Executive Order 9066",
+        "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+      }
+    ]
+  },
+  {
+    "id": "attlee",
+    "name": "克莱门特·艾德礼",
+    "en": "Clement Attlee",
+    "region": "欧洲",
+    "era": "现代",
+    "year": 1945,
+    "period": "1945—1951年",
+    "role": "英国首相",
+    "context": "战后重建与福利国家建设。",
+    "caveat": "国有化和公共服务扩张涉及财政与产业重建；殖民撤离及印巴分治的复杂后果不能被福利改革叙事掩盖。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d11",
+        "date": "1946—1947年",
+        "summary": "推动煤炭、电力、铁路等产业国有化。"
+      },
+      {
+        "axis": "d72",
+        "date": "1948年",
+        "summary": "建立国民医疗服务体系（NHS）。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "UK Government · Past prime ministers",
+        "url": "https://www.gov.uk/government/history/past-prime-ministers/clement-attlee"
+      },
+      {
+        "title": "History of Government · NHS",
+        "url": "https://history.blog.gov.uk/2023/07/13/the-founding-of-the-nhs-75-years-on/"
+      }
+    ]
+  },
+  {
+    "id": "deng-xiaoping",
+    "name": "邓小平",
+    "en": "Deng Xiaoping",
+    "region": "东亚",
+    "era": "现代",
+    "year": 1978,
+    "period": "1978年起（主要政治影响时期）",
+    "role": "中国政治领导人",
+    "context": "改革开放与经济体制转型。",
+    "caveat": "经济改革与政治体制的延续并存；1989年对抗议运动的武力镇压是评价其政治实践的重要部分。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d12",
+        "date": "1978年起",
+        "summary": "推进农村改革、市场机制及对外开放。"
+      },
+      {
+        "axis": "d22",
+        "date": "1989年",
+        "summary": "支持以强制手段结束抗议运动。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Oxford University Press · Reform era",
+        "url": "https://academic.oup.com/book/57632/chapter-abstract/469313205"
+      },
+      {
+        "title": "Oxford University Press · Deng Xiaoping",
+        "url": "https://academic.oup.com/reference/62338/reference-article-abstract/571461493"
+      },
+      {
+        "title": "CFR Education",
+        "url": "https://www.cfr.org/education/learn/reading/china-mao-zedong-deng-xiaoping"
+      }
+    ]
+  },
+  {
+    "id": "thatcher",
+    "name": "玛格丽特·撒切尔",
+    "en": "Margaret Thatcher",
+    "region": "欧洲",
+    "era": "现代",
+    "year": 1979,
+    "period": "1979—1990年",
+    "role": "英国首相",
+    "context": "英国经济结构调整及市场化改革。",
+    "caveat": "私有化、工会改革与产业结构变化具有长期影响；不同地区、行业和社会群体承受的成本及收益并不相同。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d11",
+        "date": "1980年代",
+        "summary": "推动国有企业私有化。"
+      },
+      {
+        "axis": "d15",
+        "date": "1980年代",
+        "summary": "通过立法改变工会权利和劳资关系。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Churchill Archives Centre",
+        "url": "https://archives.chu.cam.ac.uk/collections/thatcher-papers/thatcher-biography"
+      },
+      {
+        "title": "UK Government · Past prime ministers",
+        "url": "https://www.gov.uk/government/history/past-prime-ministers/margaret-thatcher"
+      }
+    ]
+  },
+  {
+    "id": "gorbachev",
+    "name": "米哈伊尔·戈尔巴乔夫",
+    "en": "Mikhail Gorbachev",
+    "region": "欧洲",
+    "era": "现代",
+    "year": 1985,
+    "period": "1985—1991年",
+    "role": "苏联最高领导人",
+    "context": "苏联后期改革及冷战结束。",
+    "caveat": "政治开放与经济改革未能阻止经济困难和联盟解体；不同社会群体对改革及解体的评价存在分歧。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d31",
+        "date": "1980年代后期",
+        "summary": "推进公开性政策，扩大公共讨论与信息开放。"
+      },
+      {
+        "axis": "d84",
+        "date": "1980年代后期",
+        "summary": "实施重建改革，调整经济及政治制度。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Security Archive",
+        "url": "https://nsarchive.gwu.edu/briefing-book/russia-programs/2015-03-11/perestroika-soviet-union-30-years"
+      },
+      {
+        "title": "Norwegian Nobel Institute",
+        "url": "https://www.nobelpeaceprize.org/laureates/1990"
+      }
+    ]
+  },
+  {
+    "id": "mandela",
+    "name": "纳尔逊·曼德拉",
+    "en": "Nelson Mandela",
+    "region": "非洲",
+    "era": "现代",
+    "year": 1994,
+    "period": "1994—1999年",
+    "role": "南非总统",
+    "context": "种族隔离制度结束后的民主转型。",
+    "caveat": "和平转型和政治权利扩展意义重大；经济不平等及种族隔离遗产未在一个任期内消除。",
+    "thinkerId": null,
+    "events": [
+      {
+        "axis": "d52",
+        "date": "1994年",
+        "summary": "在结束种族隔离的选举中当选总统，推动平等公民政治。"
+      },
+      {
+        "axis": "d26",
+        "date": "1999年",
+        "summary": "在一届任期结束后卸任。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nelson Mandela Foundation",
+        "url": "https://www.nelsonmandela.org/biography/"
+      },
+      {
+        "title": "United Nations",
+        "url": "https://www.un.org/en/exhibits/page/building-legacy-nelson-mandela"
+      }
+    ]
+  }
+];
+Object.assign(english,{"秦始皇":"Qin Shi Huang","伯里克利":"Pericles","阿育王":"Ashoka","唐太宗":"Emperor Taizong of Tang","王安石":"Wang Anshi","阿克巴":"Akbar","乔治·华盛顿":"George Washington","拿破仑·波拿巴":"Napoleon Bonaparte","亚伯拉罕·林肯":"Abraham Lincoln","奥托·冯·俾斯麦":"Otto von Bismarck","穆斯塔法·凯末尔·阿塔图尔克":"Mustafa Kemal Atatürk","富兰克林·罗斯福":"Franklin D. Roosevelt","克莱门特·艾德礼":"Clement Attlee","邓小平":"Deng Xiaoping","玛格丽特·撒切尔":"Margaret Thatcher","米哈伊尔·戈尔巴乔夫":"Mikhail Gorbachev","纳尔逊·曼德拉":"Nelson Mandela"});

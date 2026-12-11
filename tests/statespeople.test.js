@@ -1,0 +1,6 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {statespeople,people,dimensions,thinkerProfiles,limitedThinkerProfiles} from "../data.js";
+import {filterStatespeople} from "../engine.js";
+test("historical practice has distinct IDs, evidence and no direction scores",()=>{assert.equal(statespeople.length,17);assert.equal(new Set(statespeople.map(p=>p.id)).size,statespeople.length);for(const p of statespeople){assert.ok(p.name&&p.en&&p.role&&p.context&&p.caveat&&p.sources.length);assert.ok(p.sources.every(s=>s.title&&s.url.startsWith("https://")));assert.ok(!people.some(x=>x.id===p.id));assert.ok(![...thinkerProfiles,...limitedThinkerProfiles].some(x=>x.id===p.id));if(p.thinkerId)assert.ok(people.some(x=>x.id===p.thinkerId));assert.ok(p.events.every(e=>dimensions.some(d=>d.id===e.axis)&&e.date&&e.summary&&!Object.hasOwn(e,"direction")&&!Object.hasOwn(e,"score")))}});
+test("search, region, issue and period filters combine and sort chronologically",()=>{assert.equal(filterStatespeople(statespeople,{query:"王安石"})[0].id,"wang-anshi-practice");assert.equal(filterStatespeople(statespeople,{query:"Wang Anshi",region:"东亚",era:"中古",axis:"d12"}).length,1);assert.equal(filterStatespeople(statespeople,{query:"Wang Anshi",region:"欧洲"}).length,0);const x=filterStatespeople(statespeople);assert.ok(x.every((p,i)=>!i||x[i-1].year<=p.year));});
