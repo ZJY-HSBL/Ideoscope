@@ -60,3 +60,6 @@ The archive summarizes actual score differences and response coverage separately
 
 ## v0.55 archive identity
 Use a random per-attempt ID, not a hash of political responses. Preserve it during reload, backup, supplements and specialist continuation. Same attempt+bank+scoring+mode+group+base length can have one current score summary. Re-saving an identical summary is a no-op; explicit save after edits updates that summary and retains its first-save timestamp, with last-update metadata. Different attempts are distinct even when scores match. Older unidentified archives are untouched and older backups without an attempt ID cannot be reliably deduplicated against old records. Export summaries locally as JSON; no merge/import workflow yet. This is single-browser storage, not an atomic multi-tab database.
+
+## v0.56 questionnaire navigation
+Use actual response states for question filters and availability. Keep the original displayed question numbers after filtering. Direct jump cannot skip uncompleted questions. Provide a separate jump back to the first unanswered question while reviewing old answers. All controls are keyboard accessible, localized and have 44px targets. No mandatory timers, auto-generated personality commentary or scoring changes.

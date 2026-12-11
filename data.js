@@ -17523,3 +17523,6 @@ Object.assign(uiHant,{"对比筛选":"對比篩選","分数有变化":"分數有
 
 Object.assign(english,{"本次测评已保存，无需重复保存。":"This test is already archived. No duplicate was saved.","已更新本次测评档案。":"Updated this test's archive.","导出测评档案":"Export archive","首次保存":"First saved","最后更新":"Last updated"});
 Object.assign(uiHant,{"本次测评已保存，无需重复保存。":"本次測評已儲存，無需重複儲存。","已更新本次测评档案。":"已更新本次測評檔案。","导出测评档案":"匯出測評檔案","首次保存":"首次儲存","最后更新":"最後更新"});
+
+Object.assign(english,{"题号筛选":"Filter questions","全部题目":"All questions","已有有效回答":"Valid answers","输入题号":"Enter question number","题号":"Question no.","跳转":"Go","请输入有效题号。":"Enter a valid question number.","请先完成前面的未答题。":"Complete the earlier unanswered questions first."});
+Object.assign(uiHant,{"题号筛选":"題號篩選","全部题目":"全部題目","已有有效回答":"已有有效回答","输入题号":"輸入題號","题号":"題號","跳转":"跳轉","请输入有效题号。":"請輸入有效題號。","请先完成前面的未答题。":"請先完成前面的未答題。"});

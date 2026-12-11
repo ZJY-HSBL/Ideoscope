@@ -386,3 +386,14 @@ body[data-view=results] .result-heading{display:grid;grid-template-columns:minma
  .history-coverage-label{font-size:11px;color:var(--muted)}
  @media(max-width:660px){.history-compare-summary:not(:empty){grid-template-columns:repeat(2,minmax(0,1fr))}.history-values{max-width:44%}.history-trend-meta{gap:6px}}
 }
+
+/* v0.56: question navigation controls */
+@media screen{
+ .question-map-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(65px,110px) auto;gap:7px;align-items:center;margin:8px 0}
+ .question-map-controls>*{min-width:0;min-height:44px}
+ .question-number-input{width:100%}
+ .question-jump-status:empty{display:none}
+ .question-map-empty{grid-column:1/-1}
+ .quiz-resume-unanswered{min-height:44px}
+ @media(max-width:400px){.question-map-controls{grid-template-columns:minmax(0,1fr) 75px auto;gap:5px}.question-map-controls button{padding:7px 9px}}
+}

@@ -245,6 +245,13 @@ export function quizProgress(session){
  return {total,answered,valid,unsure,remaining:total-answered,percent:total?Math.floor(answered*100/total):0,firstUnanswered};
 }
 
+/** Question navigation is derived from the actual responses, never from a guessed progress count. */
+export function questionNavigation(session){
+ const p=quizProgress(session);
+ const limit=p.firstUnanswered<0?p.total-1:p.firstUnanswered;
+ return session.questions.map((q,index)=>({index,state:!Object.hasOwn(session.answers,q.id)?"pending":session.answers[q.id]===null?"unsure":"answered",reachable:index<=limit,current:index===session.index}));
+}
+
 /** Descriptive overview only: coverage is not confidence, and axes are not aggregated. */
 export function reportOverview(results){
  const groups=summarizeResults(results);

@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.56.0 — 2026-12-11
+- Add question-map filtering for valid answers, unsure and unanswered items, direct question-number navigation with sequential-answer guards, and a shortcut from reviewed items to the first unanswered question. Preserve the actual question order, answers, scoring and existing 40-item pagination. Guard keyboard shortcuts during IME composition. Add navigation state and browser regression tests.
+
 ## v0.55.0 — 2026-12-11
 - Add local random attempt IDs and idempotent archive saving. Re-saving the same attempt and report scope does not create a duplicate; changes to its score summary update the existing record while keeping its first-save time. A distinct attempt with identical scores is retained, and a specialist-to-general continuation may retain both scopes. Legacy unidentified archive entries are never silently merged. Add local JSON archive export and first-save/last-update labels. No new server storage or scoring changes.
 
