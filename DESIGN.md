@@ -36,3 +36,6 @@ A deep-green brand panel contrasts with the test selector. The radial diagram sh
 
 ## v0.46 focused questionnaire
 Use a green progress header consistent with the homepage, one question/answer workspace, and secondary utility controls. All seven scored responses use equal size and neutral color; uncertainty is visually separated but remains a full-size answer. The review instruction changes only for an answered item, and the local-save indicator uses text and a shape as well as color. Keep immediate advance, native focus, shortcuts and the entire review/navigation system. No sticky bars or animations that could obscure or delay responses. Compact mobile spacing; desktop uses a single calm reading surface. No changes to scoring or question data.
+
+## v0.46.1 home correction
+User screenshot showed an oversized promotional headline with awkward CJK wrapping and a decorative diagram occupying a large green panel. Remove both, use the product's functional name and plain description, and organize the five selectable modes in one compact workspace. Reserve green for meaningful selected states and actions. Avoid slogans, decorative pseudo-data and filler panels. The v0.45 home direction is superseded; questionnaire and report styles remain unchanged.

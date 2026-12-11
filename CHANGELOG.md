@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.46.1 — 2026-12-11
+- Remove the promotional headline, decorative questionnaire diagram and large dark homepage slab in response to user visual feedback. Restore the direct product title and concise functional introduction; compact the summary and present all five modes horizontally on wide screens and as rows on smaller screens. Keep the real start action, topic cards, bilingual text, privacy notices and all reference entries.
+
 ## v0.46.0 — 2026-12-11
 - Refine the focused questionnaire with a compact branded progress header, distinct question/answer workspace, neutral equal-weight controls, a review-state instruction and honest local-save indicator. Preserve answer order, immediate advance, keyboard input, question map, editing, resume and scoring. Keep mobile layout compact and non-sticky.
 - Add English and Traditional Chinese review text and browser checks for progress, review state, uniform option styling, mobile viewport and dark/English quiz screenshots.

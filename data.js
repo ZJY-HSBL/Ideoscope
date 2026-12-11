@@ -17497,8 +17497,8 @@ Object.assign(english,{"跳至主要内容":"Skip to main content"});
 
 Object.assign(english,{"免费政治价值观测试，48个维度、480道原创题目。无需注册，答题数据不上传。":"Free political values questionnaire with 48 dimensions and 480 original items. No registration; answers stay in your browser.","浏览54种政治思想流派的定义、文献与相关议题。":"Explore definitions, sources and issues for 54 political traditions.","阅读100位思想家的著作、文献观点与历史背景。":"Read works, documented views and context for 100 political thinkers.","浏览17位历史政治人物的制度实践与历史争议。":"Explore political practices and historical controversies for 17 statespeople.","了解问卷计分、文献对照、适用限制和隐私规则。":"Learn about scoring, literature comparisons, limitations and privacy.","按政治议题、历史时期和思想流派浏览资料。":"Browse reference materials by political issue, historical era and tradition.","公开页面链接":"Public page link","复制链接":"Copy link","链接已复制。":"Link copied.","请手动复制选中的链接。":"Copy the selected link manually."});
 
-Object.assign(english,{"你的观点，不止左右之分。":"Your views go beyond left and right.","8 个主题 · 48 个维度":"8 themes · 48 dimensions","选择测试":"Choose a test"});
-Object.assign(uiHant,{"你的观点，不止左右之分。":"你的觀點，不止左右之分。","8 个主题 · 48 个维度":"8 個主題 · 48 個維度","选择测试":"選擇測試"});
+Object.assign(english,{"选择综合测试或专项测试，完成后可查看各维度得分、思想流派及历史人物对照。":"Choose a general or specialist test to view dimension scores and reference comparisons with political traditions and historical thinkers."});
+Object.assign(uiHant,{"选择综合测试或专项测试，完成后可查看各维度得分、思想流派及历史人物对照。":"選擇綜合測試或專項測試，完成後可查看各維度得分、思想流派及歷史人物對照。"});
 
 Object.assign(english,{"正在复核已答题，可重新选择或前往下一题。":"Reviewing an answered question. Change your response or continue."});
 Object.assign(uiHant,{"正在复核已答题，可重新选择或前往下一题。":"正在複核已答題，可重新選擇或前往下一題。"});

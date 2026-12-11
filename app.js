@@ -1,5 +1,5 @@
-import {dimensions,modes,ideologies,people,translate,locales,ideologyProfiles,thinkerProfiles,portraits,issueProfiles,limitedThinkerProfiles,statespeople} from "./data.js?v=0.46.0";
-import {buildQuiz,score,validSession,summarizeResults,answerDetails,sessionScope,buildSpecial,followupQuestions,endpointScores,matchIdeologies,compareThinkers,compareIssues,makeHistoryRecord,readHistory,compareHistory,HISTORY_LIMIT,quizProgress,reportOverview,contrastProfiles,modelEvidence,buildKnowledgeIndex,thinkerIssueEvidence,filterStatespeople,publicRoute,publicQuery} from "./engine.js?v=0.46.0";
+import {dimensions,modes,ideologies,people,translate,locales,ideologyProfiles,thinkerProfiles,portraits,issueProfiles,limitedThinkerProfiles,statespeople} from "./data.js?v=0.46.1";
+import {buildQuiz,score,validSession,summarizeResults,answerDetails,sessionScope,buildSpecial,followupQuestions,endpointScores,matchIdeologies,compareThinkers,compareIssues,makeHistoryRecord,readHistory,compareHistory,HISTORY_LIMIT,quizProgress,reportOverview,contrastProfiles,modelEvidence,buildKnowledgeIndex,thinkerIssueEvidence,filterStatespeople,publicRoute,publicQuery} from "./engine.js?v=0.46.1";
 const app=document.querySelector("#app"),key="ideoscope.v0.1.session";
 const historyKey="ideoscope.history.v1";
 let historySelected=null;
@@ -115,29 +115,15 @@ const groupColors=["#a65f42","#656b9b","#387c92","#8b6487","#8d793c","#477b6b","
 const groupNames=[...new Set(dimensions.map(d=>d.group))];
 function groupColor(group){return groupColors[groupNames.indexOf(group)]||groupColors[0]}
 function groupTone(el,group){el.style.setProperty("--group-color",groupColor(group));return el}
-function homeMap(){
- const graphic=node("div","home-map"),ns="http://www.w3.org/2000/svg",svg=document.createElementNS(ns,"svg");
- svg.setAttribute("viewBox","0 0 320 184");svg.setAttribute("aria-hidden","true");svg.setAttribute("focusable","false");
- const shape=(tag,attributes)=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attributes))e.setAttribute(k,String(v));svg.append(e);return e};
- const cx=160,cy=92;
- for(const radius of [26,52,78])shape("circle",{cx,cy,r:radius,fill:"none",stroke:"currentColor","stroke-opacity":.19});
- for(let i=0;i<groupNames.length;i++){
-  const a=-Math.PI/2+i*2*Math.PI/groupNames.length,dx=Math.cos(a),dy=Math.sin(a);
-  shape("line",{x1:cx,y1:cy,x2:cx+dx*78,y2:cy+dy*78,stroke:"currentColor","stroke-opacity":.38});
-  for(let j=1;j<=6;j++)shape("circle",{cx:cx+dx*j*12,cy:cy+dy*j*12,r:j===6?3.7:2.2,fill:"currentColor","fill-opacity":j===6?1:.64});
- }
- shape("circle",{cx,cy,r:5,fill:"currentColor"});
- graphic.append(svg,node("span","home-map-caption","8 个主题 · 48 个维度"));return graphic;
-}
 function home(){
  clear("home");
  const intro=node("section","home-intro"),title=node("div","home-title");
- title.append(node("p","home-kicker","政治价值观测试"),node("h1","","你的观点，不止左右之分。"),node("p","home-description","从经济制度到个人自由，通过具体议题了解自己的政治价值观，而非只用左右翼定义自己。"));
+ const introCopy=node("div","home-copy");introCopy.append(node("h1","","政治价值观测试"),node("p","home-description","选择综合测试或专项测试，完成后可查看各维度得分、思想流派及历史人物对照。"));title.append(introCopy);
  const stats=node("div","home-stats");
  for(const [number,label] of [[groupNames.length,"主题"],[dimensions.length,"维度"],[dimensions.reduce((sum,d)=>sum+d.items.length,0),"题目"]]){
   const stat=node("div","home-stat");stat.append(node("strong","",String(number)),node("span","",label));stats.append(stat);
  }
- title.append(homeMap(),stats);const trust=node("div","home-trust");trust.append(node("span","","无需注册"),node("span","","答题数据不上传"),button("测量说明",about,"text-button"));title.append(trust);intro.append(title);
+ const trust=node("div","home-trust");trust.append(node("span","","无需注册"),node("span","","答题数据不上传"),button("测量说明",about,"text-button"));introCopy.append(trust);title.append(stats);intro.append(title);
  if(session){
   const resume=node("section","resume-panel"),copy=node("div");
   copy.append(node("strong","",session.index>=session.questions.length?"查看上次结果":"继续上次测试"),node("p","muted",Object.keys(session.answers).length+" / "+session.questions.length));
@@ -157,7 +143,7 @@ function home(){
   label.append(input,name,count);modeList.append(label);
  }
  const control=node("div","general-control");control.append(selection,startBtn);general.append(modeList,control,node("p","home-local-note",storageOK?"答题记录仅保存在当前浏览器。":"本次答题暂存在页面中。"));intro.append(general);
- const jump=button("选择测试",()=>{const selected=general.querySelector("input:checked");general.scrollIntoView({block:"start"});selected?.focus({preventScroll:true})},"home-jump");title.append(jump);app.append(intro);
+ app.append(intro);
  const main=node("section","home-main");const topicHead=node("div","section-title");topicHead.append(node("h2","","专项测试"),node("p","muted","每项24题，覆盖6个维度。"));main.append(topicHead);
  const topics=node("div","topic-list atlas");
  for(const group of groupNames){
@@ -266,7 +252,7 @@ function exportImage(r){
  function txt(t,x,y,size=22,color=ink,weight="400",align="left",max=620){c.font=weight+" "+size+"px system-ui, sans-serif";c.textAlign=align;c.fillStyle=color;c.fillText(tr(t),x,y,max)}
  txt("Ideoscope",pad,55,36,ink,"700");txt("测试结果",W-pad,55,28,ink,"600","right",400);
  const total=r.reduce((n,d)=>n+d.asked,0),valid=r.reduce((n,d)=>n+d.answered,0);
- txt(locale==="en"?valid+" / "+total+" valid answers · "+r.length+" axes · v0.46.0":valid+" / "+total+" 道有效回答 · "+r.length+" 维度 · v0.46.0",pad,96,21,muted,"400","left",W-pad*2);
+ txt(locale==="en"?valid+" / "+total+" valid answers · "+r.length+" axes · v0.46.1":valid+" / "+total+" 道有效回答 · "+r.length+" 维度 · v0.46.1",pad,96,21,muted,"400","left",W-pad*2);
  txt("端点分值为归一化得分，不是概率或支持率。",pad,125,18,muted,"400","left",W-pad*2);
  c.fillStyle=line;c.fillRect(pad,140,W-pad*2,1);
  if(match.status==="matched"){const best=match.matches[0],e=ideologies.find(x=>x.id===best.id);txt("最接近的意识形态",pad,173,20,muted,"500");txt(match.close?match.coLeaders.map(id=>referenceName(ideologies.find(x=>x.id===id))).join(" / "):referenceName(e),pad,216,34,ink,"700","left",W-pad*2-180);txt(matchRange(match),W-pad,216,30,ink,"700","right",180);txt("参考匹配并非政治身份判定。",pad,249,17,muted,"400","left",W-pad*2);}
@@ -326,7 +312,7 @@ function exportShareCard(r,options={ideology:false,thinker:false,axes:false},pre
  const strongest=options.axes?r.filter(d=>d.score!==null).sort((a,b)=>Math.abs(b.score)-Math.abs(a.score)||a.id.localeCompare(b.id)).slice(0,4):[];
  if(!strongest.length)txt(options.axes?"资料不足 · 无有效回答":"维度结果未公开",54,530,26,muted);
  strongest.forEach((d,i)=>{const y=514+i*110,pair=endpointScores(d.score);txt(d.name,540,y,22,ink,"650","center",840);txt(tr(d.left)+" "+pair.left+"%",54,y+30,23,left,"600","left",475);txt(pair.right+"% "+tr(d.right),1026,y+30,23,right,"600","right",475);c.fillStyle=left;c.fillRect(54,y+43,972*pair.left/100,20);c.fillStyle=right;c.fillRect(54+972*pair.left/100,y+43,972*pair.right/100,20)});
- rule(955);txt("探索性自我报告 · 未经信效度验证",54,994,21,muted);txt("ideoscope.haishengbulang.cn",54,1037,22,ink,"600");txt("v0.46.0",1026,1037,20,muted,"400","right",150);
+ rule(955);txt("探索性自我报告 · 未经信效度验证",54,994,21,muted);txt("ideoscope.haishengbulang.cn",54,1037,22,ink,"600");txt("v0.46.1",1026,1037,20,muted,"400","right",150);
  if(preview)return canvas;
  canvas.toBlob(blob=>{if(blob)downloadFile(blob,"ideoscope-share.png");else alert(tr("图片导出失败，请使用打印功能。"))},"image/png");
 }
@@ -452,7 +438,7 @@ function results(){
  const metrics=node("div","report-metrics");
  for(const [label,value] of [["有效回答",answered+"/"+total],["无法判断",String(total-answered)],["有效维度",available+"/"+r.length]]){const m=node("div","report-metric");m.append(node("span","muted",label),node("strong","",value));metrics.append(m)}
  caption.append(metrics);
- const nav=node("div","report-tools"),more=node("details","report-export-menu"),moreOptions=node("div","report-export-options");more.append(node("summary","","更多导出"));nav.append(button("自定义分享",()=>customizeShare(r),"primary"));moreOptions.append(button("导出 PNG 长图",()=>exportImage(r)),button("打印 / 保存 PDF",()=>window.print()),button("导出结果 JSON",()=>downloadFile(new Blob([JSON.stringify({version:"0.46.0",locale,ideologyMatch:matchIdeologies(r,ideologyProfiles,{special:session.mode==="special"}),thinkerComparison:compareThinkers(r,thinkerProfiles,{special:session.mode==="special"}),thinkerIssueComparison:thinkerIssueEvidence(r,people,thinkerProfiles,limitedThinkerProfiles),scope:session.mode==="special"?session.group:"all",scopeLabel:session.mode==="special"?tr(session.group):tr("综合测试"),groups:groups.map(g=>({...g,label:tr(g.group)})),referenceLabels:{traditions:Object.fromEntries(ideologies.map(p=>[p.id,referenceName(p)])),thinkers:Object.fromEntries(people.map(p=>[p.id,referenceName(p)]))},results:r.map(({id,group,name,left,right,score,asked,answered,dispersion})=>({id,group,name,left,right,labels:{group:tr(group),name:tr(name),left:tr(left),right:tr(right)},score,asked,answered,dispersion,endpoints:endpointScores(score)}))},null,2)],{type:"application/json"}),"ideoscope-results.json")));more.append(moreOptions);
+ const nav=node("div","report-tools"),more=node("details","report-export-menu"),moreOptions=node("div","report-export-options");more.append(node("summary","","更多导出"));nav.append(button("自定义分享",()=>customizeShare(r),"primary"));moreOptions.append(button("导出 PNG 长图",()=>exportImage(r)),button("打印 / 保存 PDF",()=>window.print()),button("导出结果 JSON",()=>downloadFile(new Blob([JSON.stringify({version:"0.46.1",locale,ideologyMatch:matchIdeologies(r,ideologyProfiles,{special:session.mode==="special"}),thinkerComparison:compareThinkers(r,thinkerProfiles,{special:session.mode==="special"}),thinkerIssueComparison:thinkerIssueEvidence(r,people,thinkerProfiles,limitedThinkerProfiles),scope:session.mode==="special"?session.group:"all",scopeLabel:session.mode==="special"?tr(session.group):tr("综合测试"),groups:groups.map(g=>({...g,label:tr(g.group)})),referenceLabels:{traditions:Object.fromEntries(ideologies.map(p=>[p.id,referenceName(p)])),thinkers:Object.fromEntries(people.map(p=>[p.id,referenceName(p)]))},results:r.map(({id,group,name,left,right,score,asked,answered,dispersion})=>({id,group,name,left,right,labels:{group:tr(group),name:tr(name),left:tr(left),right:tr(right)},score,asked,answered,dispersion,endpoints:endpointScores(score)}))},null,2)],{type:"application/json"}),"ideoscope-results.json")));more.append(moreOptions);
  const saveStatus=node("p","history-status");saveStatus.setAttribute("role","status");const saveResult=button("保存至测评档案",()=>historySave(saveResult,saveStatus),"outline");nav.append(saveResult,more);const toolArea=node("div","report-tool-area");toolArea.append(nav,saveStatus);title.append(caption,toolArea);const match=matchIdeologies(r,ideologyProfiles,{special:session.mode==="special"});const conclusions=node("div","result-conclusions");conclusions.append(renderMatch(r,match),renderThinkers(r,compareThinkers(r,thinkerProfiles,{special:session.mode==="special"})));app.append(title,conclusions);
  const filter=node("section","report-filter"),filterHead=node("div","report-filter-head");filter.id="report-details";
  filterHead.append(node("h2","","维度详情"));
@@ -615,7 +601,7 @@ function applyLocale(){
  document.querySelector(".skip-link").textContent=tr("跳至主要内容");
  document.title="Ideoscope · "+tr("政治价值观测试");
  for(const [id,label] of [["library","思想资料"],["figures","人物"],["history","档案"],["about","测量说明"]])document.getElementById(id).textContent=tr(label);
- document.getElementById("footer-label").textContent="Ideoscope / v0.46.0 · "+tr("开源测试")+" · ";
+ document.getElementById("footer-label").textContent="Ideoscope / v0.46.1 · "+tr("开源测试")+" · ";
  const themePicker=document.getElementById("theme");themePicker.setAttribute("aria-label",tr("外观"));for(const opt of themePicker.options)opt.textContent=tr(({system:"跟随系统",light:"浅色",dark:"深色"})[opt.value]);
  const picker=document.getElementById("locale");picker.value=locale;picker.setAttribute("aria-label",tr("语言"));
 }
