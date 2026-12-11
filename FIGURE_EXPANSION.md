@@ -53,3 +53,22 @@
 | luxemburg | [Commons](https://commons.wikimedia.org/wiki/深色盘发和高领服装；非照片复刻。) |
 | weber | [Commons](https://commons.wikimedia.org/wiki/短发、浓须与20世纪初正装。) |
 | friedman | [Commons](https://commons.wikimedia.org/wiki/高额、眼镜、灰色鬓发与西装。) |
+
+## v0.33.0
+
+新增12位，来源入口通过本轮公开检索核查；全部为教育资料，不新增个人匹配模型。新档案使用明确占位图。
+
+| 人物 | 参考文献 |
+|---|---|
+| 商鞅 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/spr2024/entries/chinese-legalism/) |
+| 王安石 | [Columbia University · Asia for Educators](https://afe.easia.columbia.edu/main_pop/ps/ps_china-wang-anshi-crop-loans.htm) |
+| 大卫·休谟 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/fall2024/entries/hume-moral/) |
+| 托马斯·潘恩 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/paine/) |
+| 托马斯·杰斐逊 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/jefferson/) |
+| 圣西门 | [University of Iowa](https://victorianfboos.studio.uiowa.edu/saint-simonianism-and-fourierism) |
+| 夏尔·傅立叶 | [University of Iowa](https://victorianfboos.studio.uiowa.edu/saint-simonianism-and-fourierism) |
+| 罗伯特·欧文 | [The Open University](https://www.open.edu/openlearn/mod/oucontent/view.php?id=1658&printable=1%2F1000) |
+| 安东尼奥·葛兰西 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/gramsci/) |
+| 卡尔·施米特 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/schmitt/) |
+| 迈克尔·奥克肖特 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/oakeshott/) |
+| 阿马蒂亚·森 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/capability-approach/) |

@@ -6284,6 +6284,282 @@ export const people = [
       }
     ],
     "caveat": "协商民主理论不等于无条件支持任何直接表决或专家治理安排。"
+  },
+  {
+    "id": "shang-yang",
+    "name": "商鞅",
+    "en": "Shang Yang",
+    "region": "先秦中国",
+    "period": "战国中期",
+    "work": "《商君书》（相关学派文献）",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/spr2024/entries/chinese-legalism/"
+    },
+    "claims": [
+      {
+        "axis": "d22",
+        "summary": "以国家统一的赏罚和任用制度组织社会资源。"
+      },
+      {
+        "axis": "d83",
+        "summary": "军功爵制度改变世袭身份与社会地位的关系。"
+      }
+    ],
+    "caveat": "《商君书》具有多层成书历史，不可全部归于商鞅本人；古代法制并非现代法治。"
+  },
+  {
+    "id": "wang-anshi",
+    "name": "王安石",
+    "en": "Wang Anshi",
+    "region": "中国传统思想",
+    "period": "北宋",
+    "work": "《上仁宗皇帝言事书》《青苗法奏议》",
+    "source": {
+      "title": "Columbia University · Asia for Educators",
+      "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-wang-anshi-crop-loans.htm"
+    },
+    "claims": [
+      {
+        "axis": "d12",
+        "summary": "青苗法提出由政府向农户提供季节性借贷。"
+      },
+      {
+        "axis": "d84",
+        "summary": "以具体财政与行政制度变革应对治理问题。"
+      }
+    ],
+    "caveat": "新法具有宋代财政农业背景，不宜直接归类为现代社会主义或福利国家。"
+  },
+  {
+    "id": "hume",
+    "name": "大卫·休谟",
+    "en": "David Hume",
+    "region": "欧洲近现代",
+    "period": "18世纪",
+    "work": "《人性论》《道德、政治和文学论文集》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/fall2024/entries/hume-moral/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "批判以原初契约普遍解释政治义务的观点，讨论政府秩序的实际功能。"
+      },
+      {
+        "axis": "d35",
+        "summary": "将正义及财产规则理解为与共同利益相关的社会惯例。"
+      }
+    ],
+    "caveat": "其政治论证不等于对具体当代制度的选择。"
+  },
+  {
+    "id": "paine",
+    "name": "托马斯·潘恩",
+    "en": "Thomas Paine",
+    "region": "欧洲近现代",
+    "period": "18世纪末",
+    "work": "《常识》《人权论》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/paine/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "认为政府权力应以人民委托和公共利益为基础，而非世袭权力。"
+      },
+      {
+        "axis": "d26",
+        "summary": "论证以成文宪法和代议制度组织政治共同体。"
+      }
+    ],
+    "caveat": "革命时期的代议观念与当代普选存在历史差异。"
+  },
+  {
+    "id": "jefferson",
+    "name": "托马斯·杰斐逊",
+    "en": "Thomas Jefferson",
+    "region": "北美政治思想",
+    "period": "18世纪末至19世纪初",
+    "work": "《独立宣言》《弗吉尼亚札记》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/jefferson/"
+    },
+    "claims": [
+      {
+        "axis": "d25",
+        "summary": "以自然权利及被治理者同意论证政府权力。"
+      },
+      {
+        "axis": "d45",
+        "summary": "将公共教育与参与共和政治的能力联系起来。"
+      }
+    ],
+    "caveat": "其自由平等主张与奴隶主身份及当时的排斥制度存在严重矛盾。"
+  },
+  {
+    "id": "saint-simon",
+    "name": "圣西门",
+    "en": "Henri de Saint-Simon",
+    "region": "欧洲近现代",
+    "period": "19世纪初",
+    "work": "《工业体系》《新基督教》",
+    "source": {
+      "title": "University of Iowa",
+      "url": "https://victorianfboos.studio.uiowa.edu/saint-simonianism-and-fourierism"
+    },
+    "claims": [
+      {
+        "axis": "d12",
+        "summary": "以生产活动和产业组织为社会制度改革的重要基础。"
+      },
+      {
+        "axis": "d21",
+        "summary": "重视产业管理能力与专业知识在社会组织中的作用。"
+      }
+    ],
+    "caveat": "早期工业社会理论不是现代国家计划制度的同义词。"
+  },
+  {
+    "id": "fourier",
+    "name": "夏尔·傅立叶",
+    "en": "Charles Fourier",
+    "region": "欧洲近现代",
+    "period": "19世纪初",
+    "work": "《四种运动论》",
+    "source": {
+      "title": "University of Iowa",
+      "url": "https://victorianfboos.studio.uiowa.edu/saint-simonianism-and-fourierism"
+    },
+    "claims": [
+      {
+        "axis": "d15",
+        "summary": "设想通过共同生活和多样化劳动协调个人兴趣与生产活动。"
+      },
+      {
+        "axis": "d44",
+        "summary": "批判限制女性生活与社会参与的传统规范。"
+      }
+    ],
+    "caveat": "法郎吉构想具有空想社会主义的特定历史语境。"
+  },
+  {
+    "id": "owen",
+    "name": "罗伯特·欧文",
+    "en": "Robert Owen",
+    "region": "欧洲近现代",
+    "period": "19世纪",
+    "work": "《新社会观》",
+    "source": {
+      "title": "The Open University",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=1658&printable=1%2F1000"
+    },
+    "claims": [
+      {
+        "axis": "d15",
+        "summary": "在新拉纳克工厂改革中尝试改善劳动条件及工人社区生活。"
+      },
+      {
+        "axis": "d45",
+        "summary": "重视教育、生活环境与人的品格形成。"
+      }
+    ],
+    "caveat": "工业社区改革和合作实验不能直接映射成现代劳动立法或国家所有制。"
+  },
+  {
+    "id": "gramsci",
+    "name": "安东尼奥·葛兰西",
+    "en": "Antonio Gramsci",
+    "region": "20世纪思想",
+    "period": "20世纪前期",
+    "work": "《狱中札记》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/gramsci/"
+    },
+    "claims": [
+      {
+        "axis": "d41",
+        "summary": "分析文化领导权、知识分子与社会共识在政治支配中的作用。"
+      },
+      {
+        "axis": "d15",
+        "summary": "早期著述探讨工厂委员会与工人参与生产组织的政治意义。"
+      }
+    ],
+    "caveat": "文化领导权是理论概念，不等于具体文化政策端点。"
+  },
+  {
+    "id": "schmitt",
+    "name": "卡尔·施米特",
+    "en": "Carl Schmitt",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《政治的神学》《政治的概念》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/schmitt/"
+    },
+    "claims": [
+      {
+        "axis": "d36",
+        "summary": "以例外状态下的决定讨论主权与法律秩序的边界。"
+      },
+      {
+        "axis": "d22",
+        "summary": "从对议会自由主义的批评出发讨论政治决断和制度权威。"
+      }
+    ],
+    "caveat": "其反自由主义立场及参与纳粹政权的历史必须同时理解；收录不代表认可。"
+  },
+  {
+    "id": "oakeshott",
+    "name": "迈克尔·奥克肖特",
+    "en": "Michael Oakeshott",
+    "region": "20世纪思想",
+    "period": "20世纪",
+    "work": "《政治中的理性主义》《论人类行为》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/oakeshott/"
+    },
+    "claims": [
+      {
+        "axis": "d84",
+        "summary": "批评以抽象技术规则全面设计社会的政治理性主义。"
+      },
+      {
+        "axis": "d24",
+        "summary": "区分以共同目的组织成员的结合与依据一般规则维持的公民结合。"
+      }
+    ],
+    "caveat": "公民结合不能简化为具体政府规模主张。"
+  },
+  {
+    "id": "sen",
+    "name": "阿马蒂亚·森",
+    "en": "Amartya Sen",
+    "region": "南亚思想",
+    "period": "20世纪后期至21世纪",
+    "work": "《以自由看待发展》《正义的理念》",
+    "source": {
+      "title": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/capability-approach/"
+    },
+    "claims": [
+      {
+        "axis": "d82",
+        "summary": "能力进路强调个人实际能够选择和实现的生活机会。"
+      },
+      {
+        "axis": "d83",
+        "summary": "评价社会优势时关注实质机会，而非仅收入或形式资源。"
+      }
+    ],
+    "caveat": "能力进路是评价框架，不是固定政策组合或单一意识形态标签。"
   }
 ];
 
@@ -6566,6 +6842,7 @@ Object.assign(english,{"候选流派逐议题对照":"Compare candidate models",
 Object.assign(english,{"思想索引":"Thought index","按共同议题、历史时期或流派资料浏览。共同议题不表示思想传承、认同或影响关系。":"Browse by shared issue, historical period or reference entry. Shared issues do not imply intellectual descent, agreement or influence.","议题索引":"Issue index","历史时期":"Historical periods","流派比较":"Compare traditions","相关思想流派":"Related traditions","相关历史人物":"Related thinkers","暂无共同议题索引。":"No shared issue index entries.","共同议题为编辑索引，不代表思想传承或历史影响。":"Shared issues are editorial cross-references, not historical influence or descent.","比较此流派":"Compare this tradition","依据现有人物档案中的宽泛活动时期编排，组内不按出生年份精确排序。":"Grouped by broad periods in existing dossiers, not exact birth order.","选择前者流派":"Select first tradition","选择后者流派":"Select second tradition","请选择两个不同流派。":"Choose two different traditions.","共同议题":"Shared issues","仅前者索引":"First-only topics","仅后者索引":"Second-only topics","参考模型方向对照":"Reference model directions","未设定方向不等于反对。":"Unspecified does not mean opposed."});
 Object.assign(english,{"自定义分享":"Customize sharing","自定义分享卡片":"Customize share card","默认隐藏所有政治观点。图片在本地生成，保存后请自行决定是否公开。":"Political views are hidden by default. The image is generated locally; choose whether to publish it.","公开意识形态参考结果":"Include ideology reference","公开历史人物对照":"Include historical thinker comparison","公开主要维度得分":"Include main dimension scores","意识形态结果未公开":"Ideology result withheld","人物对照结果未公开":"Thinker comparison withheld","维度结果未公开":"Dimension results withheld","分享卡片预览":"Share card preview","古代晚期至中世纪":"Late antiquity and medieval period","伊斯兰思想":"Islamic thought","中国传统思想":"Chinese intellectual traditions","古代晚期与中世纪欧洲":"Late antique and medieval Europe","老子":"Laozi","庄子":"Zhuangzi","黄宗羲":"Huang Zongxi","西塞罗":"Cicero","奥古斯丁":"Augustine of Hippo","托马斯·阿奎那":"Thomas Aquinas","法拉比":"Al-Farabi","伊本·赫勒敦":"Ibn Khaldun","伊曼努尔·康德":"Immanuel Kant","格奥尔格·黑格尔":"Georg Wilhelm Friedrich Hegel","皮埃尔-约瑟夫·蒲鲁东":"Pierre-Joseph Proudhon","米哈伊尔·巴枯宁":"Mikhail Bakunin","彼得·克鲁泡特金":"Peter Kropotkin","罗莎·卢森堡":"Rosa Luxemburg","马克斯·韦伯":"Max Weber","米尔顿·弗里德曼":"Milton Friedman","西蒙娜·德·波伏瓦":"Simone de Beauvoir"});
 Object.assign(english,{"文艺复兴与明代":"Renaissance and Ming period","朱熹":"Zhu Xi","王阳明":"Wang Yangming","胡果·格劳秀斯":"Hugo Grotius","巴鲁赫·斯宾诺莎":"Baruch Spinoza","以赛亚·伯林":"Isaiah Berlin","卡尔·波普尔":"Karl Popper","米歇尔·福柯":"Michel Foucault","尤尔根·哈贝马斯":"Jürgen Habermas"});
+Object.assign(english,{"北美政治思想":"North American political thought","商鞅":"Shang Yang","王安石":"Wang Anshi","大卫·休谟":"David Hume","托马斯·潘恩":"Thomas Paine","托马斯·杰斐逊":"Thomas Jefferson","圣西门":"Henri de Saint-Simon","夏尔·傅立叶":"Charles Fourier","罗伯特·欧文":"Robert Owen","安东尼奥·葛兰西":"Antonio Gramsci","卡尔·施米特":"Carl Schmitt","迈克尔·奥克肖特":"Michael Oakeshott","阿马蒂亚·森":"Amartya Sen"});
 export function translate(value,locale="zh-CN"){
  if(typeof value!=="string"||locale==="zh-CN")return value;
  if(locale==="zh-TW"&&Object.hasOwn(uiHant,value))return uiHant[value];

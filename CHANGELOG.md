@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.33.0 — 2026-12-11
+- Add 12 thinker dossiers (73 total) with researched reference links and contextual limitations; preserve 44 illustrations and 20 comparison models. Update historical period groups and tests.
+- Consolidate README into current product documentation.
+
 ## v0.32.0 — 2026-12-11
 - Fix share dialog dismissal race; expand to 61 thinker dossiers with SEP sources and 44 original illustrated avatars (new art marked as interpretation pending visual verification). Keep 20 comparison models. Refine Friedman and Kropotkin reference links.
 
