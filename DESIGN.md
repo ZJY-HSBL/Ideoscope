@@ -48,3 +48,6 @@ Use plain white report paper with a green brand rule, no promotional slogan, no 
 
 ## v0.49 test-first workflow
 Place the actual axis overview before secondary interpretation. Provide optional review and supplementary questions directly after the overview, and retain the full comparison and detailed report. Review can open any answered question, including unsure items; the user can return to the result without changing a response or traversing all later questions. Resume uses real completion counts. A completed review cursor can return to its report from home. No additional interpretation of uncertainty as error or pressure to change an unsure answer.
+
+## v0.50 acceptance gates
+Run npm test (including lifecycle tests), browser acceptance and release packaging. The lifecycle matrix uses deterministic synthetic sessions, not collected user responses, and checks all 13 test entry points. Review expansion is synchronous on user activation, with native toggle fallback. Browser coverage includes editing an unsure response and restoring a supplementary session. Passing synthetic checks is not evidence of psychometric validity or a human device usability audit.

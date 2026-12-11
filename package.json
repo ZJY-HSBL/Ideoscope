@@ -1,12 +1,13 @@
 {
   "name": "ideoscope",
-  "version": "0.49.0",
+  "version": "0.50.0",
   "private": true,
   "type": "module",
   "scripts": {
     "test": "node --test",
     "dev": "python3 -m http.server 8080",
     "audit:bank": "node scripts/audit-bank.mjs",
-    "audit:bilingual": "node scripts/audit-bilingual.mjs"
+    "audit:bilingual": "node scripts/audit-bilingual.mjs",
+    "test:lifecycle": "node --test tests/lifecycle.test.js"
   }
 }

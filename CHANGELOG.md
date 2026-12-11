@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.50.0 — 2026-12-11
+- Product acceptance: fix lazy review expansion so the selected answer list is ready immediately after opening. Add reproducible lifecycle tests for all five general and eight specialist modes, covering resume serialization, valid/unsure counts, edits, endpoint direction, archive summaries, bounded unused supplementary questions and exhaustion. Add browser checks for reviewing and returning without changes, editing an unsure answer and resuming a supplementary test after reload. No questionnaire, scoring or storage schema changes.
+
 ## v0.49.0 — 2026-12-11
 - Prioritize the questionnaire and its axis results ahead of historical comparisons. Add completed-test answer review with an unsure-only filter, direct question links, and a return-to-results action available whenever all answers exist. Move optional follow-up testing next to the review controls and add a genuine resume progress indicator. Preserve all answers, scoring, archive limits, privacy and export behavior; no expansion of the reference catalogs.
 
