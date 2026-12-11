@@ -72,3 +72,13 @@
 | 卡尔·施米特 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/schmitt/) |
 | 迈克尔·奥克肖特 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/oakeshott/) |
 | 阿马蒂亚·森 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/capability-approach/) |
+
+## v0.34.0 文献对照
+
+增加四个三议题模型（总计24个）：
+- spinoza: https://plato.stanford.edu/entries/spinoza-political/；《神学政治论》《政治论》的自由、民主与宗教权威；d31, d21, d42
+- paine: https://plato.stanford.edu/entries/paine/；《人权论》与代表制论述；d25, d26, d71
+- popper: https://plato.stanford.edu/entries/popper/；《开放社会及其敌人》中的制度纠错；d84, d26, d31
+- habermas: https://plato.stanford.edu/entries/habermas/；《在事实与规范之间》中的协商民主与公共领域；d21, d25, d31
+
+仅用于已声明议题的方向性参考，不代表完整思想或经过独立试测的身份模型。原排序阈值保留；新增候选可能影响报告的并列和排名。原始轴分及问卷不变。

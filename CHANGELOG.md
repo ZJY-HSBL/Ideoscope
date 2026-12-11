@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.34.0 — 2026-12-11
+- Add 8 original illustrated avatars with located historical reference pages (52 total); art remains explicitly interpretive pending visual review.
+- Add four limited three-anchor literature comparisons (24 total), preserve thresholds and original question scoring. Add synthetic reachability and browser coverage regressions.
+
 ## v0.33.0 — 2026-12-11
 - Add 12 thinker dossiers (73 total) with researched reference links and contextual limitations; preserve 44 illustrations and 20 comparison models. Update historical period groups and tests.
 - Consolidate README into current product documentation.
