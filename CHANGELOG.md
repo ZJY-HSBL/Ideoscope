@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.35.0 — 2026-12-11
+- Complete 73/73 illustrated thinker avatars with 21 new original interpretive designs; label contextual references separately from visual references. Correct malformed portrait documentation links. No changes to questionnaire or matching models.
+- Test full portrait coverage, unique local assets and reference metadata.
+
 ## v0.34.0 — 2026-12-11
 - Add 8 original illustrated avatars with located historical reference pages (52 total); art remains explicitly interpretive pending visual review.
 - Add four limited three-anchor literature comparisons (24 total), preserve thresholds and original question scoring. Add synthetic reachability and browser coverage regressions.

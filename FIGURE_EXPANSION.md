@@ -45,14 +45,14 @@
 
 | 肖像ID | 参考页 |
 |---|---|
-| kant | [Commons](https://commons.wikimedia.org/wiki/18世纪假发式发型、高额、深色外衣和领巾。) |
-| hegel | [Commons](https://commons.wikimedia.org/wiki/灰发、清晰额线、深色高领外套。) |
-| proudhon | [Commons](https://commons.wikimedia.org/wiki/19世纪眼镜、胡须和学者服饰的艺术化设计。) |
-| bakunin | [Commons](https://commons.wikimedia.org/wiki/蓬松头发与宽大的全须，深色外套。) |
-| kropotkin | [Commons](https://commons.wikimedia.org/wiki/高额、灰白鬓发与长须。) |
-| luxemburg | [Commons](https://commons.wikimedia.org/wiki/深色盘发和高领服装；非照片复刻。) |
-| weber | [Commons](https://commons.wikimedia.org/wiki/短发、浓须与20世纪初正装。) |
-| friedman | [Commons](https://commons.wikimedia.org/wiki/高额、眼镜、灰色鬓发与西装。) |
+| kant | [Commons](https://commons.wikimedia.org/wiki/File:Immanuel_Kant_portrait_c1790.jpg) |
+| hegel | [Commons](https://commons.wikimedia.org/wiki/File:Hegel_portrait_by_Schlesinger_1831.jpg) |
+| proudhon | [Commons](https://commons.wikimedia.org/wiki/File:Pierre-Joseph_Proudhon.jpg) |
+| bakunin | [Commons](https://commons.wikimedia.org/wiki/File:Mikhail_Bakunin.jpg) |
+| kropotkin | [Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_P.N._Kropotkin.jpg) |
+| luxemburg | [Commons](https://commons.wikimedia.org/wiki/File:Rosaluxemburg.jpg) |
+| weber | [Commons](https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg) |
+| friedman | [Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Milton_Friedman.jpg) |
 
 ## v0.33.0
 

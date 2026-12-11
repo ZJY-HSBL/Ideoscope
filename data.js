@@ -6843,6 +6843,7 @@ Object.assign(english,{"思想索引":"Thought index","按共同议题、历史�
 Object.assign(english,{"自定义分享":"Customize sharing","自定义分享卡片":"Customize share card","默认隐藏所有政治观点。图片在本地生成，保存后请自行决定是否公开。":"Political views are hidden by default. The image is generated locally; choose whether to publish it.","公开意识形态参考结果":"Include ideology reference","公开历史人物对照":"Include historical thinker comparison","公开主要维度得分":"Include main dimension scores","意识形态结果未公开":"Ideology result withheld","人物对照结果未公开":"Thinker comparison withheld","维度结果未公开":"Dimension results withheld","分享卡片预览":"Share card preview","古代晚期至中世纪":"Late antiquity and medieval period","伊斯兰思想":"Islamic thought","中国传统思想":"Chinese intellectual traditions","古代晚期与中世纪欧洲":"Late antique and medieval Europe","老子":"Laozi","庄子":"Zhuangzi","黄宗羲":"Huang Zongxi","西塞罗":"Cicero","奥古斯丁":"Augustine of Hippo","托马斯·阿奎那":"Thomas Aquinas","法拉比":"Al-Farabi","伊本·赫勒敦":"Ibn Khaldun","伊曼努尔·康德":"Immanuel Kant","格奥尔格·黑格尔":"Georg Wilhelm Friedrich Hegel","皮埃尔-约瑟夫·蒲鲁东":"Pierre-Joseph Proudhon","米哈伊尔·巴枯宁":"Mikhail Bakunin","彼得·克鲁泡特金":"Peter Kropotkin","罗莎·卢森堡":"Rosa Luxemburg","马克斯·韦伯":"Max Weber","米尔顿·弗里德曼":"Milton Friedman","西蒙娜·德·波伏瓦":"Simone de Beauvoir"});
 Object.assign(english,{"文艺复兴与明代":"Renaissance and Ming period","朱熹":"Zhu Xi","王阳明":"Wang Yangming","胡果·格劳秀斯":"Hugo Grotius","巴鲁赫·斯宾诺莎":"Baruch Spinoza","以赛亚·伯林":"Isaiah Berlin","卡尔·波普尔":"Karl Popper","米歇尔·福柯":"Michel Foucault","尤尔根·哈贝马斯":"Jürgen Habermas"});
 Object.assign(english,{"北美政治思想":"North American political thought","商鞅":"Shang Yang","王安石":"Wang Anshi","大卫·休谟":"David Hume","托马斯·潘恩":"Thomas Paine","托马斯·杰斐逊":"Thomas Jefferson","圣西门":"Henri de Saint-Simon","夏尔·傅立叶":"Charles Fourier","罗伯特·欧文":"Robert Owen","安东尼奥·葛兰西":"Antonio Gramsci","卡尔·施米特":"Carl Schmitt","迈克尔·奥克肖特":"Michael Oakeshott","阿马蒂亚·森":"Amartya Sen"});
+Object.assign(english,{"人物研究资料（非肖像来源）":"Biographical reference (not a portrait source)","历史图像参考":"Historical image reference"});
 export function translate(value,locale="zh-CN"){
  if(typeof value!=="string"||locale==="zh-CN")return value;
  if(locale==="zh-TW"&&Object.hasOwn(uiHant,value))return uiHant[value];
@@ -11740,6 +11741,1242 @@ Object.assign(portraitArt,{
     "ancient": true
   }
 });
+Object.assign(portraitArt,{
+  "zhuangzi": {
+    "bg": "#aab49e",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#53684f",
+    "lapel": "#777a70",
+    "hair": "#51483b",
+    "light": "#89806a",
+    "face": "21,12 39,12 44,23 42,36 36,44 26,43 19,35 17,24",
+    "back": [
+      [
+        "h",
+        "14,20 19,12 27,9 29,3 36,3 38,9 45,14 49,27 45,41 19,41 14,31"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,23 21,13 29,10 40,12 45,18 43,25 38,19 29,17 23,20"
+      ],
+      [
+        "h",
+        "21,31 27,35 33,33 39,35 43,31 41,45 35,59 30,62 24,51"
+      ],
+      [
+        "l",
+        "27,41 31,44 32,57 29,53"
+      ],
+      [
+        "l",
+        "36,40 39,38 36,51 34,56"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/zhuangzi/",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：无冠发髻、长须、素色袍服。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "huang-zongxi": {
+    "bg": "#b4aa93",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#49585d",
+    "lapel": "#777a70",
+    "hair": "#635b4d",
+    "light": "#a99c83",
+    "face": "22,13 40,13 45,23 43,36 36,44 27,43 20,35 18,24",
+    "back": [
+      [
+        "h",
+        "14,19 17,10 25,7 40,7 48,14 49,27 44,41 20,40 15,30"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "15,18 14,8 22,5 40,5 49,10 48,18 41,20 21,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ],
+      [
+        "h",
+        "21,31 27,35 33,33 39,35 43,31 41,45 35,59 30,62 24,51"
+      ],
+      [
+        "l",
+        "27,41 31,44 32,57 29,53"
+      ],
+      [
+        "l",
+        "36,40 39,38 36,51 34,56"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/spr2017/entries/chinese-social-political/",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：明清学者冠服、长须。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "al-farabi": {
+    "bg": "#bcb5a2",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#526d68",
+    "lapel": "#777a70",
+    "hair": "#e0d8c3",
+    "light": "#f1e8d6",
+    "face": "23,14 41,14 46,23 44,36 36,44 28,43 21,35 19,24",
+    "back": [
+      [
+        "h",
+        "13,23 15,11 24,5 38,5 48,11 52,24 49,39 43,45 18,44 12,35"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "14,22 14,13 21,7 37,5 46,9 51,17 48,23 40,19 28,20 19,24"
+      ],
+      [
+        "l",
+        "17,14 25,9 39,8 47,14 45,17 35,13 25,15 20,19"
+      ],
+      [
+        "l",
+        "15,20 24,16 37,16 46,20 40,22 27,20"
+      ],
+      [
+        "h",
+        "23,34 30,32 33,33 36,32 42,34 40,37 33,36 26,37"
+      ],
+      [
+        "h",
+        "21,33 27,36 32,34 38,36 43,32 42,45 36,55 30,57 24,48"
+      ],
+      [
+        "l",
+        "27,40 31,42 32,51 29,48"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/al-farabi-soc-rel/",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：中世纪学者头巾及长袍意象。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "ibn-khaldun": {
+    "bg": "#b5a691",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#6d5846",
+    "lapel": "#777a70",
+    "hair": "#b9a98a",
+    "light": "#ead9b5",
+    "face": "21,15 39,15 44,23 42,36 36,44 29,43 19,35 17,24",
+    "back": [
+      [
+        "h",
+        "13,23 15,11 24,5 38,5 48,11 52,24 49,39 43,45 18,44 12,35"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "14,22 14,13 21,7 37,5 46,9 51,17 48,23 40,19 28,20 19,24"
+      ],
+      [
+        "l",
+        "17,14 25,9 39,8 47,14 45,17 35,13 25,15 20,19"
+      ],
+      [
+        "l",
+        "15,20 24,16 37,16 46,20 40,22 27,20"
+      ],
+      [
+        "h",
+        "21,31 27,35 33,33 39,35 43,31 41,45 35,59 30,62 24,51"
+      ],
+      [
+        "l",
+        "27,41 31,44 32,57 29,53"
+      ],
+      [
+        "l",
+        "36,40 39,38 36,51 34,56"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://www.cambridge.org/core/books/understanding-collapse/introducing-collapse/58BEF759BB7D095A3AE6B1C2B5E4E1B9",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：北非历史学者头巾和长袍意象。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "beauvoir": {
+    "bg": "#adb4b5",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#595b6b",
+    "lapel": "#777a70",
+    "hair": "#493f3a",
+    "light": "#8e7769",
+    "face": "22,12 40,12 45,23 43,36 36,44 26,43 20,35 18,24",
+    "back": [
+      [
+        "h",
+        "13,22 15,12 22,6 39,5 48,11 51,23 49,41 43,47 19,47 13,39"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,24 19,14 26,10 36,10 44,14 47,23 43,26 39,19 31,17 24,20 22,32 18,34"
+      ],
+      [
+        "l",
+        "24,12 31,9 39,12 41,16 30,14 22,18"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/Category:Simone_de_Beauvoir",
+    "referenceKind": "image-context",
+    "note": "原创示意插画：深色束发、简洁外衣。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "zhu-xi": {
+    "bg": "#acb6a7",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#695648",
+    "lapel": "#777a70",
+    "hair": "#453d35",
+    "light": "#817567",
+    "face": "23,13 41,13 46,23 44,36 36,44 27,43 21,35 19,24",
+    "back": [
+      [
+        "h",
+        "14,19 17,10 25,7 40,7 48,14 49,27 44,41 20,40 15,30"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "15,18 14,8 22,5 40,5 49,10 48,18 41,20 21,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ],
+      [
+        "h",
+        "21,31 27,35 33,33 39,35 43,31 41,45 35,59 30,62 24,51"
+      ],
+      [
+        "l",
+        "27,41 31,44 32,57 29,53"
+      ],
+      [
+        "l",
+        "36,40 39,38 36,51 34,56"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/sum2024/entries/zhu-xi/",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：宋代儒者冠服、长须。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "wang-yangming": {
+    "bg": "#b1a79e",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#505963",
+    "lapel": "#777a70",
+    "hair": "#393c3a",
+    "light": "#6c7169",
+    "face": "21,14 39,14 44,23 42,36 36,44 28,43 19,35 17,24",
+    "back": [
+      [
+        "h",
+        "14,19 17,10 25,7 40,7 48,14 49,27 44,41 20,40 15,30"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "15,18 14,8 22,5 40,5 49,10 48,18 41,20 21,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ],
+      [
+        "h",
+        "23,34 30,32 33,33 36,32 42,34 40,37 33,36 26,37"
+      ],
+      [
+        "h",
+        "21,33 27,36 32,34 38,36 43,32 42,45 36,55 30,57 24,48"
+      ],
+      [
+        "l",
+        "27,40 31,42 32,51 29,48"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/File:Yuelu_Academy_170.jpg",
+    "referenceKind": "image-context",
+    "note": "原创示意插画：明代士人冠帽、短须。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "grotius": {
+    "bg": "#a8aaa0",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#514440",
+    "lapel": "#777a70",
+    "hair": "#5b4b40",
+    "light": "#998475",
+    "face": "22,15 40,15 45,23 43,36 36,44 29,43 20,35 18,24",
+    "back": [
+      [
+        "h",
+        "11,20 16,10 24,6 39,7 48,13 52,24 50,39 53,48 45,53 38,46 22,46 15,51 10,44 14,31"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,23 20,13 27,9 39,10 46,17 47,25 42,22 36,16 27,17 22,23"
+      ],
+      [
+        "l",
+        "15,24 20,21 21,32 17,39 14,34"
+      ],
+      [
+        "l",
+        "44,23 49,27 47,38 43,41 42,35"
+      ],
+      [
+        "h",
+        "23,34 30,32 33,33 36,32 42,34 40,37 33,36 26,37"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/grotius/",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：长发、胡须、17世纪衣领。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "berlin": {
+    "bg": "#a7b0a8",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4b5559",
+    "lapel": "#777a70",
+    "hair": "#77746c",
+    "light": "#bcb8a8",
+    "face": "23,12 41,12 46,23 44,36 36,44 26,43 21,35 19,24",
+    "back": [
+      [
+        "h",
+        "16,24 18,16 23,10 40,10 46,16 49,27 45,40 20,40 16,32"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,24 19,16 24,12 25,16 22,23 22,32 18,33"
+      ],
+      [
+        "h",
+        "40,12 45,15 48,24 46,33 42,34 42,24"
+      ],
+      [
+        "g",
+        "21,24 31,24 31,31 22,31"
+      ],
+      [
+        "g",
+        "34,24 44,24 43,31 34,31"
+      ],
+      [
+        "g",
+        "31,26 34,26"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/berlin/",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：短发、眼镜、学者正装。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "foucault": {
+    "bg": "#b4b0a6",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#41484e",
+    "lapel": "#777a70",
+    "hair": "#8e8a82",
+    "light": "#c4c2b8",
+    "face": "21,13 39,13 44,23 42,36 36,44 27,43 19,35 17,24",
+    "back": [],
+    "front": [
+      [
+        "h",
+        "17,29 19,24 21,32 20,36 18,35"
+      ],
+      [
+        "h",
+        "43,25 46,29 45,36 42,36"
+      ],
+      [
+        "g",
+        "21,24 31,24 31,31 22,31"
+      ],
+      [
+        "g",
+        "34,24 44,24 43,31 34,31"
+      ],
+      [
+        "g",
+        "31,26 34,26"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/Category:Michel_Foucault",
+    "referenceKind": "image-context",
+    "note": "原创示意插画：光头、眼镜、简洁外衣。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "shang-yang": {
+    "bg": "#a4aa9a",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4b5550",
+    "lapel": "#777a70",
+    "hair": "#403a35",
+    "light": "#70645a",
+    "face": "22,14 40,14 45,23 43,36 36,44 28,43 20,35 18,24",
+    "back": [
+      [
+        "h",
+        "14,20 19,12 27,9 29,3 36,3 38,9 45,14 49,27 45,41 19,41 14,31"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,23 21,13 29,10 40,12 45,18 43,25 38,19 29,17 23,20"
+      ],
+      [
+        "h",
+        "23,34 30,32 33,33 36,32 42,34 40,37 33,36 26,37"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/spr2024/entries/chinese-legalism/",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：战国冠发与朴素官服意象。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "wang-anshi": {
+    "bg": "#b9ad97",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#72564c",
+    "lapel": "#777a70",
+    "hair": "#4a443b",
+    "light": "#827969",
+    "face": "23,15 41,15 46,23 44,36 36,44 29,43 21,35 19,24",
+    "back": [
+      [
+        "h",
+        "14,19 17,10 25,7 40,7 48,14 49,27 44,41 20,40 15,30"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "15,18 14,8 22,5 40,5 49,10 48,18 41,20 21,19"
+      ],
+      [
+        "l",
+        "20,10 42,10 44,14 18,14"
+      ],
+      [
+        "h",
+        "21,31 27,35 33,33 39,35 43,31 41,45 35,59 30,62 24,51"
+      ],
+      [
+        "l",
+        "27,41 31,44 32,57 29,53"
+      ],
+      [
+        "l",
+        "36,40 39,38 36,51 34,56"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-wang-anshi-crop-loans.htm",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：宋代官帽、长须、深色袍服意象。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "hume": {
+    "bg": "#b7ada4",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#6d5451",
+    "lapel": "#777a70",
+    "hair": "#8d8270",
+    "light": "#c6b99f",
+    "face": "21,12 39,12 44,23 42,36 36,44 26,43 19,35 17,24",
+    "back": [
+      [
+        "h",
+        "11,20 16,10 24,6 39,7 48,13 52,24 50,39 53,48 45,53 38,46 22,46 15,51 10,44 14,31"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,23 20,13 27,9 39,10 46,17 47,25 42,22 36,16 27,17 22,23"
+      ],
+      [
+        "l",
+        "15,24 20,21 21,32 17,39 14,34"
+      ],
+      [
+        "l",
+        "44,23 49,27 47,38 43,41 42,35"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/archives/fall2024/entries/hume-moral/",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：18世纪卷发、宽领衣装。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "jefferson": {
+    "bg": "#abb5b4",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#424d59",
+    "lapel": "#777a70",
+    "hair": "#a08a6b",
+    "light": "#d0bfa4",
+    "face": "22,13 40,13 45,23 43,36 36,44 27,43 20,35 18,24",
+    "back": [
+      [
+        "h",
+        "14,20 18,10 26,6 40,7 48,15 50,28 44,40 20,40 15,32"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,24 19,15 25,10 34,9 42,11 47,17 46,25 41,19 36,15 27,17 22,23"
+      ],
+      [
+        "l",
+        "23,12 31,9 40,12 37,15 29,14 22,18"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/jefferson/",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：浅色长发、宽领外衣。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "saint-simon": {
+    "bg": "#b4aa96",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#5e5650",
+    "lapel": "#777a70",
+    "hair": "#8a847b",
+    "light": "#c9c1af",
+    "face": "23,14 41,14 46,23 44,36 36,44 28,43 21,35 19,24",
+    "back": [
+      [
+        "h",
+        "16,24 18,16 23,10 40,10 46,16 49,27 45,40 20,40 16,32"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,24 19,16 24,12 25,16 22,23 22,32 18,33"
+      ],
+      [
+        "h",
+        "40,12 45,15 48,24 46,33 42,34 42,24"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/File:Saint-Simon-A01.jpg",
+    "referenceKind": "image-context",
+    "note": "原创示意插画：高额、稀疏头发、正装。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "fourier": {
+    "bg": "#aab5aa",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#52604c",
+    "lapel": "#777a70",
+    "hair": "#665e55",
+    "light": "#a19683",
+    "face": "21,15 39,15 44,23 42,36 36,44 29,43 19,35 17,24",
+    "back": [
+      [
+        "h",
+        "14,20 18,10 26,6 40,7 48,15 50,28 44,40 20,40 15,32"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,24 19,15 25,10 34,9 42,11 47,17 46,25 41,19 36,15 27,17 22,23"
+      ],
+      [
+        "l",
+        "23,12 31,9 40,12 37,15 29,14 22,18"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://victorianfboos.studio.uiowa.edu/saint-simonianism-and-fourierism",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：深色头发、立领与领巾。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "owen": {
+    "bg": "#b5b1a0",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4d5758",
+    "lapel": "#777a70",
+    "hair": "#928c80",
+    "light": "#c6c1af",
+    "face": "22,12 40,12 45,23 43,36 36,44 26,43 20,35 18,24",
+    "back": [
+      [
+        "h",
+        "11,20 16,10 24,6 39,7 48,13 52,24 50,39 53,48 45,53 38,46 22,46 15,51 10,44 14,31"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,23 20,13 27,9 39,10 46,17 47,25 42,22 36,16 27,17 22,23"
+      ],
+      [
+        "l",
+        "15,24 20,21 21,32 17,39 14,34"
+      ],
+      [
+        "l",
+        "44,23 49,27 47,38 43,41 42,35"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/Category:Robert_Owen_(reformer)",
+    "referenceKind": "image-context",
+    "note": "原创示意插画：灰发、19世纪衣领。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "gramsci": {
+    "bg": "#b1a6a0",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4d4b54",
+    "lapel": "#777a70",
+    "hair": "#3f3b36",
+    "light": "#74665c",
+    "face": "23,13 41,13 46,23 44,36 36,44 27,43 21,35 19,24",
+    "back": [
+      [
+        "h",
+        "12,20 14,12 22,7 29,8 36,5 45,9 51,16 52,29 46,39 21,41 13,34"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,23 19,14 24,10 31,12 38,9 45,14 48,23 43,20 36,17 29,18 23,21"
+      ],
+      [
+        "l",
+        "20,14 26,11 30,14 24,17"
+      ],
+      [
+        "l",
+        "36,12 42,12 45,17 40,16"
+      ],
+      [
+        "g",
+        "21,24 31,24 31,31 22,31"
+      ],
+      [
+        "g",
+        "34,24 44,24 43,31 34,31"
+      ],
+      [
+        "g",
+        "31,26 34,26"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/Category:Antonio_Gramsci",
+    "referenceKind": "image-context",
+    "note": "原创示意插画：蓬松头发、圆框眼镜、外套。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "schmitt": {
+    "bg": "#a3aba6",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#4d5453",
+    "lapel": "#777a70",
+    "hair": "#6a675e",
+    "light": "#b0aba0",
+    "face": "21,14 39,14 44,23 42,36 36,44 28,43 19,35 17,24",
+    "back": [
+      [
+        "h",
+        "14,20 18,10 26,6 40,7 48,15 50,28 44,40 20,40 15,32"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,24 19,15 25,10 34,9 42,11 47,17 46,25 41,19 36,15 27,17 22,23"
+      ],
+      [
+        "l",
+        "23,12 31,9 40,12 37,15 29,14 22,18"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://plato.stanford.edu/entries/schmitt/",
+    "referenceKind": "dossier-context",
+    "note": "原创示意插画：短发、正装。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "oakeshott": {
+    "bg": "#b0b4aa",
+    "skin": [
+      "#ad795b",
+      "#d2a585",
+      "#ecc3a1"
+    ],
+    "coat": "#515d63",
+    "lapel": "#777a70",
+    "hair": "#858176",
+    "light": "#c6c2b0",
+    "face": "22,15 40,15 45,23 43,36 36,44 29,43 20,35 18,24",
+    "back": [
+      [
+        "h",
+        "16,24 18,16 23,10 40,10 46,16 49,27 45,40 20,40 16,32"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,24 19,16 24,12 25,16 22,23 22,32 18,33"
+      ],
+      [
+        "h",
+        "40,12 45,15 48,24 46,33 42,34 42,24"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      26,
+      28,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/Category:Michael_Oakeshott",
+    "referenceKind": "image-context",
+    "note": "原创示意插画：灰色鬓发、学者正装。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  },
+  "sen": {
+    "bg": "#aaa995",
+    "skin": [
+      "#946747",
+      "#b78963",
+      "#d9b48c"
+    ],
+    "coat": "#5b5b65",
+    "lapel": "#777a70",
+    "hair": "#55544c",
+    "light": "#989284",
+    "face": "23,12 41,12 46,23 44,36 36,44 26,43 21,35 19,24",
+    "back": [
+      [
+        "h",
+        "16,24 18,16 23,10 40,10 46,16 49,27 45,40 20,40 16,32"
+      ]
+    ],
+    "front": [
+      [
+        "h",
+        "17,24 19,16 24,12 25,16 22,23 22,32 18,33"
+      ],
+      [
+        "h",
+        "40,12 45,15 48,24 46,33 42,34 42,24"
+      ],
+      [
+        "g",
+        "21,24 31,24 31,31 22,31"
+      ],
+      [
+        "g",
+        "34,24 44,24 43,31 34,31"
+      ],
+      [
+        "g",
+        "31,26 34,26"
+      ],
+      [
+        "w",
+        "24,44 32,49 40,43 42,51 32,62 23,51"
+      ],
+      [
+        "t",
+        "29,49 35,49 36,55 32,61 29,55"
+      ]
+    ],
+    "eyes": [
+      25,
+      27,
+      37,
+      27
+    ],
+    "nose": [
+      31,
+      32
+    ],
+    "mouth": [
+      32,
+      38
+    ],
+    "ref": "https://commons.wikimedia.org/wiki/Category:Amartya_Sen",
+    "referenceKind": "image-context",
+    "note": "原创示意插画：高额、眼镜、学者外套。未逐幅与历史肖像比对，不保证真实容貌。",
+    "ancient": true
+  }
+});
 function drawPixelPortrait(a){
  const palette={h:a.hair,l:a.light,w:"#e8e2cb",g:"#353b3d",t:"#625651",c:a.coat};
  const pixels=Array.from({length:64},()=>Array(64).fill(a.bg));
@@ -11779,7 +13016,7 @@ function drawPixelPortrait(a){
  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" shape-rendering="crispEdges">'+[...groups].map(([color,d])=>'<path fill="'+color+'" d="'+d+'"/>').join("")+'</svg>';
  return "data:image/svg+xml,"+encodeURIComponent(svg);
 }
-export const portraits = Object.fromEntries(Object.entries(portraitArt).map(([id,a])=>[id,{src:drawPixelPortrait(a),source:a.ref,credit:"Ideoscope 原创像素插画",note:a.note,kind:a.ancient?"interpretation":"portrait-inspired",size:64}]));
+export const portraits = Object.fromEntries(Object.entries(portraitArt).map(([id,a])=>[id,{src:drawPixelPortrait(a),source:a.ref,credit:"Ideoscope 原创像素插画",note:a.note,referenceKind:a.referenceKind??"image-context",kind:a.ancient?"interpretation":"portrait-inspired",size:64}]));
 
 Object.assign(english,{"暂无可靠肖像":"No verified portrait","像素肖像":"Pixel portrait","原图与版权信息":"Original image and rights information","来源":"Source","肖像来源":"Portrait source","原像像素化处理，不代表真实容貌的完整复原。":"Pixelated from a source image; not a complete reconstruction of appearance.","肖像暂缺，显示通用占位图。":"No portrait available; a generic placeholder is shown."});Object.assign(uiHant,{"暂无可靠肖像":"暫無可靠肖像","像素肖像":"像素肖像","原图与版权信息":"原圖與版權資訊","来源":"來源","肖像来源":"肖像來源","原像像素化处理，不代表真实容貌的完整复原。":"原像像素化處理，不代表真實容貌的完整復原。","肖像暂缺，显示通用占位图。":"肖像暫缺，顯示通用佔位圖。"});
 
