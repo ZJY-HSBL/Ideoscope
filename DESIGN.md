@@ -45,3 +45,6 @@ Use actual calculated agreement values for comparison bars; show coverage beside
 
 ## v0.48 share cards
 Use plain white report paper with a green brand rule, no promotional slogan, no decorative data. Only explicitly selected result sections are rendered. A neutral empty selection does not disclose test scope, scores or comparisons. Two canvas sizes use the same preview and PNG renderer. For long tied lists, show three names plus the number of additional names; the full report remains authoritative. The export is entirely local and the dialog resets all consent toggles on every opening.
+
+## v0.49 test-first workflow
+Place the actual axis overview before secondary interpretation. Provide optional review and supplementary questions directly after the overview, and retain the full comparison and detailed report. Review can open any answered question, including unsure items; the user can return to the result without changing a response or traversing all later questions. Resume uses real completion counts. A completed review cursor can return to its report from home. No additional interpretation of uncertainty as error or pressure to change an unsure answer.

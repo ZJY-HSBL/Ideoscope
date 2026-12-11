@@ -17508,3 +17508,6 @@ Object.assign(uiHant,{"报告导航":"報告導航","流派与人物对照":"流
 
 Object.assign(english,{"所有测评结果均未公开":"No test results are disclosed","仅对照所列三个议题":"Only three documented issues compared","分享内容":"Share content","图片比例":"Image aspect ratio","方形 1:1":"Square 1:1","竖版 4:5":"Portrait 4:5"});
 Object.assign(uiHant,{"所有测评结果均未公开":"所有測評結果均未公開","仅对照所列三个议题":"僅對照所列三個議題","分享内容":"分享內容","图片比例":"圖片比例","方形 1:1":"方形 1:1","竖版 4:5":"直式 4:5"});
+
+Object.assign(english,{"复核答题记录":"Review answers","道无法判断":"unsure responses","复核范围":"Review scope","仅无法判断的题目":"Unsure responses only","全部已答题":"All answered questions","没有符合条件的题目。":"No matching questions."});
+Object.assign(uiHant,{"复核答题记录":"複核答題記錄","道无法判断":"道無法判斷","复核范围":"複核範圍","仅无法判断的题目":"僅無法判斷的題目","全部已答题":"全部已答題","没有符合条件的题目。":"沒有符合條件的題目。"});

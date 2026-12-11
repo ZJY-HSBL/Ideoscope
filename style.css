@@ -323,3 +323,28 @@ body[data-view=results] .result-heading{display:grid;grid-template-columns:minma
  .share-dialog .actions button{min-height:44px}
  @media(max-width:560px){.share-dialog{padding:14px}.share-layout{grid-template-columns:1fr;gap:10px}.share-preview canvas{max-height:36vh}.share-settings h3{margin-top:5px}.share-options{margin-bottom:5px}.share-preview-panel{padding:8px}}
 }
+
+/* v0.49: test-first workflow and answer review. */
+@media screen{
+ .resume-panel>div:first-child{flex:1;min-width:130px}
+ .resume-track{height:5px;background:var(--track);border-radius:4px;overflow:hidden;width:min(280px,100%);margin-top:7px}
+ .resume-track i{display:block;height:100%;background:var(--accent)}
+ .report-next-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;margin:0 0 22px}
+ .report-next-steps:has(>.report-review:only-child){grid-template-columns:1fr}
+ .report-review,.report-next-steps .followup-panel{margin:0;padding:14px;min-width:0}
+ .report-review summary{cursor:pointer;font-weight:650;min-height:44px;overflow-wrap:anywhere}
+ .report-review-count{display:block;font-weight:400;margin-top:3px}
+ .report-review-body{display:grid;gap:8px;margin-top:9px}
+ .report-review-list{max-height:360px;overflow:auto;min-width:0}
+ .report-review-row{display:flex;gap:8px;align-items:center;justify-content:space-between;text-align:left;width:100%;min-width:0;min-height:44px;border:0;border-bottom:1px solid var(--line);background:var(--paper);padding:10px 4px}
+ .report-review-row:hover{background:var(--soft)}
+ .report-review-copy{display:grid;gap:5px;min-width:0;overflow-wrap:anywhere}
+ .report-review-copy strong{font-size:13px;font-weight:550}
+ .report-review-arrow{color:var(--accent)}
+ .report-next-steps .followup-panel h2{font-size:16px}
+ .report-next-steps .followup-panel p{font-size:13px}
+ .quiz-nav{flex-wrap:wrap}
+ .quiz-return-result{background:var(--quiz-accent);border-color:var(--quiz-accent);color:var(--quiz-on-accent)}
+ @media(max-width:660px){.report-next-steps{grid-template-columns:1fr}.quiz-nav{width:100%}}
+}
+@media print{.report-next-steps{display:none!important}}

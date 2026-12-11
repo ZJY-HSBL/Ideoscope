@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.49.0 — 2026-12-11
+- Prioritize the questionnaire and its axis results ahead of historical comparisons. Add completed-test answer review with an unsure-only filter, direct question links, and a return-to-results action available whenever all answers exist. Move optional follow-up testing next to the review controls and add a genuine resume progress indicator. Preserve all answers, scoring, archive limits, privacy and export behavior; no expansion of the reference catalogs.
+
 ## v0.48.0 — 2026-12-11
 - Redesign local share cards with a restrained brand header, real selected-result sections, square 1080×1080 and portrait 1080×1350 formats, responsive preview and dimensions. Hide unselected sections entirely; compute comparisons only when opted in, and show a neutral card when no result is selected. Preserve explicit opt-in defaults, complete report export, scoring and all records. Limit long co-leader lists to three names plus a visible additional count on the compact card; full report retains every name.
 
