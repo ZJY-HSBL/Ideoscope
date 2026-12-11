@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.41.1 — 2026-12-11
+- Require a local share preview before every share-card download; remove the unreviewed full-disclosure shortcut. Default all political fields off and omit the specialist topic unless axis disclosure is enabled. Keep full personal report exports and scoring unchanged.
+- Extend browser regression coverage for default disclosure, explicit opt-in, PNG download, cancellation and reopening with reset options.
+
 ## v0.41.0 — 2026-12-11
 - Add language-aware, allowlisted public links for the homepage, traditions, thinkers, historical practice, methods and issue index. Open individual reference dossiers from direct URLs; never serialize answers or scores in URLs.
 - Improve static bilingual discovery metadata, JavaScript-disabled content and dynamic page titles. Keep canonical root and six-file deployment contract; sitemap, robots.txt and distinct server-rendered metadata remain pending.
