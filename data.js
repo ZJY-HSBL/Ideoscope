@@ -17502,3 +17502,6 @@ Object.assign(uiHant,{"选择综合测试或专项测试，完成后可查看各
 
 Object.assign(english,{"正在复核已答题，可重新选择或前往下一题。":"Reviewing an answered question. Change your response or continue."});
 Object.assign(uiHant,{"正在复核已答题，可重新选择或前往下一题。":"正在複核已答題，可重新選擇或前往下一題。"});
+
+Object.assign(english,{"报告导航":"Report navigation","流派与人物对照":"Traditions and thinkers"});
+Object.assign(uiHant,{"报告导航":"報告導航","流派与人物对照":"流派與人物對照"});

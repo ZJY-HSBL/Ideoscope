@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.47.0 — 2026-12-11
+- Refine result reports with direct section navigation, consistent comparison panels, proportional agreement bars for existing alternatives, improved dimension plots and responsive layouts. No new aggregate score, identity claim, ranking or changes to matching/scoring. Preserve exports, local archives and all evidence.
+- Correct the homepage test selector using an explicit grid inside its fieldset, and verify the five desktop tiles using actual bounding boxes rather than CSS grid string serialization. Previous v0.46.1 browser release failed at the five-column assertion.
+
 ## v0.46.1 — 2026-12-11
 - Remove the promotional headline, decorative questionnaire diagram and large dark homepage slab in response to user visual feedback. Restore the direct product title and concise functional introduction; compact the summary and present all five modes horizontally on wide screens and as rows on smaller screens. Keep the real start action, topic cards, bilingual text, privacy notices and all reference entries.
 

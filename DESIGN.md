@@ -39,3 +39,6 @@ Use a green progress header consistent with the homepage, one question/answer wo
 
 ## v0.46.1 home correction
 User screenshot showed an oversized promotional headline with awkward CJK wrapping and a decorative diagram occupying a large green panel. Remove both, use the product's functional name and plain description, and organize the five selectable modes in one compact workspace. Reserve green for meaningful selected states and actions. Avoid slogans, decorative pseudo-data and filler panels. The v0.45 home direction is superseded; questionnaire and report styles remain unchanged.
+
+## v0.47 result report
+Use actual calculated agreement values for comparison bars; show coverage beside the values and retain methodological limitations. Use section navigation instead of decorative summaries or identity slogans, preserve the distinct missing and neutral states, and keep every dimension and comparison accessible. The report navigation uses buttons rather than URL fragments containing private data. Homepage mode layout uses an inner grid within the semantic fieldset for consistent browser layout. A browser test checks real rendered coordinates.
