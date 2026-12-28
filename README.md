@@ -1,8 +1,8 @@
 # Ideoscope
 
-多维政治价值观测评与政治思想知识库。
+政治价值观测评和思想资料库。可以完成综合测评、按议题单独答题，也可以直接阅读思想流派及历史人物资料。
 
-网站：https://ideoscope.haishengbulang.cn/
+[打开网站](https://ideoscope.haishengbulang.cn/)
 
 ## 当前版本 · v0.59.0
 
